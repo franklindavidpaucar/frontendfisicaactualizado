@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modulo 6 | Circuitos DC</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Modulo 6</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Semana 6</span>
+          <h1>Circuitos DC</h1>
+          <p class="lead">Resistores, leyes de Kirchhoff, instrumentos y RC.</p>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Aplicar leyes de Kirchhoff en mallas y nodos.</li>
+              <li>Resolver redes con resistencias y fuentes reales.</li>
+              <li>Analizar mediciones con instrumentos ideales y reales.</li>
+              <li>Modelar transitorios de carga y descarga RC.</li>
+              <li>Interpretar divisores de voltaje y corriente.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Marco teorico</h3>
+            <p>
+              Las leyes de Kirchhoff son consecuencia de la conservacion de energia y carga.
+              Permiten resolver redes complejas con multiples fuentes y resistencias.
+            </p>
+            <div class="callout">En circuitos RC, la carga cambia de forma exponencial.</div>
+          </article>
+
+          <article class="content-block">
+            <h3>Formulas basicas</h3>
+            <p class="formula">\(\sum I_{\text{nodo}} = 0\)</p>
+            <p class="formula">\(\sum V_{\text{malla}} = 0\)</p>
+            <p class="formula">\(q(t) = CV\left(1 - e^{-t/RC}\right)\)</p>
+            <p class="formula">\(q_{\text{desc}}(t) = Q_0 e^{-t/RC}\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Metodo de mallas y nodos</h3>
+            <p>
+              En mallas se escriben sumas de voltajes para cada lazo independiente. En nodos,
+              se escribe la suma de corrientes y se elige una referencia de potencial.
+            </p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo guiado</h3>
+            <p>
+              Resuelve un circuito con dos mallas y una fuente. Se plantean ecuaciones de
+              Kirchhoff y se resuelve el sistema para hallar las corrientes.
+            </p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejercicios rapidos (con respuesta)</h3>
+            <ol>
+              <li>Divisor: \(V_{\text{out}} = V_{\text{in}} R_2/(R_1+R_2)\).</li>
+              <li>Constante de tiempo: \(\tau = RC\).</li>
+              <li>En \(t=\tau\), \(q \approx 0.63\,Q_{\max}\).</li>
+            </ol>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Checklist de estudio</h3>
+            <ul>
+              <li>Signos al recorrer mallas.</li>
+              <li>Divisores de voltaje y corriente.</li>
+              <li>Constante de tiempo RC.</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Errores comunes</h3>
+            <p>Asignar signos inconsistentes o mezclar nodos de referencia.</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica recomendada</h3>
+            <p>Refuerza con los problemas del modulo 6.</p>
+            <a class="link" href="../problemas/modulo-6.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Modulo 6</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

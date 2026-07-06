@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 12</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 12</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-12-corriente-alterna.html">Teoria</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 12</h1>
+          <p>Corriente alterna, valores RMS, reactancia, impedancia y potencia promedio.</p>
+        </div>
+
+        <p class="problem-back-link"><a class="link" href="../teoria/modulo-12-corriente-alterna.html">Ir a teoria del modulo</a></p>
+
+        <div class="problem-grid">
+          <section class="problem-section">
+            <h2>Básico e Vectorial</h2>
+            <article class="problem-card">
+              <h3>1. Valor Eficaz (RMS) de una Onda Diente de Sierra</h3>
+              <p>Determine por definición matemática el valor eficaz (RMS) de una señal de voltaje con forma de onda de diente de sierra, que aumenta linealmente desde \(0\) hasta un valor pico \(V_0\) en cada período \(T\). La función está dada por \(v(t) = \dfrac{V_0}{T} t\) para \(0 < t < T\).</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p>El valor eficaz (Root Mean Square) se define por la ecuación:</p>
+                <p class="formula">\(V_{\mathrm{rms}} = \sqrt{\dfrac{1}{T} \int_0^T v(t)^2 dt}\)</p>
+                <p>Sustituyendo la función de la onda:</p>
+                <p class="formula">\(V_{\mathrm{rms}}^2 = \dfrac{1}{T} \int_0^T \left( \dfrac{V_0}{T} t \right)^2 dt = \dfrac{V_0^2}{T^3} \int_0^T t^2 dt\)</p>
+                <p>Evaluando la integral del término cuadrático:</p>
+                <p class="formula">\(\int_0^T t^2 dt = \left[ \dfrac{t^3}{3} \right]_0^T = \dfrac{T^3}{3}\)</p>
+                <p>Reemplazando en la expresión del valor eficaz al cuadrado:</p>
+                <p class="formula">\(V_{\mathrm{rms}}^2 = \dfrac{V_0^2}{T^3} \left( \dfrac{T^3}{3} \right) = \dfrac{V_0^2}{3}\)</p>
+                <p>Tomando la raíz cuadrada obtenemos el resultado final:</p>
+                <p class="formula">\(V_{\mathrm{rms}} = \dfrac{V_0}{\sqrt{3}}\)</p>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Intermedio y Reto</h2>
+            <article class="problem-card">
+              <h3>2. Impedancia Compleja y Triángulo de Potencias</h3>
+              <p>Una carga monofásica (que representa un motor eléctrico) se modela como una resistencia \(R = 15\,\Omega\) en serie con un inductor de autoinductancia \(L = 0.05\,\mathrm{H}\). Si el sistema se alimenta por una fuente de voltaje alterno con \(v(t) = 311 \cos(100\pi t)\,\mathrm{V}\), calcule la impedancia compleja \(\mathbf{Z}\), el factor de potencia de la carga, la potencia activa (\(P\)), reactiva (\(Q\)) y aparente (\(S\)) consumidas.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Parámetros de la fuente</strong>. La frecuencia angular es \(\omega = 100\pi \approx 314.16\,\mathrm{rad/s}\). El voltaje eficaz es:</p>
+                <p class="formula">\(V_{\mathrm{rms}} = \dfrac{V_0}{\sqrt{2}} = \dfrac{311}{\sqrt{2}} \approx 220\,\mathrm{V}\)</p>
+                <p><strong>Paso 2: Calcular la impedancia compleja \(\mathbf{Z}\)</strong>. La reactancia inductiva es:</p>
+                <p class="formula">\(X_L = \omega L = (100\pi)(0.05) = 5\pi \approx 15.71\,\Omega\)</p>
+                <p class="formula">\(\mathbf{Z} = R + jX_L = (15 + j15.71)\,\Omega\)</p>
+                <p>La magnitud de la impedancia es:</p>
+                <p class="formula">\(Z = \sqrt{R^2 + X_L^2} = \sqrt{15^2 + 15.71^2} \approx 21.72\,\Omega\)</p>
+                <p>El ángulo de fase (factor de potencia) es:</p>
+                <p class="formula">\(\phi = \arctan\left(\dfrac{X_L}{R}\right) = \arctan\left(\dfrac{15.71}{15}\right) \approx 46.33^\circ\)</p>
+                <p class="formula">\(\text{Factor de potencia} = \cos(46.33^\circ) \approx 0.690\)</p>
+                <p><strong>Paso 3: Calcular la corriente eficaz y el triángulo de potencias</strong>:</p>
+                <p class="formula">\(I_{\mathrm{rms}} = \dfrac{V_{\mathrm{rms}}}{Z} = \dfrac{220}{21.72} \approx 10.13\,\mathrm{A}\)</p>
+                <ul>
+                  <li><strong>Potencia aparente (\(S\))</strong>: \(S = V_{\mathrm{rms}} I_{\mathrm{rms}} = (220)(10.13) \approx 2228.6\,\mathrm{VA}\)</li>
+                  <li><strong>Potencia activa (\(P\))</strong>: \(P = S \cos\phi = (2228.6)(0.690) \approx 1538.7\,\mathrm{W}\)</li>
+                  <li><strong>Potencia reactiva (\(Q\))</strong>: \(Q = S \sin\phi = (2228.6) \sin(46.33^\circ) \approx 1611.8\,\mathrm{VAR}\)</li>
+                </ul>
+              </details>
+            </article>
+          </section>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 12</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

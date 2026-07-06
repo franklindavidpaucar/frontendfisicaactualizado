@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fisica II | Curso</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/home.css" />
+    <script defer src="scripts/main.js"></script>
+    <script defer src="scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Electricidad, circuitos y ondas EM</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="index.html">Inicio</a>
+          <a href="pages/mapa-curso.html">Mapa del curso</a>
+          <a href="#teoria">Teoria</a>
+          <a href="#demostraciones">Demostraciones</a>
+          <a href="#problemas">Problemas</a>
+          <a href="#laboratorios">Laboratorios</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Curso guiado</p>
+            <h1>Fisica II: campos, potencial y circuitos</h1>
+            <p class="lead">
+              Recorrido completo por los temas clave con teoria, derivaciones, practica y
+              aplicaciones reales. Disenado para estudiar semana a semana y con acceso rapido
+              a cada modulo.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="pages/mapa-curso.html">Ver mapa del curso</a>
+              <a class="btn ghost" href="#teoria">Ir a teoria</a>
+            </div>
+            <div class="hero-meta">
+              <span>Objetivo: dominar herramientas para resolver problemas</span>
+              <span>Prerrequisitos: Fisica I, algebra y calculo basico</span>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="signal">
+              <span></span><span></span><span></span>
+            </div>
+            <h2>Mapa visual del curso</h2>
+            <p>
+              Seis semanas, seis modulos. Cada modulo incluye teoria, demostraciones y un
+              banco de problemas. Empieza donde estes y sigue la ruta.
+            </p>
+            <div class="map-mini">
+              <div>Semana 1<br />Electricidad</div>
+              <div>Semana 2<br />Ley de Gauss</div>
+              <div>Semana 3<br />Potencial</div>
+              <div>Semana 4<br />Capacitancia</div>
+              <div>Semana 5<br />Corriente</div>
+              <div>Semana 6<br />Circuitos DC</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-links">
+        <div class="container">
+          <h2>Accesos rapidos</h2>
+          <div class="card-grid">
+            <a class="card" href="#teoria">
+              <img class="icon-chip" src="assets/icons/teoria.svg" alt="" aria-hidden="true" />
+              <h3>Teoria</h3>
+              <p>Nucleo conceptual y herramientas.</p>
+            </a>
+            <a class="card" href="#demostraciones">
+              <img class="icon-chip" src="assets/icons/demo.svg" alt="" aria-hidden="true" />
+              <h3>Demostraciones</h3>
+              <p>Derivaciones clave paso a paso.</p>
+            </a>
+            <a class="card" href="#problemas">
+              <img class="icon-chip" src="assets/icons/lab.svg" alt="" aria-hidden="true" />
+              <h3>Problemas</h3>
+              <p>Resueltos y practica guiada.</p>
+            </a>
+            <a class="card" href="#laboratorios">
+              <img class="icon-chip" src="assets/icons/lab.svg" alt="" aria-hidden="true" />
+              <h3>Laboratorios</h3>
+              <p>Experimentos y mediciones.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="mapa" aria-labelledby="mapa-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="mapa-title">Mapa de semanas</h2>
+            <a class="link" href="pages/mapa-curso.html">Ver detalle completo</a>
+          </div>
+          <div class="timeline">
+            <article>
+              <h3>Semana 1</h3>
+              <p>Electricidad y campo electrico</p>
+            </article>
+            <article>
+              <h3>Semana 2</h3>
+              <p>Ley de Gauss y flujo</p>
+            </article>
+            <article>
+              <h3>Semana 3</h3>
+              <p>Potencial y energia</p>
+            </article>
+            <article>
+              <h3>Semana 4</h3>
+              <p>Capacitancia y dielectricos</p>
+            </article>
+            <article>
+              <h3>Semana 5</h3>
+              <p>Corriente, resistencia y FEM</p>
+            </article>
+            <article>
+              <h3>Semana 6</h3>
+              <p>Circuitos DC y RC</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="teoria" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Teoria (modulos)</h2>
+            <p>El nucleo del curso. Cada modulo incluye definiciones, conceptos y ejercicios base.</p>
+          </div>
+          <div class="card-grid">
+            <a class="card" href="pages/teoria/modulo-1-electricidad.html">
+              <h3>Modulo 1: Electricidad</h3>
+              <p>Carga, Ley de Coulomb, campo, dipolos.</p>
+            </a>
+            <a class="card" href="pages/teoria/modulo-2-gauss.html">
+              <h3>Modulo 2: Ley de Gauss</h3>
+              <p>Flujo electrico, simetrias y conductores.</p>
+            </a>
+            <a class="card" href="pages/teoria/modulo-3-potencial.html">
+              <h3>Modulo 3: Potencial</h3>
+              <p>Energia potencial y superficies equipotenciales.</p>
+            </a>
+            <a class="card" href="pages/teoria/modulo-4-capacitancia.html">
+              <h3>Modulo 4: Capacitancia</h3>
+              <p>Capacitores, serie/paralelo, dielectricos.</p>
+            </a>
+            <a class="card" href="pages/teoria/modulo-5-corriente.html">
+              <h3>Modulo 5: Corriente</h3>
+              <p>Resistencia, FEM y potencia.</p>
+            </a>
+            <a class="card" href="pages/teoria/modulo-6-circuitos-dc.html">
+              <h3>Modulo 6: Circuitos DC</h3>
+              <p>Kirchhoff, instrumentos y RC.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="demostraciones" class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Demostraciones</h2>
+            <p>Derivaciones y leyes clave con pasos claros.</p>
+          </div>
+          <div class="card-grid">
+            <a class="card" href="pages/demostraciones/coulomb.html">
+              <h3>Ley de Coulomb</h3>
+              <p>Desde definicion de fuerza electrica.</p>
+            </a>
+            <a class="card" href="pages/demostraciones/ley-gauss.html">
+              <h3>Ley de Gauss</h3>
+              <p>Flujo, simetria y carga encerrada.</p>
+            </a>
+            <a class="card" href="pages/demostraciones/potencial.html">
+              <h3>Potencial desde campo</h3>
+              <p>Integral de linea y referencia de potencial.</p>
+            </a>
+            <a class="card" href="pages/demostraciones/energia-capacitor.html">
+              <h3>Energia en capacitores</h3>
+              <p>Trabajo incremental y energia almacenada.</p>
+            </a>
+            <a class="card" href="pages/demostraciones/faraday-lenz.html">
+              <h3>Faraday + Lenz</h3>
+              <p>Fem inducida y sentido de la corriente.</p>
+            </a>
+            <a class="card" href="pages/demostraciones/ondas-em.html">
+              <h3>Ondas EM desde Maxwell</h3>
+              <p>Ecuacion de onda a partir de Maxwell.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="problemas" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Problemas y practica</h2>
+            <p>Banco de ejercicios, resueltos y guiados, con autoevaluacion.</p>
+          </div>
+          <div class="card-grid">
+            <a class="card" href="pages/problemas/modulo-1.html">
+              <h3>Problemas Modulo 1</h3>
+              <p>Campo electrico y Coulomb.</p>
+            </a>
+            <a class="card" href="pages/problemas/modulo-2.html">
+              <h3>Problemas Modulo 2</h3>
+              <p>Gauss y simetrias.</p>
+            </a>
+            <a class="card" href="pages/problemas/modulo-3.html">
+              <h3>Problemas Modulo 3</h3>
+              <p>Potencial y energia.</p>
+            </a>
+            <a class="card" href="pages/problemas/modulo-4.html">
+              <h3>Problemas Modulo 4</h3>
+              <p>Capacitancia y dielectricos.</p>
+            </a>
+            <a class="card" href="pages/problemas/modulo-5.html">
+              <h3>Problemas Modulo 5</h3>
+              <p>Corriente y potencia.</p>
+            </a>
+            <a class="card" href="pages/problemas/modulo-6.html">
+              <h3>Problemas Modulo 6</h3>
+              <p>Kirchhoff y RC.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="laboratorios" class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Laboratorios</h2>
+            <p>Experimentos para conectar teoria con medicion real.</p>
+          </div>
+          <div class="lab-grid">
+            <article class="lab-card">
+              <h3>Curvas equipotenciales</h3>
+              <p>Mapeo de superficies equipotenciales en papel conductor.</p>
+            </article>
+            <article class="lab-card">
+              <h3>Osciloscopio</h3>
+              <p>Lectura de senales y calibracion basica.</p>
+            </article>
+            <article class="lab-card">
+              <h3>Ley de Ohm</h3>
+              <p>Relacion V-I con resistencias reales.</p>
+            </article>
+            <article class="lab-card">
+              <h3>Curvas V-I</h3>
+              <p>Caracteristica de elementos no lineales.</p>
+            </article>
+            <article class="lab-card">
+              <h3>Corriente alterna</h3>
+              <p>Medicion de amplitud, frecuencia y fase.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="curiosidades" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Curiosidades y aplicaciones</h2>
+            <p>Conecta la teoria con tecnologia y sistemas reales.</p>
+          </div>
+          <div class="card-grid">
+            <div class="card">
+              <h3>Capacitores en tecnologia</h3>
+              <p>Filtros, almacenamiento rapido y estabilizacion.</p>
+            </div>
+            <div class="card">
+              <h3>Motores y generadores</h3>
+              <p>Conversion de energia y principio de induccion.</p>
+            </div>
+            <div class="card">
+              <h3>Efecto Hall</h3>
+              <p>Sensores de corriente y posicion.</p>
+            </div>
+            <div class="card">
+              <h3>Induccion y tarjetas sin contacto</h3>
+              <p>Transferencia de energia y datos.</p>
+            </div>
+            <div class="card">
+              <h3>Ondas EM en telecomunicaciones</h3>
+              <p>Antenas, propagacion y espectro.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="recursos" class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Recursos</h2>
+            <p>Material de apoyo y herramientas de estudio.</p>
+          </div>
+          <div class="resource-grid">
+            <div class="resource">
+              <img class="icon-chip" src="assets/icons/resource.svg" alt="" aria-hidden="true" />
+              <h3>Formulario de Fisica II</h3>
+              <p>Version resumida con formulas clave para todo el curso.</p>
+              <a class="link" href="data/formulas.json">Abrir formulas</a>
+            </div>
+            <div class="resource">
+              <img class="icon-chip" src="assets/icons/resource.svg" alt="" aria-hidden="true" />
+              <h3>Simuladores</h3>
+              <p>Simuladores reales para contrastar teoria y practica.</p>
+              <ul>
+                <li><a class="link" href="https://phet.colorado.edu/es/" target="_blank" rel="noreferrer">PhET Interactive Simulations</a></li>
+                <li><a class="link" href="https://falstad.com/circuit/" target="_blank" rel="noreferrer">Falstad Circuit Simulator</a></li>
+                <li><a class="link" href="https://www.physicsclassroom.com/" target="_blank" rel="noreferrer">The Physics Classroom</a></li>
+              </ul>
+            </div>
+            <div class="resource">
+              <img class="icon-chip" src="assets/icons/resource.svg" alt="" aria-hidden="true" />
+              <h3>Videos</h3>
+              <p>Clases cortas y demostraciones guiadas.</p>
+              <a class="link" href="https://www.youtube.com/results?search_query=fisica+2+electromagnetismo" target="_blank" rel="noreferrer">Buscar videos recomendados</a>
+            </div>
+            <div class="resource">
+              <img class="icon-chip" src="assets/icons/resource.svg" alt="" aria-hidden="true" />
+              <h3>Bibliografia</h3>
+              <p>Textos base y referencias avanzadas.</p>
+              <ul>
+                <li>Serway & Jewett, <em>Fisica para ciencias e ingenieria</em>.</li>
+                <li>Halliday, Resnick & Walker, <em>Fundamentos de Fisica</em>.</li>
+                <li>OpenStax, <em>University Physics Volume 2</em>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Sobre el curso</h2>
+            <p>Objetivos, metodologia y contacto.</p>
+          </div>
+          <div class="about-grid">
+            <div>
+              <h3>Objetivos</h3>
+              <p>
+                Comprender la descripcion matematica de campos electricos, potenciales y circuitos,
+                y aplicar esas herramientas en problemas reales de ingenieria.
+              </p>
+            </div>
+            <div>
+              <h3>Metodologia</h3>
+              <p>
+                Ruta semanal con teoria, demostraciones, practica guiada y autoevaluacion. Se
+                recomienda estudiar con orden y tomar notas de formulas clave.
+              </p>
+            </div>
+            <div>
+              <h3>Contacto</h3>
+              <p>docente@universidad.edu | Horario de consulta: Miercoles 16:00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Curso base 2026</p>
+        <div class="footer-links">
+          <a href="pages/mapa-curso.html">Mapa</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#sobre">Sobre</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

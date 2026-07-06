@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Sesion VII</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Sesion VII</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-7-campo-fuerza-magnetica.html">Teoria</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas — Sesion VII</h1>
+          <p>Fuerza de Lorentz, trayectorias circulares y fuerza sobre conductores.</p>
+          <p class="problem-back-link"><a class="link" href="../teoria/modulo-7-campo-fuerza-magnetica.html">Volver a teoria</a></p>
+        </div>
+
+        <div class="problem-grid">
+          <section class="problem-section">
+            <h2>Básico y Vectorial</h2>
+            <article class="problem-card">
+              <h3>1. Fuerza de Lorentz en Tres Dimensiones</h3>
+              <p>Un protón (\(q = 1.60\times 10^{-19}\,\mathrm{C}\)) se desplaza con una velocidad vectorial instantánea de \(\vec{v} = (3.0\hat{i} - 2.0\hat{j} + 5.0\hat{k})\times 10^5\,\mathrm{m/s}\) al entrar en una región de campo magnético uniforme \(\vec{B} = (0.20\hat{i} + 0.40\hat{j} - 0.10\hat{k})\,\mathrm{T}\). Determine el vector fuerza magnética \(\vec{F}\) resultante y su magnitud.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p>La fuerza magnética se define por la ecuación de Lorentz:</p>
+                <p class="formula">\(\vec{F} = q(\vec{v} \times \vec{B})\)</p>
+                <p>Primero evaluamos el producto vectorial \(\vec{v} \times \vec{B}\) mediante el determinante:</p>
+                <p class="formula">\(\vec{v} \times \vec{B} = \det \begin{pmatrix} \hat{i} & \hat{j} & \hat{k} \\ v_x & v_y & v_z \\ B_x & B_y & B_z \end{pmatrix} = \det \begin{pmatrix} \hat{i} & \hat{j} & \hat{k} \\ 3 & -2 & 5 \\ 0.2 & 0.4 & -0.1 \end{pmatrix} \times 10^5\)</p>
+                <p>Desarrollando los cofactores:</p>
+                <ul>
+                  <li>Componente \(\hat{i}\): \((-2)(-0.1) - (5)(0.4) = 0.2 - 2.0 = -1.8\).</li>
+                  <li>Componente \(\hat{j}\): \(-\left[(3)(-0.1) - (5)(0.2)\right] = -[-0.3 - 1.0] = 1.3\).</li>
+                  <li>Componente \(\hat{k}\): \((3)(0.4) - (-2)(0.2) = 1.2 + 0.4 = 1.6\).</li>
+                </ul>
+                <p>Multiplicando por el factor de escala y por la carga del protón:</p>
+                <p class="formula">\(\vec{F} = (1.60\times 10^{-19}\,\mathrm{C}) \cdot (-1.8\hat{i} + 1.3\hat{j} + 1.6\hat{k})\times 10^5\,\mathrm{m/s}\)</p>
+                <p class="formula">\(\vec{F} = (-2.88\hat{i} + 2.08\hat{j} + 2.56\hat{k})\times 10^{-14}\,\mathrm{N}\)</p>
+                <p>Calculamos la magnitud de la fuerza:</p>
+                <p class="formula">\(F = \sqrt{F_x^2 + F_y^2 + F_z^2} \approx 4.38\times 10^{-14}\,\mathrm{N}\)</p>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Intermedio</h2>
+            <article class="problem-card">
+              <h3>2. Movimiento Helicoidal y Parámetros del Ciclotrón</h3>
+              <p>Un electrón (\(m_e = 9.11\times 10^{-31}\,\mathrm{kg}\), \(q = -1.60\times 10^{-19}\,\mathrm{C}\)) se inyecta con una rapidez \(v_0 = 5.0\times 10^6\,\mathrm{m/s}\) formando un ángulo de \(\theta = 30^\circ\) respecto al eje Z. En toda la región existe un campo magnético uniforme \(\vec{B} = 0.12\,\mathrm{T}\hat{k}\). Determine el radio de la hélice descrita y el paso (distancia recorrida a lo largo de Z por vuelta).</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p>La velocidad se descompone en componentes paralela y perpendicular al campo \(\vec{B}\):</p>
+                <p class="formula">\(v_{\parallel} = v_0 \cos\theta = (5.0\times 10^6) \cos(30^\circ) \approx 4.33\times 10^6\,\mathrm{m/s}\)</p>
+                <p class="formula">\(v_{\perp} = v_0 \sin\theta = (5.0\times 10^6) \sin(30^\circ) = 2.5\times 10^6\,\mathrm{m/s}\)</p>
+                <p>El radio de curvatura en el plano perpendicular es producido por la fuerza centrípeta debido a \(v_{\perp}\):</p>
+                <p class="formula">\(r = \dfrac{m_e v_{\perp}}{|q|B} = \dfrac{(9.11\times 10^{-31})(2.5\times 10^6)}{(1.60\times 10^{-19})(0.12)} \approx 1.19\times 10^{-4}\,\mathrm{m}\; (0.119\,\mathrm{mm})\)</p>
+                <p>El periodo temporal de una revolución completa está dado por:</p>
+                <p class="formula">\(T = \dfrac{2\pi m_e}{|q|B} = \dfrac{2\pi(9.11\times 10^{-31})}{(1.60\times 10^{-19})(0.12)} \approx 2.98\times 10^{-10}\,\mathrm{s}\)</p>
+                <p>El paso de la hélice \(p\) es la distancia longitudinal recorrida en el tiempo \(T\):</p>
+                <p class="formula">\(p = v_{\parallel} T = (4.33\times 10^6\,\mathrm{m/s})(2.98\times 10^{-10}\,\mathrm{s}) \approx 1.29\times 10^{-3}\,\mathrm{m}\; (1.29\,\mathrm{mm})\)</p>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Reto Universitario</h2>
+            <article class="problem-card">
+              <h3>3. Fuerza Neta sobre una Espira Semicircular</h3>
+              <p>Una espira plana en forma de semicírculo de radio \(R\) yace en el plano XY, conduciendo una corriente \(I\) en sentido antihorario. Si la espira se encuentra sumergida en un campo magnético uniforme \(\vec{B} = B_0\hat{j}\), demuestre por integración que la fuerza neta es cero calculando por separado la fuerza sobre el segmento recto y el segmento curvo.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Segmento recto</strong>. Va de \((-R, 0, 0)\) a \((R, 0, 0)\) a lo largo del eje X. El diferencial de longitud es \(d\vec{l} = dx\,\hat{i}\):</p>
+                <p class="formula">\(\vec{F}_{\text{recto}} = \int_{-R}^{R} I(dx\,\hat{i}) \times (B_0\hat{j}) = I B_0 \left(\int_{-R}^{R} dx\right) \hat{k} = 2 I R B_0 \hat{k}\)</p>
+                <p><strong>Paso 2: Segmento curvo</strong>. Parametrizamos en coordenadas polares en el plano XY: \(\vec{r}(\theta) = R\cos\theta\hat{i} + R\sin\theta\hat{j}\) con \(\theta\) yendo de \(\pi\) a \(0\) (sentido antihorario):</p>
+                <p class="formula">\(d\vec{l} = Rd\theta(-\sin\theta\hat{i} + \cos\theta\hat{j})\)</p>
+                <p class="formula">\(d\vec{F}_{\text{curvo}} = I d\vec{l} \times \vec{B} = I [R d\theta(-\sin\theta\hat{i} + \cos\theta\hat{j})] \times (B_0\hat{j})\)</p>
+                <p>Como \(\hat{i}\times\hat{j} = \hat{k}\) y \(\hat{j}\times\hat{j} = 0\):</p>
+                <p class="formula">\(d\vec{F}_{\text{curvo}} = -I R B_0 \sin\theta d\theta \hat{k}\)</p>
+                <p>Integramos desde \(\theta = 0\) hasta \(\pi\) (según el sentido de circulación):</p>
+                <p class="formula">\(\vec{F}_{\text{curvo}} = \int_{\pi}^{0} -I R B_0 \sin\theta d\theta \hat{k} = I R B_0 \left[\cos\theta\right]_{\pi}^{0} \hat{k} = -2 I R B_0 \hat{k}\)</p>
+                <p><strong>Fuerza total:</strong></p>
+                <p class="formula">\(\vec{F}_{\text{total}} = \vec{F}_{\text{recto}} + \vec{F}_{\text{curvo}} = 2 I R B_0 \hat{k} - 2 I R B_0 \hat{k} = 0\)</p>
+              </details>
+            </article>
+          </section>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Sesion VII</p>
+        <div class="footer-links">
+          <a href="../teoria/modulo-7-campo-fuerza-magnetica.html">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

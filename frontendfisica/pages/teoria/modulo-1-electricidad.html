@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modulo 1 | Electricidad y campo electrico</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Modulo 1</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Semana 1</span>
+          <h1>Electricidad y campo electrico</h1>
+          <p class="lead">Fundamentos de la interaccion electrica: carga, fuerza y campo.</p>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Describir la carga electrica, su cuantizacion y conservacion.</li>
+              <li>Aplicar el principio de superposicion a fuerzas y campos.</li>
+              <li>Calcular campo electrico de cargas puntuales y distribuciones simples.</li>
+              <li>Modelar dipolos y su interaccion con campos externos.</li>
+              <li>Resolver problemas con vectores y descomposicion cartesiana.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Marco teorico</h3>
+            <p>
+              La carga electrica se conserva y aparece en multiplos de una cantidad elemental.
+              La fuerza entre cargas puntuales sigue una ley inversa al cuadrado de la distancia.
+              El principio de superposicion permite sumar efectos de varias cargas para obtener
+              el campo total.
+            </p>
+            <div class="callout">
+              Un campo uniforme tiene lineas paralelas y magnitud constante.
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Campo electrico y superposicion</h3>
+            <p>
+              El campo electrico se define como fuerza por unidad de carga de prueba. Para
+              varias cargas, el campo total es la suma vectorial de los campos individuales.
+            </p>
+            <p class="formula">\(\vec{E} = \vec{F} / q\)</p>
+            <p class="formula">\(\vec{E}_{\text{total}} = \sum_i \vec{E}_i\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Distribuciones continuas</h3>
+            <p>
+              Cuando la carga esta distribuida en una linea, superficie o volumen, se integra
+              la contribucion diferencial. La simetria reduce la integral a una sola direccion.
+            </p>
+            <p class="formula">\(d\vec{E} = k \frac{dq}{r^2} \hat{r}\)</p>
+            <p class="formula">\(dq = \lambda \, dl,\; dq = \sigma \, dA,\; dq = \rho \, dV\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Dipolos electricos</h3>
+            <p>
+              Un dipolo esta formado por dos cargas opuestas separadas. Su momento dipolar es
+              p = q d y describe su respuesta ante un campo externo.
+            </p>
+            <p class="formula">\(\vec{p} = q \, \vec{d}\)</p>
+            <p class="formula">\(\vec{\tau} = \vec{p} \times \vec{E}\)</p>
+            <p class="formula">\(U = -\vec{p} \cdot \vec{E}\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion clave (eje de un anillo)</h3>
+            <p>
+              Para un anillo con carga uniforme, las componentes transversales del campo se
+              cancelan por simetria. Solo queda la componente sobre el eje del anillo.
+            </p>
+            <ol>
+              <li>Define un elemento dq con distancia r al punto.</li>
+              <li>Proyecta dE sobre el eje: dE_z = dE * cos(theta).</li>
+              <li>Integra alrededor del anillo para obtener E_z(x).</li>
+            </ol>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo guiado</h3>
+            <p>
+              Dos cargas q1 y q2 estan en el eje x. Se calcula la fuerza sobre q2:
+              1) define el vector r, 2) usa la ley de Coulomb, 3) determina el signo y
+              la direccion del vector fuerza.
+            </p>
+            <p class="formula">\(\vec{F} = k \frac{q_1 q_2}{r^2} \hat{r}\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejercicios rapidos (con respuesta)</h3>
+            <ol>
+              <li>\(q_1 = 2\times 10^{-6}\,\text{C}\), \(q_2 = -3\times 10^{-6}\,\text{C}\), \(r=0.4\,\text{m}\): \(|F| \approx 0.34\,\text{N}\) (atractiva).</li>
+              <li>\(Q = 5\times 10^{-6}\,\text{C}\), \(r=0.25\,\text{m}\): \(E \approx 7.2\times 10^5\,\text{N/C}\).</li>
+              <li>\(q=3\times 10^{-6}\,\text{C}\), \(d=0.02\,\text{m}\): \(p = 6\times 10^{-8}\,\text{C}\cdot\text{m}\).</li>
+            </ol>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Checklist de estudio</h3>
+            <ul>
+              <li>Vector unitario y direccion del campo.</li>
+              <li>Superposicion en 2D y 3D.</li>
+              <li>Dipolos: torque y energia potencial.</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Errores comunes</h3>
+            <p>
+              Confundir signo de la carga con direccion del vector y olvidar sumar
+              vectorialmente cada contribucion.
+            </p>
+          </div>
+          <div class="side-card">
+            <h3>Demostracion recomendada</h3>
+            <p>Revisa la demostracion de la Ley de Coulomb para entender su forma.</p>
+            <a class="link" href="../demostraciones/coulomb.html">Ir a demostracion</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Modulo 1</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

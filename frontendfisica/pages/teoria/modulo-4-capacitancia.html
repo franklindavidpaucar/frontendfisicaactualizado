@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modulo 4 | Capacitancia y dielectricos</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Modulo 4</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Semana 4</span>
+          <h1>Capacitancia y dielectricos</h1>
+          <p class="lead">Almacenamiento de carga, energia y efectos del material.</p>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Definir capacitancia y su origen geometrico.</li>
+              <li>Resolver asociaciones en serie y paralelo.</li>
+              <li>Calcular energia almacenada en capacitores.</li>
+              <li>Analizar efectos de dielectricos y polarizacion.</li>
+              <li>Usar densidad de energia del campo.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Marco teorico</h3>
+            <p>
+              Un capacitor almacena energia en su campo electrico. La capacitancia depende de
+              la geometria y del medio. Los dielectricos reducen el campo interno por
+              polarizacion y aumentan la capacitancia.
+            </p>
+            <div class="callout">La energia almacenada es proporcional a V^2 y a C.</div>
+          </article>
+
+          <article class="content-block">
+            <h3>Formulas basicas</h3>
+            <p class="formula">\(C = Q/V\)</p>
+            <p class="formula">\(C_{\text{placas}} = \epsilon A / d\)</p>
+            <p class="formula">\(U = \tfrac{1}{2} C V^2\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Energia y densidad de energia</h3>
+            <p>
+              El campo entre placas almacena energia con densidad u = 1/2 * epsilon * E^2.
+              Esto conecta fenomenos locales con el valor total U.
+            </p>
+            <p class="formula">\(u = \tfrac{1}{2} \epsilon E^2\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Dielectricos</h3>
+            <p>
+              Con bateria conectada, V se mantiene constante y Q aumenta. Con el capacitor
+              aislado, Q se mantiene y V disminuye. El campo interno cae por el factor kappa.
+            </p>
+            <p class="formula">\(C = \kappa C_0\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo guiado</h3>
+            <p>
+              Dos capacitores en serie se reemplazan por uno equivalente con menor capacitancia.
+              Se calcula usando la suma de inversos.
+            </p>
+            <p class="formula">\(1/C_{\text{eq}} = 1/C_1 + 1/C_2\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejercicios rapidos (con respuesta)</h3>
+            <ol>
+              <li>\(A=0.02\,\text{m}^2\), \(d=10^{-3}\,\text{m}\): \(C=1.77\times 10^{-10}\,\text{F}\).</li>
+              <li>\(\kappa=4\): \(C\) se multiplica por 4.</li>
+              <li>\(C=5\times 10^{-6}\,\text{F}\), \(V=10\,\text{V}\): \(U=2.5\times 10^{-4}\,\text{J}\).</li>
+            </ol>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Checklist de estudio</h3>
+            <ul>
+              <li>Condiciones bateria conectada vs aislado.</li>
+              <li>Energia y densidad de energia.</li>
+              <li>Asociacion serie/paralelo.</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Errores comunes</h3>
+            <p>Confundir que magnitud se conserva al insertar un dielectrico.</p>
+          </div>
+          <div class="side-card">
+            <h3>Demostracion recomendada</h3>
+            <p>Revisa el calculo de energia en capacitores.</p>
+            <a class="link" href="../demostraciones/energia-capacitor.html">Ir a demostracion</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Modulo 4</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

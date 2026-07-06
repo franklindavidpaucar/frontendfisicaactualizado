@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostración | Ley de Coulomb</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="index.html">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Electrostática</p>
+            <h1>Ley de Coulomb</h1>
+            <p class="lead">Partimos de las proporcionalidades experimentales y construimos la forma escalar y vectorial, fijando la constante del vacío \(k = 1/(4\pi\varepsilon_0)\).</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="index.html">Volver al hub</a>
+              <a class="btn ghost" href="ley-gauss.html">Siguiente: Gauss</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="signal"><span></span><span></span><span></span></div>
+            <h2>Resultado (forma vectorial)</h2>
+            <p class="formula">\(\displaystyle \vec{F}_{12}=\frac{1}{4\pi\varepsilon_0}\,\frac{q_1 q_2}{r_{12}^2}\,\hat{r}_{12}\)</p>
+            <p>El signo de \(q_1q_2\) determina atracción o repulsión; la dirección es radial.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="demo-layout">
+            <div class="demo-list">
+              <article class="demo-step">
+                <h3>1. Proporcionalidad con la carga</h3>
+                <p>Los experimentos muestran que, manteniendo fija la separación \(r\), la magnitud de la fuerza crece linealmente con cada carga:</p>
+                <p class="formula">\(F \propto q_1\), \(F \propto q_2\) \(\Rightarrow\) \(F \propto q_1 q_2\).</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>2. Dependencia geométrica</h3>
+                <p>Al aumentar la distancia, la fuerza disminuye con el cuadrado de \(r\) (ley inversa al cuadrado):</p>
+                <p class="formula">\(F \propto \frac{1}{r^2}\).</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>3. Forma escalar</h3>
+                <p>Combinando ambas dependencias se introduce una constante de proporcionalidad \(k\) (que depende del medio):</p>
+                <p class="formula">\(\displaystyle F = k\,\frac{|q_1 q_2|}{r^2}\).</p>
+                <p class="note">En el vacío, \(k\equiv 1/(4\pi\varepsilon_0)\). En un material, cambia por la permitividad.</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>4. Dirección: forma vectorial</h3>
+                <p>La fuerza actúa a lo largo de la línea que une las cargas. Si definimos \(\hat{r}_{12}\) como el unitario que apunta desde \(q_1\) hacia \(q_2\), entonces:</p>
+                <p class="formula">\(\displaystyle \vec{F}_{12}=k\,\frac{q_1 q_2}{r_{12}^2}\,\hat{r}_{12}\).</p>
+                <p>La tercera ley de Newton se refleja en \(\vec{F}_{21}=-\vec{F}_{12}\).</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>5. Superposición</h3>
+                <p>Para varias cargas puntuales, la fuerza total sobre una carga \(q\) se obtiene como suma vectorial:</p>
+                <p class="formula">\(\displaystyle \vec{F}=\sum_i \vec{F}_i\).</p>
+                <p class="note">Esta idea abre la puerta a definir el campo eléctrico \(\vec{E}=\vec{F}/q\) y calcularlo por suma de contribuciones.</p>
+              </article>
+            </div>
+
+            <aside class="demo-aside">
+              <div class="side-card">
+                <h3>Notación</h3>
+                <ul>
+                  <li>\(r_{12}\): distancia entre \(q_1\) y \(q_2\).</li>
+                  <li>\(\hat{r}_{12}\): unitario desde \(q_1\) hacia \(q_2\).</li>
+                  <li>\(\varepsilon_0\): permitividad del vacío.</li>
+                </ul>
+              </div>
+              <div class="side-card">
+                <h3>Constantes (vacío)</h3>
+                <p class="formula">\(\displaystyle k=\frac{1}{4\pi\varepsilon_0}\)</p>
+                <p class="formula">\(\displaystyle \varepsilon_0\approx 8.854\times 10^{-12}\,\mathrm{F/m}\)</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Coulomb</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

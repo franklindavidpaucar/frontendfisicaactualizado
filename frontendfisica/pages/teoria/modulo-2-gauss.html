@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modulo 2 | Ley de Gauss</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Modulo 2</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Semana 2</span>
+          <h1>Ley de Gauss</h1>
+          <p class="lead">Flujo electrico y simetrias para simplificar el calculo del campo.</p>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Definir flujo electrico y normal a una superficie cerrada.</li>
+              <li>Elegir superficies gaussianas segun simetria.</li>
+              <li>Relacionar Gauss con Coulomb en casos esfericos.</li>
+              <li>Aplicar Gauss a conductores y regiones por partes.</li>
+              <li>Conectar forma integral y forma local de la ley.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Marco teorico</h3>
+            <p>
+              El flujo electrico mide la cantidad de campo que atraviesa una superficie. La
+              Ley de Gauss relaciona ese flujo con la carga encerrada, lo que permite obtener
+              E en sistemas altamente simetricos.
+            </p>
+            <div class="callout">Las superficies gaussianas se eligen para que E sea constante.</div>
+          </article>
+
+          <article class="content-block">
+            <h3>Forma integral y local</h3>
+            <p class="formula">\(\Phi_E = \oint \vec{E} \cdot d\vec{A} = Q_{\text{enc}} / \epsilon_0\)</p>
+            <p class="formula">\(\nabla \cdot \vec{E} = \rho / \epsilon_0\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Casos con simetria</h3>
+            <ul>
+              <li>Esferica: carga puntual o esfera uniforme.</li>
+              <li>Cilindrica: linea infinita o cilindro cargado.</li>
+              <li>Plana: hoja infinita o plano conductor.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conductores en equilibrio</h3>
+            <p>
+              En un conductor en equilibrio electrostatico, E = 0 en el interior y la carga
+              reside en la superficie. Las cavidades conductoras blindan el campo externo.
+            </p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo guiado</h3>
+            <p>
+              Para una linea infinita con densidad lineal lambda, se usa un cilindro gaussiano.
+              El flujo es E(2 pi r L), y se despeja E = lambda / (2 pi epsilon_0 r).
+            </p>
+            <p class="formula">\(E = \lambda / (2\pi \epsilon_0 r)\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejercicios rapidos (con respuesta)</h3>
+            <ol>
+              <li>Hoja infinita: \(E = \sigma / (2\epsilon_0)\).</li>
+              <li>Esfera conductora: \(E = kQ/r^2\) fuera, \(E=0\) dentro.</li>
+              <li>Flujo con carga central: \(\Phi_E = Q/\epsilon_0\).</li>
+            </ol>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Checklist de estudio</h3>
+            <ul>
+              <li>Elegir superficie gaussiana adecuada.</li>
+              <li>Identificar regiones y simetria.</li>
+              <li>Aplicar condiciones en conductores.</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Errores comunes</h3>
+            <p>Usar Gauss sin simetria o confundir Q_enc con carga total.</p>
+          </div>
+          <div class="side-card">
+            <h3>Demostracion recomendada</h3>
+            <p>Revisa la derivacion de la Ley de Gauss.</p>
+            <a class="link" href="../demostraciones/ley-gauss.html">Ir a demostracion</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Modulo 2</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

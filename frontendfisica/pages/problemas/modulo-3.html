@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 3</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 3</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 3</h1>
+          <p>Potencial electrico y energia.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>a) Potencial de carga puntual (2p)</h3>
+            <p>\(Q = 3\times 10^{-6}\,\text{C}\) a \(r = 0.5\,\text{m}\). Calcula \(V\).</p>
+            <p>Base teorica: \(V = kQ/r\).</p>
+            <ol>
+              <li>\(V = 8.99\times 10^9 \cdot 3\times 10^{-6} / 0.5\).</li>
+              <li>\(V \approx 5.4\times 10^4\,\text{V}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>b) Superposicion de potencial (3p)</h3>
+            <p>\(q_1 = 2\times 10^{-6}\,\text{C}\) a \(0.4\,\text{m}\) y \(q_2 = -1\times 10^{-6}\,\text{C}\) a \(0.2\,\text{m}\). Calcula \(V\).</p>
+            <p>Base teorica: \(V = \sum_i k q_i / r_i\).</p>
+            <ol>
+              <li>\(V = 8.99\times 10^9 (2\times 10^{-6}/0.4 - 1\times 10^{-6}/0.2)\).</li>
+              <li>\(V \approx 0\,\text{V}\) (se cancelan).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>c) Trabajo en campo uniforme (3p)</h3>
+            <p>\(q = 1\times 10^{-6}\,\text{C}\) se mueve \(d=0.2\,\text{m}\) en \(E=2\times 10^4\,\text{N/C}\) paralelo al campo.</p>
+            <p>Base teorica: \(\Delta V = -E d\), \(W = q\Delta V\).</p>
+            <ol>
+              <li>\(\Delta V = -2\times 10^4 \cdot 0.2 = -4.0\times 10^3\,\text{V}\).</li>
+              <li>\(W = 1\times 10^{-6} \cdot (-4.0\times 10^3)\).</li>
+              <li>\(W = -4.0\times 10^{-3}\,\text{J}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>d) Equipotenciales en campo uniforme (2p)</h3>
+            <p>Campo uniforme \(E=500\,\text{V/m}\). Distancia entre equipotenciales de \(25\,\text{V}\).</p>
+            <p>Base teorica: \(\Delta V = E d\).</p>
+            <ol>
+              <li>\(d = \Delta V / E = 25/500\).</li>
+              <li>\(d = 0.05\,\text{m}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>e) Energia de tres cargas (3p)</h3>
+            <p>Tres cargas \(q\) en triangulo equilatero de lado \(a\). Calcula \(U\).</p>
+            <p>Base teorica: \(U = \sum_{pares} k q_i q_j / r_{ij}\).</p>
+            <ol>
+              <li>Cada par aporta \(k q^2 / a\).</li>
+              <li>Hay 3 pares.</li>
+              <li>\(U = 3k q^2 / a\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>f) Potencial en el eje de un anillo (3p)</h3>
+            <p>Anillo de radio \(R\) con carga \(Q\). Potencial en el eje a distancia \(x\).</p>
+            <p>Base teorica: \(V = \int k \, dq / r\) y \(r=\sqrt{x^2+R^2}\).</p>
+            <ol>
+              <li>Por simetria, \(r\) es constante para todo \(dq\).</li>
+              <li>\(V = k \int dq / r\).</li>
+              <li>\(V = k Q / \sqrt{x^2+R^2}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>g) Campo desde potencial (2p)</h3>
+            <p>\(V(x) = 4x^2 - 3x\, (\text{V})\). Calcula \(E_x(x)\).</p>
+            <p>Base teorica: \(E_x = -dV/dx\).</p>
+            <ol>
+              <li>\(E_x = -(8x - 3)\).</li>
+              <li>\(E_x = 3 - 8x\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>h) Potencial en el centro de un cuadrado (2p)</h3>
+            <p>Cuatro cargas iguales \(q\) en los vertices de un cuadrado de lado \(a\).</p>
+            <p>Base teorica: \(V = \sum_i k q_i / r_i\).</p>
+            <ol>
+              <li>\(r = a/\sqrt{2}\) a cada vertice.</li>
+              <li>\(V = 4kq/r\).</li>
+              <li>\(V = 4kq\sqrt{2}/a\).</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 3</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

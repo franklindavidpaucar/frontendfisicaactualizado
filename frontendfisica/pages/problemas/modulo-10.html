@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 10</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 10</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 10</h1>
+          <p>Flujo magnetico, ley de Faraday, ley de Lenz y fem motriz.</p>
+        </div>
+
+        <p class="problem-back-link"><a class="link" href="../teoria/modulo-10-induccion-faraday.html">Volver a teoria</a></p>
+
+        <div class="problem-grid">
+          <section class="problem-section">
+            <h2>Básico e Intermedio</h2>
+            <article class="problem-card">
+              <h3>1. Inducción sobre Espira Rectangular por un Conductor Rectilíneo</h3>
+              <p>Un conductor recto infinitamente largo transporta una corriente dependiente del tiempo \(I(t) = I_0 \cos(\omega t)\). Coplanar con el conductor, se sitúa una espira rectangular de dimensiones \(a\) y \(b\), cuya distancia más cercana al conductor es \(d\). Halle la fem inducida \(\mathcal{E}(t)\) en la espira en función del tiempo.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Calcular el campo magnético del conductor</strong>. A una distancia \(r\) del conductor:</p>
+                <p class="formula">\(B(r, t) = \dfrac{\mu_0 I(t)}{2\pi r}\)</p>
+                <p><strong>Paso 2: Calcular el flujo magnético \(\Phi_B\)</strong>. Tomamos un diferencial de área de la espira de ancho \(dr\) y altura \(a\), por lo que \(dA = a\,dr\):</p>
+                <p class="formula">\(\Phi_B(t) = \int B dA = \int_{d}^{d+b} \dfrac{\mu_0 I(t)}{2\pi r} (a\,dr) = \dfrac{\mu_0 I(t) a}{2\pi} \int_{d}^{d+b} \dfrac{dr}{r}\)</p>
+                <p class="formula">\(\Phi_B(t) = \dfrac{\mu_0 I_0 a \cos(\omega t)}{2\pi} \ln\left( \dfrac{d+b}{d} \right)\)</p>
+                <p><strong>Paso 3: Calcular la fem inducida \(\mathcal{E}\)</strong>. Por la ley de Faraday:</p>
+                <p class="formula">\(\mathcal{E}(t) = -\dfrac{d\Phi_B}{dt} = -\dfrac{\mu_0 I_0 a}{2\pi} \ln\left(1 + \dfrac{b}{d}\right) \dfrac{d}{dt}[\cos(\omega t)]\)</p>
+                <p class="formula">\(\mathcal{E}(t) = \dfrac{\mu_0 I_0 a \omega}{2\pi} \ln\left(1 + \dfrac{b}{d}\right) \sin(\omega t)\)</p>
+              </details>
+            </article>
+            
+            <article class="problem-card">
+              <h3>2. Generador Homopolar (Disco de Faraday)</h3>
+              <p>Un disco conductor sólido de radio \(R\) gira en el plano XY con velocidad angular constante \(\omega\) respecto a su eje Z de simetría. Existe un campo magnético uniforme \(\vec{B} = B_0 \hat{k}\) perpendicular al disco. Halle la diferencia de potencial (fem) inducida entre el centro del disco y su borde exterior.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p>Cada electrón libre a una distancia radial \(r\) del centro se mueve con una velocidad tangencial \(v = \omega r\) perpendicular al campo magnético.</p>
+                <p>La fuerza magnética sobre un electrón de carga \(q\) en movimiento es:</p>
+                <p class="formula">\(\vec{F}_m = q (\vec{v} \times \vec{B})\)</p>
+                <p>Esta fuerza actúa como una fuerza electromotriz eficaz. La fem inducida diferencial \(d\mathcal{E}\) a lo largo de un elemento radial \(dr\) es:</p>
+                <p class="formula">\(d\mathcal{E} = (\vec{v} \times \vec{B}) \cdot d\vec{r} = (\omega r \hat{u}_{\theta} \times B_0 \hat{k}) \cdot (dr \hat{u}_r)\)</p>
+                <p>Como \(\hat{u}_{\theta} \times \hat{k} = \hat{u}_r\), la magnitud de la fem motriz radial es:</p>
+                <p class="formula">\(d\mathcal{E} = \omega B_0 r dr\)</p>
+                <p>Integramos desde el centro (\(r=0\)) hasta el borde (\(r=R\)):</p>
+                <p class="formula">\(\mathcal{E} = \int_{0}^{R} \omega B_0 r dr = \omega B_0 \left[ \dfrac{r^2}{2} \right]_{0}^{R} = \dfrac{1}{2} B_0 \omega R^2\)</p>
+                <p><strong>Resultado final:</strong> La diferencia de potencial generada es constante y dada por:</p>
+                <p class="formula">\(\mathcal{E} = \dfrac{1}{2} B_0 \omega R^2\)</p>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Reto de Física</h2>
+            <article class="problem-card">
+              <h3>3. Barra Deslizante y Velocidad Terminal</h3>
+              <p>Una barra conductora de masa \(m\), resistencia eléctrica \(R\) y longitud \(\ell\) cae verticalmente deslizándose sin fricción a lo largo de dos rieles conductores paralelos de resistencia despreciable. Los rieles están conectados en su extremo superior mediante un cable sin resistencia. En la región existe un campo magnético uniforme horizontal \(\vec{B} = B_0 \hat{i}\) perpendicular al plano de los rieles. Halle la velocidad terminal \(v_t\) de la barra y la velocidad en función del tiempo \(v(t)\) partiendo del reposo.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Formular las leyes eléctricas y mecánicas</strong>. Cuando la barra cae con velocidad \(v\), se induce una fem motriz:</p>
+                <p class="formula">\(\mathcal{E} = B_0 \ell v\)</p>
+                <p>Esta fem produce una corriente inducida en el bucle cerrado:</p>
+                <p class="formula">\(I = \dfrac{\mathcal{E}}{R} = \dfrac{B_0 \ell v}{R}\)</p>
+                <p>El campo magnético ejerce una fuerza magnética hacia arriba sobre esta corriente (fuerza de frenado):</p>
+                <p class="formula">\(F_m = I \ell B_0 = \dfrac{B_0^2 \ell^2 v}{R}\)</p>
+                <p><strong>Paso 2: Ecuación diferencial del movimiento</strong>. Por la segunda ley de Newton:</p>
+                <p class="formula">\(m \dfrac{dv}{dt} = mg - F_m \Rightarrow m \dfrac{dv}{dt} = mg - \dfrac{B_0^2 \ell^2}{R} v\)</p>
+                <p><strong>Paso 3: Velocidad terminal</strong>. Ocurre cuando la aceleración se anula (\(dv/dt = 0\)):</p>
+                <p class="formula">\(mg = \dfrac{B_0^2 \ell^2}{R} v_t \Rightarrow v_t = \dfrac{mgR}{B_0^2 \ell^2}\)</p>
+                <p><strong>Paso 4: Solución en el tiempo</strong>. Reescribiendo la ecuación diferencial como \(\frac{dv}{dt} = g (1 - v/v_t)\):</p>
+                <p class="formula">\(\int_0^v \dfrac{dv'}{1 - v'/v_t} = g \int_0^t dt \Rightarrow -v_t \ln\left(1 - \dfrac{v}{v_t}\right) = gt\)</p>
+                <p class="formula">\(v(t) = v_t \left( 1 - e^{-t/\tau} \right)\)</p>
+                <p>Donde la constante de tiempo característica es \(\tau = \dfrac{v_t}{g} = \dfrac{mR}{B_0^2 \ell^2}\).</p>
+              </details>
+            </article>
+          </section>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 10</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

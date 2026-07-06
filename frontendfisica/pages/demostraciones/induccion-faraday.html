@@ -1,0 +1,132 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostracion | Induccion de Faraday</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion X · Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-10-induccion-faraday.html">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Demostracion: ley de Faraday</h1>
+          <p>De la definicion de flujo magnetico a la fem inducida \(\mathcal{E} = -d\Phi_B/dt\).</p>
+        </div>
+
+        <figure class="figure figure--medium">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Faraday_emf_experiment.svg" alt="Experimento de Faraday: inducción de FEM por variación de flujo magnético" style="background:#fff;border-radius:10px;padding:0.5rem;" />
+          <figcaption>Cambio de flujo magnetico enlazado a una espira.</figcaption>
+        </figure>
+
+        <div class="demo-layout">
+          <div class="demo-list">
+            <article class="demo-step">
+              <h3>1. Hipotesis / supuestos</h3>
+              <div class="proof-block">
+                <p>Superficie orientable \(S\) acotada por curva \(C\); campo \(\vec B\) bien definido; regimen cuasiestatico; geometria fija o variacion lenta de parametros.</p>
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>2. Ley de partida</h3>
+              <p>Forma integral de la ley de Faraday:</p>
+              <p class="formula">\(\mathcal{E} = \oint_C \vec E \cdot d\vec l = -\dfrac{d}{dt}\int_S \vec B \cdot d\vec A\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>3. Desarrollo algebraico</h3>
+              <p>Definimos el flujo magnetico enlazado:</p>
+              <p class="formula">\(\Phi_B = \int_S \vec B \cdot d\vec A\)</p>
+              <p>Sustituyendo en la ley de Faraday:</p>
+              <p class="formula">\(\mathcal{E} = -\dfrac{d\Phi_B}{dt}\)</p>
+              <p>Para \(N\) espiras enlazadas con el mismo flujo por espira:</p>
+              <p class="formula">\(\mathcal{E} = -N\,\dfrac{d\Phi_B}{dt}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>4. Caso uniforme con integral explicita</h3>
+              <p>Si \(\vec B\) es uniforme y perpendicular a la espira de area \(A\):</p>
+              <p class="formula">\(\Phi_B(t) = B(t)\,A\)</p>
+              <p>La fem inducida es:</p>
+              <p class="formula">\(\mathcal{E} = -A\,\dfrac{dB}{dt}\)</p>
+              <p><strong>Fem motriz:</strong> una barra de longitud \(\ell\) se mueve con velocidad \(v\) perpendicular a \(\vec B\). En un intervalo \(dt\), el area barrida es \(dA = \ell\,v\,dt\), luego \(d\Phi_B = B\,\ell\,v\,dt\) y</p>
+              <p class="formula">\(\mathcal{E} = B\,\ell\,v\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>5. Resultado final</h3>
+              <div class="proof-result">
+                <strong>Ley de Faraday:</strong> \(\mathcal{E} = -\dfrac{d\Phi_B}{dt}\)<br />
+                El signo negativo (ley de Lenz) indica que la corriente inducida se opone al cambio de flujo.
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>6. Verificacion dimensional</h3>
+              <p class="formula">\([\mathcal{E}] = \dfrac{[\Phi_B]}{[t]} = \dfrac{\mathrm{Wb}}{\mathrm{s}} = \mathrm{V}\)</p>
+              <p>Con \(1\,\mathrm{Wb} = 1\,\mathrm{V\cdot s}\).</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>7. Condiciones de validez</h3>
+              <p>Campos macroscopicos suaves, superficie orientable, descripcion cuasiestatica. La deduccion microscopica completa desde las ecuaciones de Maxwell requiere condiciones adicionales sobre el medio.</p>
+            </article>
+          </div>
+
+          <aside class="demo-aside">
+            <div class="side-card">
+              <h3>Que observar</h3>
+              <ul>
+                <li>La fem aparece solo cuando \(\Phi_B\) cambia con el tiempo.</li>
+                <li>El sentido de la corriente se opone al cambio de flujo.</li>
+                <li>El flujo puede variar por \(B\), por \(A\) o por orientacion.</li>
+              </ul>
+            </div>
+            <div class="side-card">
+              <h3>Enlaces</h3>
+              <p><a class="link" href="../teoria/modulo-10-induccion-faraday.html">Teoria Sesion X</a></p>
+              <p><a class="link" href="../problemas/modulo-10.html">Problemas</a></p>
+            </div>
+          </aside>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Faraday</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

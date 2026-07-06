@@ -1,0 +1,68 @@
+{
+  "formulas": [
+    {
+      "nombre": "Ley de Coulomb",
+      "expresion": "F = k * q1 * q2 / r^2"
+    },
+    {
+      "nombre": "Campo electrico",
+      "expresion": "E = F / q"
+    },
+    {
+      "nombre": "Ley de Gauss",
+      "expresion": "Phi_E = Q_enc / epsilon_0"
+    },
+    {
+      "nombre": "Potencial",
+      "expresion": "V = U / q"
+    },
+    {
+      "nombre": "Capacitancia",
+      "expresion": "C = Q / V"
+    },
+    {
+      "nombre": "Ley de Ohm",
+      "expresion": "V = I * R"
+    },
+    {
+      "nombre": "Fuerza de Lorentz",
+      "expresion": "F = q * v x B"
+    },
+    {
+      "nombre": "Ley de Biot-Savart",
+      "expresion": "dB = mu_0 / (4 * pi) * I * dℓ x r_hat / r^2"
+    },
+    {
+      "nombre": "Ley de Ampere",
+      "expresion": "∮ B · dℓ = mu_0 * I_enc"
+    },
+    {
+      "nombre": "Flujo magnetico",
+      "expresion": "Phi_B = ∫ B · dA"
+    },
+    {
+      "nombre": "Ley de Faraday",
+      "expresion": "E = - dPhi_B / dt"
+    },
+    {
+      "nombre": "Fem autoinducida",
+      "expresion": "E_L = - L * dI/dt"
+    },
+    {
+      "nombre": "Impedancia RLC",
+      "expresion": "Z = sqrt(R^2 + (X_L - X_C)^2)"
+    },
+    {
+      "nombre": "Reactancia inductiva",
+      "expresion": "X_L = ωL"
+    },
+    {
+      "nombre": "Reactancia capacitiva",
+      "expresion": "X_C = 1/(ωC)"
+    },
+    {
+      "nombre": "Vector de Poynting",
+      "expresion": "S = 1/mu_0 * E x B"
+    }
+  ]
+}

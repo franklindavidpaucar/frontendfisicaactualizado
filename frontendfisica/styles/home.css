@@ -1,0 +1,114 @@
+.lab-card h3,
+.resource h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.lab-card h3::before,
+.resource h3::before {
+  content: "";
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 0.55rem;
+  background: linear-gradient(135deg, var(--accent-soft), var(--accent));
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.58);
+  flex: 0 0 auto;
+}
+
+.quick-links {
+  padding: 2rem 0 3rem;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.timeline article {
+  background: var(--surface);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+}
+
+.lab-grid,
+.resource-grid,
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.lab-card,
+.resource {
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  padding: 1.2rem;
+  border: 1px solid var(--stroke);
+  box-shadow: var(--shadow-soft);
+}
+
+.resource-grid .resource:nth-child(1) {
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(199,239,232,0.35));
+}
+
+.resource-grid .resource:nth-child(2) {
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(249,212,107,0.22));
+}
+
+.resource-grid .resource:nth-child(3) {
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(242,107,91,0.14));
+}
+
+.resource-grid .resource:nth-child(4) {
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(42,157,143,0.12));
+}
+
+.resource-grid .resource a {
+  display: inline-flex;
+  margin-top: 0.65rem;
+}
+
+.resource-grid .resource ul {
+  margin-top: 0.5rem;
+  padding-left: 1.15rem;
+}
+
+.section-head p,
+.lead,
+.hero-meta,
+.card p,
+.lab-card p,
+.resource p {
+  max-width: 62ch;
+}
+
+.mapa .timeline article {
+  position: relative;
+  overflow: hidden;
+}
+
+.mapa .timeline article::after {
+  content: "";
+  position: absolute;
+  inset: auto -18px -18px auto;
+  width: 70px;
+  height: 70px;
+  background: radial-gradient(circle, rgba(42,157,143,0.18), transparent 70%);
+}
+
+.hero-figure,
+.page-figure {
+  margin: 1.4rem 0 0;
+}
+
+.hero-figure img,
+.page-figure img {
+  width: 100%;
+  display: block;
+  border-radius: var(--radius);
+  border: 1px solid var(--stroke);
+  box-shadow: var(--shadow-soft);
+}

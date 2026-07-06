@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 4</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 4</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 4</h1>
+          <p>Capacitancia, energia y dielectricos.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>a) Placas paralelas (2p)</h3>
+            <p>\(A=0.02\,\text{m}^2\), \(d=10^{-3}\,\text{m}\), vacio. Calcula \(C\).</p>
+            <p>Base teorica: \(C=\epsilon_0 A/d\).</p>
+            <ol>
+              <li>\(C = 8.854\times 10^{-12} \cdot 0.02 / 10^{-3}\).</li>
+              <li>\(C = 1.77\times 10^{-10}\,\text{F}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>b) Capacitores en serie (2p)</h3>
+            <p>\(C_1=4\,\mu\text{F}\), \(C_2=6\,\mu\text{F}\). Calcula \(C_{\text{eq}}\).</p>
+            <p>Base teorica: \(1/C_{\text{eq}} = 1/C_1 + 1/C_2\).</p>
+            <ol>
+              <li>\(1/C_{\text{eq}} = 1/4 + 1/6 = 5/12\).</li>
+              <li>\(C_{\text{eq}} = 12/5 = 2.4\,\mu\text{F}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>c) Capacitores en paralelo (2p)</h3>
+            <p>\(C_1=2\,\mu\text{F}\), \(C_2=5\,\mu\text{F}\). Calcula \(C_{\text{eq}}\).</p>
+            <p>Base teorica: \(C_{\text{eq}} = C_1 + C_2\).</p>
+            <ol>
+              <li>\(C_{\text{eq}} = 7\,\mu\text{F}\).</li>
+              <li>La misma \(V\) en cada capacitor.</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>d) Energia almacenada (2p)</h3>
+            <p>\(C=10\,\mu\text{F}\) y \(V=12\,\text{V}\). Calcula \(U\).</p>
+            <p>Base teorica: \(U = \tfrac{1}{2} C V^2\).</p>
+            <ol>
+              <li>\(U = 0.5 \cdot 10\times 10^{-6} \cdot 12^2\).</li>
+              <li>\(U = 7.2\times 10^{-4}\,\text{J}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>e) Dielectrico con bateria (3p)</h3>
+            <p>Capacitor conectado a \(V\) constante. Se inserta dielectrico \(\kappa\).</p>
+            <p>Base teorica: \(C' = \kappa C\), \(Q = CV\).</p>
+            <ol>
+              <li>\(C' = \kappa C\).</li>
+              <li>\(Q' = C' V = \kappa Q\).</li>
+              <li>\(U' = \tfrac{1}{2} C' V^2 = \kappa U\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>f) Dielectrico aislado (3p)</h3>
+            <p>Capacitor aislado con \(Q\) fijo. Se inserta dielectrico \(\kappa\).</p>
+            <p>Base teorica: \(V=Q/C\), \(U=Q^2/(2C)\).</p>
+            <ol>
+              <li>\(C' = \kappa C\).</li>
+              <li>\(V' = Q/C' = V/\kappa\).</li>
+              <li>\(U' = Q^2/(2C') = U/\kappa\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>g) Dos dielectricos en serie (3p)</h3>
+            <p>Placas con dos capas: \(d_1,\kappa_1\) y \(d_2,\kappa_2\). Calcula \(C\).</p>
+            <p>Base teorica: capacitores en serie y \(C=\kappa\epsilon_0 A/d\).</p>
+            <ol>
+              <li>\(1/C = d_1/(\kappa_1\epsilon_0 A) + d_2/(\kappa_2\epsilon_0 A)\).</li>
+              <li>Factoriza \(1/(\epsilon_0 A)\) y despeja \(C\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>h) Dos dielectricos en paralelo (3p)</h3>
+            <p>Mitad del area con \(\kappa_1\) y mitad con \(\kappa_2\). Calcula \(C\).</p>
+            <p>Base teorica: capacitores en paralelo suman.</p>
+            <ol>
+              <li>\(C = \kappa_1\epsilon_0 (A/2)/d + \kappa_2\epsilon_0 (A/2)/d\).</li>
+              <li>\(C = \epsilon_0 A (\kappa_1 + \kappa_2)/(2d)\).</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 4</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

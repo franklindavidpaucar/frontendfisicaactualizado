@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 11</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 11</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 11</h1>
+          <p>Inductancia, energia magnetica y oscilaciones LC.</p>
+        </div>
+
+        <p class="problem-back-link"><a class="link" href="../teoria/modulo-11-inductancia-oscilaciones.html">Volver a teoria</a></p>
+
+        <div class="problem-grid">
+          <section class="problem-section">
+            <h2>Básico e Intermedio</h2>
+            <article class="problem-card">
+              <h3>1. Autoinductancia de un Toroide de Sección Rectangular</h3>
+              <p>Un toroide consta de \(N\) espiras estrechamente arrolladas sobre una bobina de sección transversal rectangular, con radio interno \(a\), radio externo \(b\) y altura \(h\). Calcule la autoinductancia \(L\) del toroide a partir del flujo enlazado.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Determinar el campo magnético en el interior</strong>. Por la ley de Ampère:</p>
+                <p class="formula">\(B(r) = \dfrac{\mu_0 N I}{2\pi r}\) para \(a < r < b\)</p>
+                <p><strong>Paso 2: Calcular el flujo magnético \(\Phi_B\) a través de una espira</strong>. El área diferencial de la sección rectangular es \(dA = h\,dr\):</p>
+                <p class="formula">\(\Phi_B = \int B dA = \int_a^b \dfrac{\mu_0 N I}{2\pi r} h dr = \dfrac{\mu_0 N I h}{2\pi} \int_a^b \dfrac{dr}{r} = \dfrac{\mu_0 N I h}{2\pi} \ln\left(\dfrac{b}{a}\right)\)</p>
+                <p><strong>Paso 3: Calcular la autoinductancia \(L\)</strong>. La autoinductancia relaciona el flujo total enlazado \(N\Phi_B\) con la corriente \(I\):</p>
+                <p class="formula">\(L = \dfrac{N\Phi_B}{I} = \dfrac{N}{I} \left[ \dfrac{\mu_0 N I h}{2\pi} \ln\left(\dfrac{b}{a}\right) \right] = \dfrac{\mu_0 N^2 h}{2\pi} \ln\left(\dfrac{b}{a}\right)\)</p>
+                <p><strong>Resultado final:</strong></p>
+                <p class="formula">\(L = \dfrac{\mu_0 N^2 h}{2\pi} \ln\left(\dfrac{b}{a}\right)\)</p>
+              </details>
+            </article>
+            
+            <article class="problem-card">
+              <h3>2. Energía Magnética y Densidad de Energía en un Cable Coaxial</h3>
+              <p>Un cable coaxial infinitamente largo consta de un conductor interno macizo de radio \(a\) y un cascarón cilíndrico conductor externo delgado de radio \(b\). Suponga que fluyen corrientes iguales y opuestas \(I\) en los conductores. Determine la energía magnética total almacenada en el espacio comprendido entre los conductores (\(a < r < b\)) por unidad de longitud de cable.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Expresar el campo en la región intermedia</strong>. Para \(a < r < b\), el campo magnético es:</p>
+                <p class="formula">\(B(r) = \dfrac{\mu_0 I}{2\pi r}\)</p>
+                <p><strong>Paso 2: Calcular la densidad de energía magnética \(u_B\)</strong>:</p>
+                <p class="formula">\(u_B = \dfrac{B^2}{2\mu_0} = \dfrac{1}{2\mu_0} \left( \dfrac{\mu_0 I}{2\pi r} \right)^2 = \dfrac{\mu_0 I^2}{8\pi^2 r^2}\)</p>
+                <p><strong>Paso 3: Integrar en volumen</strong>. Tomamos un cilindro concéntrico de longitud \(\ell\) y radio \(r\), con volumen diferencial \(dV = (2\pi r dr) \ell\):</p>
+                <p class="formula">\(U_B = \int u_B dV = \int_a^b \left( \dfrac{\mu_0 I^2}{8\pi^2 r^2} \right) (2\pi r dr) \ell = \dfrac{\mu_0 I^2 \ell}{4\pi} \int_a^b \dfrac{dr}{r}\)</p>
+                <p class="formula">\(U_B = \dfrac{\mu_0 I^2 \ell}{4\pi} \ln\left(\dfrac{b}{a}\right)\)</p>
+                <p>Dividiendo por la longitud \(\ell\):</p>
+                <p class="formula">\(\dfrac{U_B}{\ell} = \dfrac{\mu_0 I^2}{4\pi} \ln\left(\dfrac{b}{a}\right)\)</p>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Reto de Física</h2>
+            <article class="problem-card">
+              <h3>3. Partición de Energía en un Circuito LC</h3>
+              <p>Un circuito oscilante LC ideal tiene un condensador \(C\) inicialmente cargado con una carga máxima \(Q_0\). En \(t=0\) se cierra el circuito libre de pérdidas. Determine la expresión general de la energía eléctrica del condensador \(U_E(t)\) y la energía magnética del inductor \(U_B(t)\). Halle el primer instante de tiempo \(t > 0\) en el cual la energía eléctrica y la energía magnética almacenadas son exactamente iguales.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Obtener la carga y la corriente</strong>. La carga del condensador se describe mediante la ecuación armónica:</p>
+                <p class="formula">\(q(t) = Q_0 \cos(\omega_0 t)\), con \(\omega_0 = 1/\sqrt{LC}\)</p>
+                <p>La corriente instantánea es:</p>
+                <p class="formula">\(i(t) = \dfrac{dq}{dt} = -Q_0 \omega_0 \sin(\omega_0 t)\)</p>
+                <p><strong>Paso 2: Expresiones de energía</strong>. La energía eléctrica en el condensador es:</p>
+                <p class="formula">\(U_E(t) = \dfrac{q(t)^2}{2C} = \dfrac{Q_0^2}{2C} \cos^2(\omega_0 t) = U_{\text{total}} \cos^2(\omega_0 t)\)</p>
+                <p>La energía magnética en el inductor es:</p>
+                <p class="formula">\(U_B(t) = \dfrac{1}{2} L i(t)^2 = \dfrac{1}{2} L Q_0^2 \omega_0^2 \sin^2(\omega_0 t) = \dfrac{Q_0^2}{2C} \sin^2(\omega_0 t) = U_{\text{total}} \sin^2(\omega_0 t)\)</p>
+                <p><strong>Paso 3: Igualar las energías</strong>. Planteamos la ecuación \(U_E(t) = U_B(t)\):</p>
+                <p class="formula">\(U_{\text{total}} \cos^2(\omega_0 t) = U_{\text{total}} \sin^2(\omega_0 t) \Rightarrow \tan^2(\omega_0 t) = 1\)</p>
+                <p>Para \(t > 0\), la primera solución ocurre cuando:</p>
+                <p class="formula">\(\omega_0 t = \dfrac{\pi}{4} \Rightarrow t = \dfrac{\pi}{4\omega_0} = \dfrac{\pi\sqrt{LC}}{4}\)</p>
+                <p><strong>Resultado final:</strong> El primer instante en el cual se igualan las energías es:</p>
+                <p class="formula">\(t = \dfrac{\pi\sqrt{LC}}{4}\)</p>
+              </details>
+            </article>
+          </section>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 11</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

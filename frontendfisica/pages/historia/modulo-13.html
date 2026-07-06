@@ -1,0 +1,125 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Historia | Modulo 13</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/historia.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Historia Modulo 13</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-13-rlc.html">Teoria</a>
+          <a href="../problemas/modulo-13.html">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion XIII</span>
+          <h1>Historia de los circuitos RLC</h1>
+          <p class="lead">De las oscilaciones electricas del siglo XIX a la resonancia como herramienta de sintonizacion y filtrado.</p>
+          <figure class="history-figure figure--medium">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/RLC_series_circuit_v1.svg" alt="Circuito RLC en serie: resistor, inductor y capacitor" style="background:#fff;border-radius:10px;padding:0.75rem;" />
+            <figcaption>El circuito RLC combina almacenamiento en \(L\) y \(C\) con disipacion en \(R\).</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container history-layout">
+        <div>
+          <article class="history-card">
+            <h3>Contexto historico breve</h3>
+            <p>
+              Las oscilaciones electricas en circuitos con capacitancia e inductancia fueron estudiadas desde mediados del siglo XIX.
+              William Thomson (Lord Kelvin) analizo el comportamiento de lineas telegraficas con capacitancia distribuida e inductancia, anticipando la teoria de transmision.
+            </p>
+            <p>
+              Heinrich Hertz confirmo experimentalmente la existencia de ondas electromagneticas en 1887-1888 usando circuitos resonantes.
+              Oliver Heaviside desarrollo en la decada de 1880 las ecuaciones de lineas de transmision y el formalismo para redes con elementos distribuidos y lumped.
+            </p>
+          </article>
+
+          <article class="history-card">
+            <h3>Cientificos clave y aportes verificables</h3>
+            <ul>
+              <li>William Thomson (Lord Kelvin): analisis de lineas telegraficas y oscilaciones electricas (1850s-1860s).</li>
+              <li>Oliver Heaviside: ecuaciones de telegrafia y teoria de circuitos (1880s).</li>
+              <li>Heinrich Hertz: deteccion de ondas electromagneticas con circuitos resonantes (1887-1888).</li>
+              <li>Guglielmo Marconi: aplicacion de circuitos sintonizados en comunicacion inalambica (1890s).</li>
+              <li>Charles Proteus Steinmetz: metodos de calculo para circuitos resonantes en AC.</li>
+            </ul>
+          </article>
+
+          <article class="history-card">
+            <h3>Experimento historico relevante</h3>
+            <p>
+              Los experimentos de Hertz con dipolos y circuitos resonantes demostraron que las oscilaciones electricas en un circuito LC pueden irradiar y detectar ondas electromagneticas.
+              Ese resultado conecto la teoria de Maxwell con la practica de circuitos resonantes.
+            </p>
+            <p>
+              Marconi utilizo circuitos sintonizados para seleccionar frecuencias en sus transmisiones de radio, mostrando la utilidad del factor de calidad y la resonancia en aplicaciones reales.
+            </p>
+          </article>
+
+          <article class="history-card">
+            <h3>Impacto tecnologico actual</h3>
+            <p>
+              Los circuitos RLC son la base de filtros electronicos, sintonizadores de radio, osciladores, analizadores de impedancia y resonadores en comunicaciones inalambicas.
+              El concepto de factor de calidad y ancho de banda sigue siendo central en diseno de RF, audio y sistemas de medida.
+            </p>
+          </article>
+
+          <article class="history-card">
+            <h3>Linea de tiempo corta</h3>
+            <div class="timeline">
+              <div class="timeline-item"><strong>1850s-1860s</strong> Thomson analiza oscilaciones y lineas telegraficas.</div>
+              <div class="timeline-item"><strong>1880s</strong> Heaviside desarrolla la teoria de transmision y redes electricas.</div>
+              <div class="timeline-item"><strong>1887-1888</strong> Hertz detecta ondas electromagneticas con circuitos resonantes.</div>
+              <div class="timeline-item"><strong>1890s-1900s</strong> Marconi y otros aplican sintonizacion RLC en radio.</div>
+              <div class="timeline-item"><strong>Actualidad</strong> Resonadores y filtros RLC aparecen en telecomunicaciones, sensores y electronica.</div>
+            </div>
+          </article>
+
+          <section class="history-card" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="history-sidecard">
+            <h3>Lectura previa</h3>
+            <ul>
+              <li>Reactancia inductiva y capacitiva.</li>
+              <li>Impedancia en circuitos serie.</li>
+              <li>Resonancia, factor Q y ancho de banda.</li>
+            </ul>
+          </div>
+          <div class="history-sidecard">
+            <h3>Vinculos del modulo</h3>
+            <p><a class="link" href="../teoria/modulo-13-rlc.html">Ir a teoria</a></p>
+            <p><a class="link" href="../problemas/modulo-13.html">Ir a problemas</a></p>
+            <p><a class="link" href="../demostraciones/circuito-rlc.html">Ver demostracion</a></p>
+            <p><a class="link" href="../mapa-curso.html">Volver al mapa</a></p>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>

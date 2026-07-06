@@ -1,0 +1,167 @@
+[
+  {
+    "id": "modulo-1-electricidad",
+    "sesion": 1,
+    "titulo": "Electricidad y campo electrico",
+    "parte": 1,
+    "estado": "hecho",
+    "resumen": "Carga electrica, Ley de Coulomb, campo electrico y dipolos.",
+    "teoriaUrl": "pages/teoria/modulo-1-electricidad.html",
+    "problemasUrl": "pages/problemas/modulo-1.html",
+    "demoUrl": "pages/demostraciones/coulomb.html"
+  },
+  {
+    "id": "modulo-2-gauss",
+    "sesion": 2,
+    "titulo": "Ley de Gauss y flujo electrico",
+    "parte": 1,
+    "estado": "hecho",
+    "resumen": "Flujo, simetria, carga encerrada y aplicaciones en conductores.",
+    "teoriaUrl": "pages/teoria/modulo-2-gauss.html",
+    "problemasUrl": "pages/problemas/modulo-2.html",
+    "demoUrl": "pages/demostraciones/ley-gauss.html"
+  },
+  {
+    "id": "modulo-3-potencial",
+    "sesion": 3,
+    "titulo": "Potencial electrico y energia",
+    "parte": 1,
+    "estado": "hecho",
+    "resumen": "Energia potencial, potencial electrico y superficies equipotenciales.",
+    "teoriaUrl": "pages/teoria/modulo-3-potencial.html",
+    "problemasUrl": "pages/problemas/modulo-3.html",
+    "demoUrl": "pages/demostraciones/potencial.html"
+  },
+  {
+    "id": "modulo-4-capacitancia",
+    "sesion": 4,
+    "titulo": "Capacitancia y dielectricos",
+    "parte": 1,
+    "estado": "hecho",
+    "resumen": "Capacitores, arreglos serie-paralelo, energia almacenada y dielectricos.",
+    "teoriaUrl": "pages/teoria/modulo-4-capacitancia.html",
+    "problemasUrl": "pages/problemas/modulo-4.html",
+    "demoUrl": "pages/demostraciones/energia-capacitor.html"
+  },
+  {
+    "id": "modulo-5-corriente",
+    "sesion": 5,
+    "titulo": "Corriente, resistencia y fem",
+    "parte": 1,
+    "estado": "hecho",
+    "resumen": "Corriente electrica, resistividad, fem, potencia y materiales.",
+    "teoriaUrl": "pages/teoria/modulo-5-corriente.html",
+    "problemasUrl": "pages/problemas/modulo-5.html",
+    "demoUrl": null
+  },
+  {
+    "id": "modulo-6-circuitos-dc",
+    "sesion": 6,
+    "titulo": "Circuitos de corriente continua",
+    "parte": 1,
+    "estado": "hecho",
+    "resumen": "Resistores, Leyes de Kirchhoff, instrumentos y circuitos RC.",
+    "teoriaUrl": "pages/teoria/modulo-6-circuitos-dc.html",
+    "problemasUrl": "pages/problemas/modulo-6.html",
+    "demoUrl": null
+  },
+  {
+    "id": "modulo-7-campo-fuerza-magnetica",
+    "sesion": 7,
+    "titulo": "Campo y fuerza magnetica",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Fuerza de Lorentz, movimiento de cargas y origen del campo magnetico.",
+    "teoriaUrl": "pages/teoria/modulo-7-campo-fuerza-magnetica.html",
+    "problemasUrl": "pages/problemas/modulo-7.html",
+    "demoUrl": "pages/demostraciones/fuerza-lorentz.html"
+  },
+  {
+    "id": "modulo-8-fuentes-campo-magnetico",
+    "sesion": 8,
+    "titulo": "Fuentes del campo magnetico",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Biot-Savart, campo de corrientes y configuraciones basicas.",
+    "teoriaUrl": "pages/teoria/modulo-8-fuentes-campo-magnetico.html",
+    "problemasUrl": "pages/problemas/modulo-8.html",
+    "demoUrl": null
+  },
+  {
+    "id": "modulo-9-ley-ampere-magnetostatica",
+    "sesion": 9,
+    "titulo": "Ley de Ampere y magnetostatica",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Simetria magnetica, corrientes enlazadas y aplicaciones clasicas.",
+    "teoriaUrl": "pages/teoria/modulo-9-ley-ampere-magnetostatica.html",
+    "problemasUrl": "pages/problemas/modulo-9.html",
+    "demoUrl": null
+  },
+  {
+    "id": "modulo-10-induccion-faraday",
+    "sesion": 10,
+    "titulo": "Induccion electromagnetica y Faraday",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Flujo variable, fem inducida y ley de Lenz.",
+    "teoriaUrl": "pages/teoria/modulo-10-induccion-faraday.html",
+    "problemasUrl": "pages/problemas/modulo-10.html",
+    "demoUrl": "pages/demostraciones/induccion-faraday.html"
+  },
+  {
+    "id": "modulo-11-inductancia-oscilaciones",
+    "sesion": 11,
+    "titulo": "Inductancia y oscilaciones",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Inductores, energia magnetica y oscilaciones LC.",
+    "teoriaUrl": "pages/teoria/modulo-11-inductancia-oscilaciones.html",
+    "problemasUrl": "pages/problemas/modulo-11.html",
+    "demoUrl": null
+  },
+  {
+    "id": "modulo-12-corriente-alterna",
+    "sesion": 12,
+    "titulo": "Corriente alterna",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Senoides, fasores, reactancia y potencia en AC.",
+    "teoriaUrl": "pages/teoria/modulo-12-corriente-alterna.html",
+    "problemasUrl": "pages/problemas/modulo-12.html",
+    "demoUrl": null
+  },
+  {
+    "id": "modulo-13-rlc",
+    "sesion": 13,
+    "titulo": "Circuitos RLC",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Resonancia, ancho de banda y respuesta de circuitos RLC.",
+    "teoriaUrl": "pages/teoria/modulo-13-rlc.html",
+    "problemasUrl": "pages/problemas/modulo-13.html",
+    "demoUrl": "pages/demostraciones/circuito-rlc.html"
+  },
+  {
+    "id": "modulo-14-maxwell-oem",
+    "sesion": 14,
+    "titulo": "Ecuaciones de Maxwell y ondas EM",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Forma integral y diferencial de Maxwell y ecuacion de onda.",
+    "teoriaUrl": "pages/teoria/modulo-14-maxwell-oem.html",
+    "problemasUrl": "pages/problemas/modulo-14.html",
+    "demoUrl": "pages/demostraciones/ondas-em.html"
+  },
+  {
+    "id": "modulo-15-energia-oem",
+    "sesion": 15,
+    "titulo": "Energia y transporte de ondas EM",
+    "parte": 2,
+    "estado": "nuevo",
+    "resumen": "Vector de Poynting, densidad de energia y aplicaciones.",
+    "teoriaUrl": "pages/teoria/modulo-15-energia-oem.html",
+    "problemasUrl": "pages/problemas/modulo-15.html",
+    "demoUrl": null
+  }
+]

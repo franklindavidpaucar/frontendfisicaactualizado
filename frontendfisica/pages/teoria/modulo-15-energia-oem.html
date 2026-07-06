@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sesion XV | Energia OEM</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion XV</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion XV</span>
+          <h1>Energia transportada por ondas electromagneticas</h1>
+          <p class="lead">Densidad de energia en el campo, vector de Poynting e intensidad promedio de radiacion.</p>
+          <figure class="figure figure--medium">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Electromagnetic_wave_EN.svg"
+              alt="Onda electromagnética plana: campo eléctrico E y campo magnético B perpendiculares al vector de Poynting S"
+              style="background:#fff; border-radius:10px; padding:0.75rem;"
+            />
+            <figcaption>Vector de Poynting \(\vec{S} = \frac{1}{\mu_0}(\vec{E}\times\vec{B})\): la energía fluye perpendicular a ambos campos. Fuente: Wikimedia Commons.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Calcular la densidad de energia electromagnetica \(u\) en funcion de \(\vec E\) y \(\vec B\).</li>
+              <li>Interpretar el vector de Poynting \(\vec S\) como flujo de potencia por unidad de area.</li>
+              <li>Determinar la intensidad \(I = \langle S\rangle\) de una onda senoidal.</li>
+              <li>Distinguir energia almacenada localmente de energia transportada por la onda.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conceptos clave</h3>
+            <ul>
+              <li><strong>Densidad de energia electrica:</strong> \(u_E = \tfrac{1}{2}\epsilon_0 E^2\) almacenada en el campo \(\vec E\).</li>
+              <li><strong>Densidad de energia magnetica:</strong> \(u_B = B^2/(2\mu_0)\) almacenada en el campo \(\vec B\).</li>
+              <li><strong>Densidad total:</strong> \(u = u_E + u_B = \tfrac{1}{2}\epsilon_0 E^2 + B^2/(2\mu_0)\).</li>
+              <li><strong>Vector de Poynting:</strong> \(\vec S = \vec E\times\vec B/\mu_0\); su direccion indica el flujo de energia y su magnitud tiene unidades \(\mathrm{W/m^2}\).</li>
+              <li><strong>Intensidad:</strong> \(I = \langle S\rangle\), promedio temporal de la magnitud (o componente) de \(\vec S\) sobre un ciclo completo.</li>
+              <li><strong>Onda plana en el vacio:</strong> \(B = E/c\) y, en promedio, \(u_E = u_B\); la mitad de la energia esta en cada campo.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: densidad de energia y vector de Poynting</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> medio lineal homogeneo; campos macroscopicos; vacio o medio isotropo; descripcion clasica.</p>
+              <p><strong>2. Ley de partida:</strong> energia almacenada en campos y teorema de Poynting (forma diferencial):</p>
+              <p class="formula">\(\dfrac{\partial u}{\partial t} + \nabla\cdot\vec S = -\vec J\cdot\vec E\)</p>
+              <p>con densidad de energia</p>
+              <p class="formula">\(u = \dfrac{1}{2}\epsilon_0 E^2 + \dfrac{1}{2\mu_0}B^2\)</p>
+              <p>y vector de Poynting</p>
+              <p class="formula">\(\vec S = \dfrac{1}{\mu_0}\,\vec E\times\vec B\)</p>
+              <p><strong>3. Desarrollo en el vacio sin corrientes:</strong> para una onda plana con \(\vec E \perp \vec B\) y \(B = E/c\),</p>
+              <p class="formula">\(u = \dfrac{1}{2}\epsilon_0 E^2 + \dfrac{1}{2\mu_0}\dfrac{E^2}{c^2} = \epsilon_0 E^2\)</p>
+              <p>usando \(c^2 = 1/(\mu_0\epsilon_0)\). La magnitud instantanea del vector de Poynting es</p>
+              <p class="formula">\(S = \dfrac{EB}{\mu_0} = \dfrac{E^2}{\mu_0 c} = c\,u\)</p>
+              <p><strong>4. Promedio temporal para onda senoidal:</strong> si \(E = E_0\cos(\omega t)\), entonces \(\langle E^2\rangle = E_0^2/2\). La intensidad queda</p>
+              <p class="formula">\(I = \langle S\rangle = \dfrac{E_0^2}{2\mu_0 c} = \dfrac{1}{2}\,c\,\epsilon_0 E_0^2\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong> \(I = \langle S\rangle \propto E_0^2\); duplicar la amplitud cuadruplica la intensidad.
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong></p>
+              <p class="formula">\([\vec S] = \dfrac{[\vec E][\vec B]}{\mu_0} = \dfrac{(\mathrm{V/m})(\mathrm{T})}{\mathrm{H/m}} = \mathrm{W/m^2}\)</p>
+              <p class="formula">\[u] = \mathrm{J/m^3}\)</p>
+              <p><strong>7. Condiciones de validez:</strong> onda plana, vacio, campos transversales; en medios absorbentes \(I\) decae exponencialmente.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: balance energetico en una onda plana</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis:</strong> onda EM progresiva en el vacio, sin fuentes en la region considerada.</p>
+              <p><strong>2. Ley de partida:</strong> densidades instantaneas \(u_E = \tfrac{1}{2}\epsilon_0 E^2\) y \(u_B = B^2/(2\mu_0)\).</p>
+              <p><strong>3. Desarrollo:</strong> como \(B = E/c\) en todo instante para una onda plana,</p>
+              <p class="formula">\(u_B = \dfrac{E^2}{2\mu_0 c^2} = \dfrac{1}{2}\epsilon_0 E^2 = u_E\)</p>
+              <p>La energia se reparte equitativamente entre los campos electrico y magnetico en cada instante.</p>
+              <p><strong>4. Potencia transportada:</strong> la potencia por unidad de area es \(S = cu = c\epsilon_0 E^2\). Promediando,</p>
+              <p class="formula">\(I = \langle S\rangle = c\,\langle u\rangle = c\,\epsilon_0 \langle E^2\rangle\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong> la intensidad es el flujo medio de energia; no confundirla con la densidad \(u\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong> \([c u] = (\mathrm{m/s})(\mathrm{J/m^3}) = \mathrm{W/m^2}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> onda plana ideal; cerca de fuentes radiantes el flujo puede no ser uniforme.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo corto aplicado</h3>
+            <p>Una onda laser en el vacio tiene \(E_0 = 4.0\times10^4\,\mathrm{V/m}\). La intensidad promedio es</p>
+            <p class="formula">\(I = \dfrac{E_0^2}{2\mu_0 c} = \dfrac{(4.0\times10^4)^2}{2(4\pi\times10^{-7})(3.0\times10^8)} \approx 2.1\times10^9\,\mathrm{W/m^2}\)</p>
+            <p>La densidad de energia instantanea maxima es \(u_{\max} = \epsilon_0 E_0^2 \approx 14\,\mathrm{J/m^3}\), pero el flujo medio que transporta la onda lo da \(I\), no \(u\) sola.</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Confundir densidad de energia \(u\) (J/m³) con intensidad \(I\) (W/m²).</li>
+              <li>Olvidar el factor \(1/2\) al promediar \(E^2\) en una onda senoidal.</li>
+              <li>Usar \(S = EB\) sin dividir por \(\mu_0\) en el SI.</li>
+              <li>Suponer que \(\vec S\) apunta en la direccion de \(\vec E\) o \(\vec B\); apunta segun \(\vec E\times\vec B\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Navegacion del modulo</h3>
+            <div class="page-nav-links">
+              <a class="link" href="../problemas/modulo-15.html">Problemas</a>
+              <a class="link" href="../historia/modulo-15.html">Historia</a>
+              <a class="link" href="../mapa-curso.html">Mapa del curso</a>
+            </div>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Formulas utiles</h3>
+            <p class="formula">\(u = \tfrac{1}{2}\epsilon_0 E^2 + B^2/(2\mu_0)\)</p>
+            <p class="formula">\(\vec S = \vec E\times\vec B/\mu_0\)</p>
+            <p class="formula">\(I = \langle S\rangle\)</p>
+            <p class="formula">\(I = E_0^2/(2\mu_0 c)\)</p>
+            <p class="formula">\(S = cu\) (onda plana instantanea)</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica</h3>
+            <p>Calcula densidad de energia, flujo de Poynting e intensidad en ondas EM del vacio.</p>
+            <a class="link" href="../problemas/modulo-15.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Sesion XV</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

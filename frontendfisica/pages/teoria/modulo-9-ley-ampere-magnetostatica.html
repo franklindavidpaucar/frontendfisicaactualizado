@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modulo 9 | Ley de Ampere y magnetostatica</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Modulo 9</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2</span>
+          <h1>Ley de Ampere y magnetostatica</h1>
+          <p class="lead">Herramienta central para calcular campos magneticos cuando la simetria es fuerte.</p>
+          <figure class="page-figure">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/LC-circuit01.svg" alt="Esquema de circuito con inductancia y condensador" />
+            <figcaption class="note">Diagrama publico de Wikimedia Commons. Referencia teórica: Serway & Jewett; Sears & Zemansky.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Usar la ley de Ampere para corrientes estacionarias.</li>
+              <li>Elegir trayectorias amperianas adecuadas.</li>
+              <li>Resolver casos de solenoides y toroside.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Resumen conceptual</h3>
+            <p>
+              La ley de Ampere conecta la circulacion de \(\vec{B}\) con la corriente encerrada.
+              Es especialmente util cuando la configuracion presenta simetria axial o toroidal.
+            </p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ecuaciones clave</h3>
+            <p class="formula">\(\oint \vec{B} \cdot d\vec{\ell} = \mu_0 I_{\text{enc}}\)</p>
+            <p class="formula">\(B_{\text{solenoide}} = \mu_0 n I\)</p>
+            <p class="formula">\(B_{\text{toroide}} = \frac{\mu_0 N I}{2\pi r}\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo guiado</h3>
+            <p>
+              En un solenoide largo, la curva amperiana se escoge paralela al eje. El tramo interno aporta
+              la mayor contribucion y el externo se desprecia por cancelacion aproximada.
+            </p>
+          </article>
+
+          <article class="content-block">
+            <h3>Desarrollo riguroso</h3>
+            <p>
+              La ley de Ampere es especialmente util cuando la geometria hace constante a \(\vec{B}\cdot d\vec{\ell}\)
+              sobre la curva elegida. En un solenoide ideal, esa simplificacion lleva a \(B\ell = \mu_0 N I\), mientras
+              que en un toroide el campo depende de \(1/r\) y queda confinado dentro del nucleo magnetico.
+            </p>
+          </article>
+
+          <article class="content-block">
+            <h3>Aplicaciones fisicas</h3>
+            <ul>
+              <li>Solenoides de campo uniforme.</li>
+              <li>Toroides y transformadores.</li>
+              <li>Analisis de simetria magnetica en laboratorio.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Elegir una trayectoria sin simetria util.</li>
+              <li>Contar mal las vueltas por unidad de longitud.</li>
+              <li>Confundir corriente total con corriente encerrada.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Mini quiz</h3>
+            <ol>
+              <li>Cuando conviene Ampere en vez de Biot-Savart?</li>
+              <li>Que significa corriente encerrada?</li>
+              <li>Por que el campo de un toroide queda casi confinado?</li>
+            </ol>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Checklist</h3>
+            <ul>
+              <li>Circulacion de campo.</li>
+              <li>Corriente encerrada.</li>
+              <li>Simetria magnetica.</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Problemas relacionados</h3>
+            <p>Practica con solenoides, toros y regiones sin campo neto.</p>
+            <a class="link" href="../problemas/modulo-9.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Modulo 9</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 2</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 2</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 2</h1>
+          <p>Flujo electrico y simetrias gaussianas.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>a) Esfera con carga uniforme (3p)</h3>
+            <p>Esfera de radio \(R\) con carga total \(Q\) uniforme. Calcula \(E\) dentro y fuera.</p>
+            <ol>
+              <li>\(Q_{\text{enc}}=Q(r^3/R^3)\) para \(r&lt;R\).</li>
+              <li>\(E\cdot 4\pi r^2 = Q_{\text{enc}}/\epsilon_0\).</li>
+              <li>\(E = kQr/R^3\) dentro; \(E = kQ/r^2\) fuera.</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>b) Linea infinita (2p)</h3>
+            <p>Linea con densidad lineal \(\lambda\). Campo a distancia \(r\).</p>
+            <ol>
+              <li>Superficie gaussiana cilindrica: \(\Phi_E = E(2\pi r L)\).</li>
+              <li>\(Q_{\text{enc}} = \lambda L\).</li>
+              <li>\(E = \lambda/(2\pi \epsilon_0 r)\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>c) Hoja infinita (2p)</h3>
+            <p>Hoja con densidad superficial \(\sigma\). Campo a cada lado.</p>
+            <ol>
+              <li>Superficie tipo pastilla: \(\Phi_E = 2EA\).</li>
+              <li>\(Q_{\text{enc}} = \sigma A\).</li>
+              <li>\(E = \sigma/(2\epsilon_0)\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>d) Conductor con cavidad (3p)</h3>
+            <p>Esfera conductora con cavidad que contiene \(q\) en el centro. Campo en regiones.</p>
+            <ol>
+              <li>En el metal: \(E=0\).</li>
+              <li>En la cavidad: \(E = kq/r^2\) radial.</li>
+              <li>Fuera: \(E = k(Q_{\text{ext}})/r^2\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>e) Carga en el centro de un cubo (2p)</h3>
+            <p>Carga \(Q\) en el centro de un cubo. Flujo por cada cara.</p>
+            <ol>
+              <li>\(\Phi_{\text{total}} = Q/\epsilon_0\).</li>
+              <li>Por simetria: 6 caras iguales.</li>
+              <li>\(\Phi_{\text{cara}} = Q/(6\epsilon_0)\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>f) Carga en la esquina (2p)</h3>
+            <p>Carga \(Q\) en una esquina de un cubo. Flujo por el cubo.</p>
+            <ol>
+              <li>Ocho cubos comparten la esquina.</li>
+              <li>\(\Phi = Q/(8\epsilon_0)\).</li>
+              <li>Distribucion por simetria en caras adyacentes.</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>g) Flujo conocido (2p)</h3>
+            <p>Una superficie tiene \(\Phi_E = 3.2\times 10^3\,\text{N}\cdot\text{m}^2/\text{C}\). Calcula \(Q_{\text{enc}}\).</p>
+            <ol>
+              <li>\(Q_{\text{enc}} = \epsilon_0 \Phi_E\).</li>
+              <li>\(Q_{\text{enc}} = 8.854\times 10^{-12} \cdot 3.2\times 10^3\).</li>
+              <li>\(Q_{\text{enc}} \approx 2.83\times 10^{-8}\,\text{C}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>h) Cilindro con densidad volumetrica (3p)</h3>
+            <p>Cilindro infinito de radio \(R\) con densidad \(\rho\). Calcula \(E\) dentro y fuera.</p>
+            <ol>
+              <li>\(Q_{\text{enc}} = \rho \pi r^2 L\) para \(r&lt;R\).</li>
+              <li>\(E(2\pi r L) = Q_{\text{enc}}/\epsilon_0\).</li>
+              <li>\(E = \rho r/(2\epsilon_0)\) dentro; \(E = \rho R^2/(2\epsilon_0 r)\) fuera.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 2</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

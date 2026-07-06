@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modulo 3 | Potencial electrico</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Modulo 3</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Semana 3</span>
+          <h1>Potencial electrico</h1>
+          <p class="lead">Energia potencial, gradiente y superficies equipotenciales.</p>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Relacionar trabajo, energia potencial y potencial electrico.</li>
+              <li>Usar V para calcular E mediante gradiente.</li>
+              <li>Calcular potencial de cargas puntuales y distribuciones simples.</li>
+              <li>Interpretar equipotenciales y mapas de potencial.</li>
+              <li>Resolver sistemas de varias cargas con superposicion.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Marco teorico</h3>
+            <p>
+              El potencial es energia por unidad de carga y se define a partir del trabajo del
+              campo electrico. En campos conservativos, la diferencia de potencial no depende
+              de la trayectoria.
+            </p>
+            <div class="callout">El campo siempre apunta hacia potencial decreciente.</div>
+          </article>
+
+          <article class="content-block">
+            <h3>Relaciones fundamentales</h3>
+            <p class="formula">\(V = U/q\)</p>
+            <p class="formula">\(\Delta V = -\int \vec{E} \cdot d\vec{l}\)</p>
+            <p class="formula">\(\vec{E} = -\nabla V\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Potencial de cargas puntuales</h3>
+            <p>
+              Para una carga puntual, el potencial decrece como 1/r. Para varias cargas, se
+              suman escalarmente los potenciales.
+            </p>
+            <p class="formula">\(V = k Q / r\)</p>
+            <p class="formula">\(V_{\text{total}} = \sum_i k q_i / r_i\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Energia potencial del sistema</h3>
+            <p>
+              La energia potencial de varias cargas se obtiene sumando las interacciones
+              par a par sin duplicar terminos. Esto evita errores de conteo.
+            </p>
+            <p class="formula">\(U = \tfrac{1}{2} \sum_i q_i V_i\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo guiado</h3>
+            <p>
+              Dos cargas puntuales q1 y q2 estan separadas por r12. Se calcula el potencial
+              en un punto P y luego la energia potencial de una tercera carga q0.
+            </p>
+            <ol>
+              <li>Calcula \(V(P) = k q_1 / r_1 + k q_2 / r_2\).</li>
+              <li>Obtiene \(U = q_0 V(P)\).</li>
+              <li>Analiza el signo segun la configuracion.</li>
+            </ol>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejercicios rapidos (con respuesta)</h3>
+            <ol>
+              <li>\(Q=3\times 10^{-6}\,\text{C}\), \(r=0.5\,\text{m}\): \(V \approx 5.4\times 10^4\,\text{V}\).</li>
+              <li>\(V=4x^2\): \(E_x = -dV/dx = -8x\).</li>
+              <li>Trabajo: \(W = q\Delta V\).</li>
+            </ol>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Checklist de estudio</h3>
+            <ul>
+              <li>Superposicion escalar de V.</li>
+              <li>Relacion E = -grad V.</li>
+              <li>Energia de sistemas de cargas.</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Errores comunes</h3>
+            <p>Olvidar el signo de Delta V o sumar energias sin el factor 1/2.</p>
+          </div>
+          <div class="side-card">
+            <h3>Demostracion recomendada</h3>
+            <p>Revisa como se obtiene potencial desde el campo.</p>
+            <a class="link" href="../demostraciones/potencial.html">Ir a demostracion</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Modulo 3</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

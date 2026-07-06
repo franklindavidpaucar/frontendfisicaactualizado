@@ -1,0 +1,60 @@
+{
+  "terminos": [
+    {
+      "termino": "Campo electrico",
+      "definicion": "Vector que representa la fuerza por unidad de carga de prueba."
+    },
+    {
+      "termino": "Flujo electrico",
+      "definicion": "Medida de lineas de campo que atraviesan una superficie."
+    },
+    {
+      "termino": "Potencial electrico",
+      "definicion": "Energia potencial por unidad de carga."
+    },
+    {
+      "termino": "Capacitancia",
+      "definicion": "Relacion entre carga almacenada y diferencia de potencial."
+    },
+    {
+      "termino": "FEM",
+      "definicion": "Fuerza electromotriz, energia por unidad de carga entregada por una fuente."
+    },
+    {
+      "termino": "Ley de Ohm",
+      "definicion": "Relacion lineal entre voltaje, corriente y resistencia."
+    },
+    {
+      "termino": "Fuerza de Lorentz",
+      "definicion": "Fuerza sobre una carga en movimiento dentro de campos electricos y magneticos."
+    },
+    {
+      "termino": "Biot-Savart",
+      "definicion": "Ley que calcula el campo magnetico debido a un elemento de corriente."
+    },
+    {
+      "termino": "Corriente encerrada",
+      "definicion": "Corriente total que atraviesa la superficie delimitada por una trayectoria cerrada."
+    },
+    {
+      "termino": "Inductancia",
+      "definicion": "Capacidad de una bobina o circuito para oponerse a cambios en la corriente."
+    },
+    {
+      "termino": "Impedancia",
+      "definicion": "Oposicion total de un circuito AC al paso de corriente alterna."
+    },
+    {
+      "termino": "Resonancia",
+      "definicion": "Condicion en la que las reactancias inductiva y capacitiva se cancelan."
+    },
+    {
+      "termino": "Vector de Poynting",
+      "definicion": "Vector que describe el flujo de energia transportada por una onda electromagnetica."
+    },
+    {
+      "termino": "Corriente de desplazamiento",
+      "definicion": "Termino de Maxwell que completa la ley de Ampere en campos variables."
+    }
+  ]
+}

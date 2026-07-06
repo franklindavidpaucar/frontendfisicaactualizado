@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostración | Energía en un capacitor</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="index.html">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Capacitancia</p>
+            <h1>Energía almacenada en un capacitor</h1>
+            <p class="lead">Integramos el trabajo incremental \(dW=V(q)\,dq\) durante la carga y obtenemos las tres formas equivalentes de la energía almacenada.</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="index.html">Volver al hub</a>
+              <a class="btn ghost" href="faraday-lenz.html">Siguiente: Faraday–Lenz</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="signal"><span></span><span></span><span></span></div>
+            <h2>Resultado</h2>
+            <p class="formula">\(\displaystyle U=\frac{Q^2}{2C}=\tfrac{1}{2}CV^2=\tfrac{1}{2}QV\)</p>
+            <p>Se interpreta como energía del campo eléctrico entre las placas.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="demo-layout">
+            <div class="demo-list">
+          <article class="demo-step">
+            <h3>1. Definicion del trabajo</h3>
+            <p>Para cargar un capacitor no se coloca toda la carga de una vez. Se agrega un elemento diferencial \(dq\) sobre una carga ya existente \(q\).</p>
+            <p>El trabajo diferencial para mover ese elemento desde el infinito hasta la placa es:</p>
+            <p class="formula">\(dW = V(q)\,dq\)</p>
+            <p>Por tanto, el trabajo total se obtiene sumando desde \(q=0\) hasta \(q=Q\):</p>
+            <p class="formula">\(W = \int_0^Q V(q)\,dq\)</p>
+          </article>
+          <article class="demo-step">
+            <h3>2. Relacion V(q)</h3>
+            <p>Para un capacitor ideal, la diferencia de potencial al tener carga \(q\) es:</p>
+            <p class="formula">\(V(q) = \frac{q}{C}\)</p>
+            <p>La sustituimos en la integral del trabajo:</p>
+            <p class="formula">\(W = \int_0^Q \frac{q}{C}\,dq\)</p>
+          </article>
+          <article class="demo-step">
+            <h3>3. Integracion paso a paso</h3>
+            <p>La constante \(1/C\) sale de la integral:</p>
+            <p class="formula">\(W = \frac{1}{C} \int_0^Q q\,dq\)</p>
+            <p>Integramos \(q\):</p>
+            <p class="formula">\(\int q\,dq = \tfrac{1}{2}q^2\)</p>
+            <p>Evaluando entre los límites:</p>
+            <p class="formula">\(W = \frac{1}{C}\left[\tfrac{1}{2}q^2\right]_0^Q = \frac{1}{C}\left(\tfrac{1}{2}Q^2 - 0\right)\)</p>
+            <p class="formula">\(W = \frac{Q^2}{2C}\)</p>
+          </article>
+          <article class="demo-step">
+            <h3>4. Formas equivalentes</h3>
+            <p>Ahora sustituimos \(Q = CV\) para expresar la energía en función de voltaje o carga.</p>
+            <p>Si \(Q = CV\), entonces:</p>
+            <p class="formula">\(U = \frac{Q^2}{2C} = \frac{(CV)^2}{2C}\)</p>
+            <p class="formula">\(U = \tfrac{1}{2}CV^2\)</p>
+            <p>Y usando \(Q=CV\) otra vez:</p>
+            <p class="formula">\(U = \tfrac{1}{2}CV^2 = \tfrac{1}{2}QV\)</p>
+          </article>
+          <article class="demo-step">
+            <h3>5. Interpretacion fisica</h3>
+            <p>La energía no “queda” en la carga sola, sino en el campo eléctrico generado entre las placas. Por eso, al descargar el capacitor, esa energía puede transformarse en calor, luz o movimiento.</p>
+            <p class="note">Si el capacitor está conectado a una batería, \(V\) se mantiene fijo. Si está aislado, \(Q\) se mantiene fijo. Esa diferencia cambia cómo varía \(U\) al introducir un dieléctrico.</p>
+          </article>
+            </div>
+            <aside class="demo-aside">
+              <div class="side-card">
+                <h3>Idea física</h3>
+                <p>La energía almacenada es el trabajo requerido para “armar” el sistema de cargas contra el campo eléctrico que va creciendo durante la carga.</p>
+              </div>
+              <div class="side-card">
+                <h3>Puntos de control</h3>
+                <ul>
+                  <li>Usar \(V(q)=q/C\) mientras se carga (no \(V=Q/C\) desde el inicio).</li>
+                  <li>Integrar desde \(0\) hasta \(Q\).</li>
+                  <li>Comparar formas: \(U\sim Q^2\) a \(C\) fijo.</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Energia en capacitor</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

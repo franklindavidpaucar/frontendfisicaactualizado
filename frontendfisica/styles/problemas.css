@@ -1,0 +1,61 @@
+.problem-grid {
+  display: grid;
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.problem-section {
+  display: grid;
+  gap: 1rem;
+}
+
+.problem-section > h2 {
+  font-size: 1.35rem;
+  margin-top: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.problem-back-link {
+  margin-bottom: 1.5rem;
+}
+
+.problem-card details {
+  margin-top: 0.85rem;
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.problem-card details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent-strong);
+}
+
+.problem-card details[open] summary {
+  margin-bottom: 0.65rem;
+}
+
+.problem-card {
+  background: var(--surface);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.problem-card h3 {
+  margin-bottom: 0.6rem;
+}
+
+.problem-card ol,
+.problem-card ul {
+  padding-left: 1.2rem;
+}
+
+.practice-list {
+  display: grid;
+  gap: 0.6rem;
+}

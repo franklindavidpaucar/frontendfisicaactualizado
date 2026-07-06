@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sesion XII | Corriente alterna</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion XII</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion XII</span>
+          <h1>Corriente alterna</h1>
+          <p class="lead">Senales sinusoidales, valores eficaces, reactancia e impedancia en regimen permanente.</p>
+          <figure class="figure figure--medium">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Sine_voltage.svg"
+              alt="Señal sinusoidal de corriente alterna: voltaje en función del tiempo"
+              style="background:#fff; border-radius:10px; padding:0.5rem;"
+            />
+            <figcaption>Señal alterna sinusoidal — voltaje V(t) = V₀ sin(ωt). Fuente: Wikimedia Commons.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Describir voltaje y corriente alternos con la forma \(v(t)=V_0\sin(\omega t+\phi)\).</li>
+              <li>Calcular valores eficaces (RMS) a partir de la definicion integral.</li>
+              <li>Determinar reactancias \(X_L=\omega L\) y \(X_C=1/(\omega C)\) e impedancia total \(Z\).</li>
+              <li>Evaluar potencia promedio con \(P_{\mathrm{avg}}=V_{\mathrm{rms}}I_{\mathrm{rms}}\cos\phi\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conceptos clave</h3>
+            <ul>
+              <li><strong>Senal sinusoidal:</strong> \(v(t)=V_0\sin(\omega t+\phi)\), con amplitud pico \(V_0\), frecuencia angular \(\omega=2\pi f\) y fase \(\phi\).</li>
+              <li><strong>Valor eficace (RMS):</strong> \(V_{\mathrm{rms}}=\sqrt{\langle v^2\rangle}\), equivalente al valor DC que disipa la misma potencia en una resistencia.</li>
+              <li><strong>Reactancia inductiva:</strong> \(X_L=\omega L\); la corriente atrasa al voltaje en \(\pi/2\) en un inductor ideal.</li>
+              <li><strong>Reactancia capacitiva:</strong> \(X_C=1/(\omega C)\); la corriente adelanta al voltaje en \(\pi/2\) en un capacitor ideal.</li>
+              <li><strong>Impedancia:</strong> en un circuito serie, \(Z=\sqrt{R^2+(X_L-X_C)^2}\); relaciona amplitudes mediante \(V_0=Z I_0\).</li>
+              <li><strong>Potencia promedio:</strong> solo la componente en fase disipa energia: \(P_{\mathrm{avg}}=V_{\mathrm{rms}}I_{\mathrm{rms}}\cos\phi\), donde \(\phi\) es el angulo entre \(v\) e \(i\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: valor eficace de una senoidal</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> senal periodica puramente sinusoidal \(v(t)=V_0\sin(\omega t+\phi)\); periodo \(T=2\pi/\omega\); medicion en regimen estacionario.</p>
+              <p><strong>2. Ley de partida:</strong> definicion del valor cuadratico medio (RMS):</p>
+              <p class="formula">\(V_{\mathrm{rms}} = \sqrt{\dfrac{1}{T}\int_0^T v^2(t)\,dt}\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> elevando al cuadrado la senoidal,</p>
+              <p class="formula">\(v^2(t)=V_0^2\sin^2(\omega t+\phi)=V_0^2\dfrac{1-\cos[2(\omega t+\phi)]}{2}\)</p>
+              <p>La integral de \(\cos[2(\omega t+\phi)]\) sobre un periodo completo es cero.</p>
+              <p><strong>4. Integrales y limites:</strong></p>
+              <p class="formula">\(\int_0^T v^2(t)\,dt = \dfrac{V_0^2}{2}\int_0^T \bigl[1-\cos(2\omega t+2\phi)\bigr]\,dt = \dfrac{V_0^2}{2}\,T\)</p>
+              <p>Sustituyendo en la definicion RMS:</p>
+              <p class="formula">\(V_{\mathrm{rms}} = \sqrt{\dfrac{1}{T}\cdot\dfrac{V_0^2 T}{2}} = \dfrac{V_0}{\sqrt{2}}\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(V_{\mathrm{rms}} = V_0/\sqrt{2}\) (analogamente \(I_{\mathrm{rms}}=I_0/\sqrt{2}\) para \(i(t)=I_0\sin(\omega t+\phi_i)\)).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong> \([V_{\mathrm{rms}}]=\mathrm{V}\), coherente porque la integral de \(v^2\) tiene unidades \(\mathrm{V^2\cdot s}\) y al dividir por \(T\) queda \(\mathrm{V^2}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> forma sinusoidal exacta, periodo bien definido, promediado sobre un ciclo completo (o un numero entero de ciclos).</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: reactancia, impedancia y potencia promedio</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> elementos lineales ideales; corriente \(i(t)=I_0\sin(\omega t)\); voltajes estacionarios en R, L y C; circuito serie con \(R\), \(L\) y \(C\).</p>
+              <p><strong>2. Ley de partida:</strong> relaciones constitutivas en AC:</p>
+              <p class="formula">\(v_R = Ri,\quad v_L = L\dfrac{di}{dt},\quad i_C = C\dfrac{dv_C}{dt}\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> para \(i(t)=I_0\sin(\omega t)\):</p>
+              <p class="formula">\(v_L = \omega L I_0\cos(\omega t)=\omega L I_0\sin\!\left(\omega t+\dfrac{\pi}{2}\right)\Rightarrow X_L=\omega L\)</p>
+              <p class="formula">\(v_C = \dfrac{I_0}{\omega C}\sin\!\left(\omega t-\dfrac{\pi}{2}\right)\Rightarrow X_C=\dfrac{1}{\omega C}\)</p>
+              <p>En serie, las caidas reactivas se restan y la impedancia total es</p>
+              <p class="formula">\(Z=\sqrt{R^2+(X_L-X_C)^2}\)</p>
+              <p><strong>4. Integrales y limites (potencia promedio):</strong> con \(v(t)=V_0\sin(\omega t)\) e \(i(t)=I_0\sin(\omega t-\phi)\),</p>
+              <p class="formula">\(P_{\mathrm{avg}}=\dfrac{1}{T}\int_0^T v(t)\,i(t)\,dt=\dfrac{V_0 I_0}{2}\cos\phi\)</p>
+              <p>Usando \(V_{\mathrm{rms}}=V_0/\sqrt{2}\) e \(I_{\mathrm{rms}}=I_0/\sqrt{2}\):</p>
+              <p class="formula">\(P_{\mathrm{avg}}=V_{\mathrm{rms}}\,I_{\mathrm{rms}}\cos\phi\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(X_L=\omega L\), \(X_C=1/(\omega C)\), \(Z=\sqrt{R^2+(X_L-X_C)^2}\), \(P_{\mathrm{avg}}=V_{\mathrm{rms}}I_{\mathrm{rms}}\cos\phi\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong> \([X_L]=[\omega L]=\mathrm{s^{-1}\cdot H}=\Omega\); \([X_C]=1/(\omega C)=\Omega\); \([P_{\mathrm{avg}}]=\mathrm{V\cdot A}=\mathrm{W}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> linealidad, regimen permanente sinusoidal, elementos lumped y ausencia de efectos no lineales o de alta frecuencia parasitos dominantes.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo corto aplicado</h3>
+            <p>Una fuente entrega \(v(t)=170\sin(377t)\,\mathrm{V}\) (equivalente a \(120\,\mathrm{V}\) RMS a \(60\,\mathrm{Hz}\)) a un circuito serie con \(R=30\,\Omega\), \(L=0.10\,\mathrm{H}\) y \(C=100\,\mu\mathrm{F}\).</p>
+            <p class="formula">\(\omega=377\,\mathrm{rad/s},\quad X_L=\omega L=37.7\,\Omega,\quad X_C=\dfrac{1}{\omega C}=26.5\,\Omega\)</p>
+            <p class="formula">\(Z=\sqrt{30^2+(37.7-26.5)^2}=\sqrt{30^2+11.2^2}\approx 32.0\,\Omega\)</p>
+            <p class="formula">\(I_{\mathrm{rms}}=\dfrac{V_{\mathrm{rms}}}{Z}=\dfrac{120}{32.0}\approx 3.75\,\mathrm{A}\)</p>
+            <p>Como \(X_L>X_C\), el circuito es inductivo y la corriente atrasa al voltaje.</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Usar el valor pico \(V_0\) como si fuera el valor eficace en calculos de potencia.</li>
+              <li>Sumar resistencias y reactancias aritmeticamente en lugar de usar \(Z=\sqrt{R^2+(X_L-X_C)^2}\).</li>
+              <li>Olvidar que \(\cos\phi\) reduce la potencia promedio cuando hay desfase.</li>
+              <li>Confundir frecuencia \(f\) con frecuencia angular \(\omega=2\pi f\) al calcular \(X_L\) o \(X_C\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Navegacion del modulo</h3>
+            <div class="page-nav-links">
+              <a class="link" href="../problemas/modulo-12.html">Problemas</a>
+              <a class="link" href="../historia/modulo-12.html">Historia</a>
+              <a class="link" href="../mapa-curso.html">Mapa del curso</a>
+            </div>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Formulas utiles</h3>
+            <p class="formula">\(v(t)=V_0\sin(\omega t+\phi)\)</p>
+            <p class="formula">\(V_{\mathrm{rms}}=V_0/\sqrt{2}\)</p>
+            <p class="formula">\(X_L=\omega L,\; X_C=1/(\omega C)\)</p>
+            <p class="formula">\(Z=\sqrt{R^2+(X_L-X_C)^2}\)</p>
+            <p class="formula">\(P_{\mathrm{avg}}=V_{\mathrm{rms}}I_{\mathrm{rms}}\cos\phi\)</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica</h3>
+            <p>Resuelve problemas de RMS, reactancia e impedancia en AC.</p>
+            <a class="link" href="../problemas/modulo-12.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Sesion XII</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 8</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 8</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 8</h1>
+          <p>Biot-Savart, alambres rectos, espiras y solenoides.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>1. Campo Magnético de un Segmento de Corriente Rectilíneo Finito</h3>
+            <p>Un conductor recto de longitud finita \(2L\) transporta una corriente estacionaria \(I\). Calcule, mediante la ley de Biot-Savart, el vector campo magnético \(\vec{B}\) en un punto \(P\) ubicado sobre la mediatriz del segmento a una distancia perpendicular \(d\).</p>
+            <details>
+              <summary>Resolución paso a paso</summary>
+              <p>Situamos el conductor sobre el eje Z, desde \(z = -L\) hasta \(z = L\). El punto \(P\) está en \((x = d, y = 0, z = 0)\).</p>
+              <p>Por la ley de Biot-Savart:</p>
+              <p class="formula">\(d\vec{B} = \dfrac{\mu_0 I}{4\pi} \dfrac{d\vec{\ell} \times \hat{r}}{r^2}\)</p>
+              <p>Donde:</p>
+              <ul>
+                <li>\(d\vec{\ell} = dz'\,\hat{k}\)</li>
+                <li>\(\vec{r}' = z'\hat{k}\) (posición de la corriente) y \(\vec{r} = d\hat{i}\) (posición de \(P\))</li>
+                <li>El vector de distancia es \(\vec{R} = \vec{r} - \vec{r}' = d\hat{i} - z'\hat{k}\), con magnitud \(R = \sqrt{d^2 + z'^2}\)</li>
+                <li>El vector unitario es \(\hat{r} = \vec{R}/R\)</li>
+              </ul>
+              <p>Evaluamos el producto vectorial:</p>
+              <p class="formula">\(d\vec{\ell} \times \vec{R} = (dz'\,\hat{k}) \times (d\hat{i} - z'\hat{k}) = d\cdot dz'\,\hat{j}\)</p>
+              <p>Sustituyendo en Biot-Savart:</p>
+              <p class="formula">\(dB = \dfrac{\mu_0 I d}{4\pi} \dfrac{dz'}{(d^2 + z'^2)^{3/2}}\)</p>
+              <p>Integramos sobre todo el alambre (desde \(-L\) hasta \(L\)):</p>
+              <p class="formula">\(B = \dfrac{\mu_0 I d}{4\pi} \int_{-L}^{L} \dfrac{dz'}{(d^2 + z'^2)^{3/2}} = \dfrac{\mu_0 I d}{4\pi} \left[ \dfrac{z'}{d^2\sqrt{d^2 + z'^2}} \right]_{-L}^{L}\)</p>
+              <p class="formula">\(B = \dfrac{\mu_0 I}{4\pi d} \left( \dfrac{L}{\sqrt{d^2 + L^2}} - \dfrac{-L}{\sqrt{d^2 + L^2}} \right) = \dfrac{\mu_0 I L}{2\pi d \sqrt{d^2 + L^2}}\)</p>
+              <p><strong>Resultado final:</strong> El campo apunta en dirección antihoraria por la regla de la mano derecha (\(\hat{j}\) en el punto \(P\)):</p>
+              <p class="formula">\(\vec{B} = \dfrac{\mu_0 I L}{2\pi d \sqrt{d^2 + L^2}}\,\hat{j}\)</p>
+            </details>
+          </article>
+
+          <article class="problem-card">
+            <h3>2. Campo en el Eje de las Bobinas de Helmholtz</h3>
+            <p>Un sistema de bobinas de Helmholtz consta de dos bobinas circulares idénticas de radio \(R\), coaxiales y separadas por una distancia igual a su radio \(R\). Si cada bobina tiene \(N\) espiras y transporta una corriente \(I\) en el mismo sentido, determine la magnitud del campo magnético en el punto medio del eje coaxial que las une.</p>
+            <details>
+              <summary>Resolución paso a paso</summary>
+              <p>El campo de una sola bobina circular de radio \(R\) en su eje a una distancia \(z\) de su centro es:</p>
+              <p class="formula">\(B(z) = \dfrac{\mu_0 N I R^2}{2(R^2 + z^2)^{3/2}}\)</p>
+              <p>Colocamos el origen en el punto medio entre las bobinas. La bobina 1 está en \(z = -R/2\) y la bobina 2 en \(z = R/2\).</p>
+              <p>En el origen (\(z = 0\)), la distancia a ambas bobinas es \(|d| = R/2\). Dado que las corrientes circulan en la misma dirección, sus campos magnéticos se suman:</p>
+              <p class="formula">\(B_{\text{total}} = B_1(R/2) + B_2(-R/2) = 2 \cdot \left[ \dfrac{\mu_0 N I R^2}{2(R^2 + (R/2)^2)^{3/2}} \right]\)</p>
+              <p>Simplificamos el denominador:</p>
+              <p class="formula">\(R^2 + \dfrac{R^2}{4} = \dfrac{5}{4}R^2 \Rightarrow \left(\dfrac{5}{4}R^2\right)^{3/2} = \dfrac{5\sqrt{5}}{8}R^3\)</p>
+              <p>Sustituyendo:</p>
+              <p class="formula">\(B_{\text{total}} = \dfrac{\mu_0 N I R^2}{\dfrac{5\sqrt{5}}{8}R^3} = \left(\dfrac{8}{5\sqrt{5}}\right) \dfrac{\mu_0 N I}{R} \approx 0.716 \dfrac{\mu_0 N I}{R}\)</p>
+              <p><strong>Resultado final:</strong></p>
+              <p class="formula">\(B_{\text{total}} = \dfrac{8\mu_0 N I}{5\sqrt{5} R}\)</p>
+            </details>
+          </article>
+
+          <article class="problem-card">
+            <h3>3. Campo de un Solenoide Finito</h3>
+            <p>Un solenoide cilíndrico de longitud \(L\) y radio \(R\) tiene \(N\) espiras arrolladas uniformemente y transporta una corriente \(I\). Halle el campo magnético en un punto de su eje de simetría en función de los ángulos \(\theta_1\) y \(\theta_2\) subtendidos por los extremos de la bobina desde dicho punto.</p>
+            <details>
+              <summary>Resolución paso a paso</summary>
+              <p>Consideramos el solenoide dividido en espiras diferenciales de ancho \(dz\). La corriente en un tramo es \(dI = \frac{N}{L} I dz = n I dz\), donde \(n\) es la densidad de espiras.</p>
+              <p>El campo diferencial en el eje a una distancia \(z\) es:</p>
+              <p class="formula">\(dB = \dfrac{\mu_0 R^2 dI}{2(R^2 + z^2)^{3/2}} = \dfrac{\mu_0 R^2 n I dz}{2(R^2 + z^2)^{3/2}}\)</p>
+              <p>Hacemos el cambio de variable trigonométrico, definiendo \(\tan\theta = R/z\) o bien \(z = R\cot\theta\), lo que implica \(dz = -R\csc^2\theta d\theta\):</p>
+              <p class="formula">\(R^2 + z^2 = R^2(1 + \cot^2\theta) = R^2\csc^2\theta\)</p>
+              <p class="formula">\(dB = \dfrac{\mu_0 R^2 n I (-R\csc^2\theta d\theta)}{2(R^3\csc^3\theta)} = -\dfrac{1}{2}\mu_0 n I \sin\theta d\theta\)</p>
+              <p>Integrando desde \(\theta_1\) hasta \(\theta_2\):</p>
+              <p class="formula">\(B = \int_{\theta_1}^{\theta_2} -\dfrac{1}{2}\mu_0 n I \sin\theta d\theta = \dfrac{1}{2}\mu_0 n I (\cos\theta_2 - \cos\theta_1)\)</p>
+              <p><strong>Resultado final:</strong></p>
+              <p class="formula">\(B = \dfrac{\mu_0 N I}{2L} (\cos\theta_2 - \cos\theta_1)\)</p>
+            </details>
+          </article>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 8</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

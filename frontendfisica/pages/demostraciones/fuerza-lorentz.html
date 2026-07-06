@@ -1,0 +1,131 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostracion | Fuerza de Lorentz</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion VII · Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-7-campo-fuerza-magnetica.html">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Demostracion: fuerza de Lorentz y movimiento circular</h1>
+          <p>Derivacion del radio de curvatura a partir de la segunda ley de Newton y \(\vec F = q\,\vec v \times \vec B\).</p>
+        </div>
+
+        <figure class="figure figure--medium">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lorentz_force.svg" alt="Fuerza de Lorentz sobre una carga en movimiento en campo magnético" style="background:#fff;border-radius:10px;padding:0.5rem;" />
+          <figcaption>Carga en movimiento perpendicular a un campo magnetico uniforme.</figcaption>
+        </figure>
+
+        <div class="demo-layout">
+          <div class="demo-list">
+            <article class="demo-step">
+              <h3>1. Hipotesis / supuestos</h3>
+              <div class="proof-block">
+                <p>Carga puntual \(q\) y masa \(m\); campo \(\vec B\) uniforme y constante; \(\vec v \perp \vec B\); dinamica clasica (\(v \ll c\)); sin \(\vec E\) externo ni rozamiento.</p>
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>2. Ley de partida</h3>
+              <p>Segunda ley de Newton con fuerza de Lorentz:</p>
+              <p class="formula">\(m\dfrac{d\vec v}{dt} = q\,\vec v \times \vec B\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>3. Desarrollo algebraico</h3>
+              <p>Como \(\vec v \perp \vec B\), la magnitud de la fuerza es constante:</p>
+              <p class="formula">\(|\vec F| = |q|\,v\,B\)</p>
+              <p>En movimiento circular uniforme, la aceleracion centripeta es \(a_c = v^2/r\). Entonces:</p>
+              <p class="formula">\(m\dfrac{v^2}{r} = |q|\,v\,B\)</p>
+              <p>Cancelando un factor \(v\):</p>
+              <p class="formula">\(r = \dfrac{m v}{|q|\,B}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>4. Integrales con limites explicitos</h3>
+              <p>La rapidez es constante porque \(\vec F \perp \vec v\). La distancia recorrida en un periodo \(T\) es la circunferencia:</p>
+              <p class="formula">\(2\pi r = \int_0^T v\,dt = vT\)</p>
+              <p>Por lo tanto:</p>
+              <p class="formula">\(T = \dfrac{2\pi r}{v} = \dfrac{2\pi m}{|q|\,B}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>5. Resultado final</h3>
+              <div class="proof-result">
+                <strong>Radio de curvatura:</strong> \(r = \dfrac{m v}{|q|\,B}\)<br />
+                <strong>Periodo ciclotronico:</strong> \(T = \dfrac{2\pi m}{|q|\,B}\) (independiente de \(v\) en el modelo ideal).
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>6. Verificacion dimensional</h3>
+              <p class="formula">\([r] = \dfrac{\mathrm{kg}\cdot\mathrm{m/s}}{\mathrm{C}\cdot\mathrm{T}} = \mathrm{m}\)</p>
+              <p>Con \(1\,\mathrm{T} = 1\,\mathrm{kg/(A\cdot s^2)}\) y \(1\,\mathrm{C} = 1\,\mathrm{A\cdot s}\).</p>
+              <p class="formula">\([T] = \dfrac{\mathrm{kg}}{\mathrm{C}\cdot\mathrm{T}} = \mathrm{s}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>7. Condiciones de validez</h3>
+              <p>Campo uniforme, movimiento perpendicular al campo, particula aislada, velocidades no relativistas y ausencia de fuerzas disipativas.</p>
+            </article>
+          </div>
+
+          <aside class="demo-aside">
+            <div class="side-card">
+              <h3>Que observar</h3>
+              <ul>
+                <li>Desvio curvo cuando \(\vec v \perp \vec B\).</li>
+                <li>Radio proporcional a \(v\) y a \(m\).</li>
+                <li>Sentido invertido si cambia el signo de \(q\).</li>
+              </ul>
+            </div>
+            <div class="side-card">
+              <h3>Enlaces</h3>
+              <p><a class="link" href="../teoria/modulo-7-campo-fuerza-magnetica.html">Teoria Sesion VII</a></p>
+              <p><a class="link" href="../problemas/modulo-7.html">Problemas</a></p>
+            </div>
+          </aside>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Fuerza de Lorentz</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

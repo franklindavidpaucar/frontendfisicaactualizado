@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modulo 5 | Corriente y circuitos</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Modulo 5</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Semana 5</span>
+          <h1>Corriente y circuitos</h1>
+          <p class="lead">Movimiento de cargas, resistencia, FEM y potencia.</p>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Definir corriente, densidad de corriente y velocidad de deriva.</li>
+              <li>Conectar Ohm microscopico con resistividad.</li>
+              <li>Calcular resistencia por geometria y temperatura.</li>
+              <li>Analizar fuentes reales y potencia en circuitos simples.</li>
+              <li>Interpretar graficas V-I de materiales.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Marco teorico</h3>
+            <p>
+              La corriente es el flujo ordenado de carga. A nivel microscopico, la densidad de
+              corriente se relaciona con el campo mediante la conductividad del material.
+            </p>
+            <div class="callout">La potencia puede expresarse como P = I^2 * R.</div>
+          </article>
+
+          <article class="content-block">
+            <h3>Formulas basicas</h3>
+            <p class="formula">\(I = \Delta Q / \Delta t\)</p>
+            <p class="formula">\(\vec{J} = I/A\)</p>
+            <p class="formula">\(\vec{J} = \sigma \vec{E}\)</p>
+            <p class="formula">\(R = \rho L/A\)</p>
+            <p class="formula">\(V = IR\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion clave (Ohm microscopico)</h3>
+            <p>
+              La ley de Ohm surge de relacionar J = n q v_d con la fuerza de arrastre en el
+              material. Se obtiene J = sigma E y por geometria se llega a V = I R.
+            </p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo guiado</h3>
+            <p>
+              Un alambre de cobre con longitud L y area A conduce una corriente I. Se calcula
+              la diferencia de potencial y la potencia disipada.
+            </p>
+            <p class="formula">\(P = I^2 R\)</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejercicios rapidos (con respuesta)</h3>
+            <ol>
+              <li>\(I=2\,\text{A}\), \(A=10^{-6}\,\text{m}^2\): \(J=2\times 10^6\,\text{A/m}^2\).</li>
+              <li>\(\rho=1.7\times 10^{-8}\), \(L=2\,\text{m}\), \(A=10^{-6}\): \(R=0.034\,\Omega\).</li>
+              <li>\(R=5\,\Omega\), \(I=0.4\,\text{A}\): \(P=0.8\,\text{W}\).</li>
+            </ol>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Checklist de estudio</h3>
+            <ul>
+              <li>Densidad de corriente y velocidad de deriva.</li>
+              <li>Resistividad y temperatura.</li>
+              <li>Fuentes reales y potencia.</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Errores comunes</h3>
+            <p>Usar A incorrecta o mezclar unidades de resistividad.</p>
+          </div>
+          <div class="side-card">
+            <h3>Problemas sugeridos</h3>
+            <p>Practica con el banco de problemas del modulo 5.</p>
+            <a class="link" href="../problemas/modulo-5.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Modulo 5</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

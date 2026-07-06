@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sesion VII | Campo y fuerza magnetica</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion VII</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion VII</span>
+          <h1>Campo y fuerza magnetica</h1>
+          <p class="lead">Fuerza de Lorentz, movimiento de cargas en campos uniformes y fuerza sobre conductores con corriente.</p>
+          <figure class="figure figure--medium">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Lorentz_force.svg"
+              alt="Fuerza de Lorentz sobre una partícula cargada en movimiento dentro de un campo magnético"
+              style="background:#fff; border-radius:10px; padding:0.5rem;"
+            />
+            <figcaption>Fuerza de Lorentz: desviación perpendicular de una carga moviéndose en campo magnético uniforme. Fuente: Wikimedia Commons.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Calcular la fuerza magnetica sobre una carga puntual en movimiento.</li>
+              <li>Determinar radio, periodo y frecuencia ciclotronica en movimiento circular uniforme.</li>
+              <li>Aplicar la fuerza sobre un conductor recto con corriente en presencia de \(\vec B\).</li>
+              <li>Interpretar direcciones vectoriales con la regla de la mano derecha.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conceptos clave</h3>
+            <ul>
+              <li><strong>Campo magnetico \(\vec B\):</strong> vector que describe la accion magnetica sobre cargas en movimiento. Unidad SI: tesla (T).</li>
+              <li><strong>Fuerza de Lorentz:</strong> \(\vec F = q\,\vec v \times \vec B\). Es perpendicular a \(\vec v\) y a \(\vec B\).</li>
+              <li><strong>Magnitud:</strong> \(|\vec F| = |q|\,v\,B\,\sin\theta\), con \(\theta\) el angulo entre \(\vec v\) y \(\vec B\).</li>
+              <li><strong>Trabajo nulo:</strong> \(\vec F \perp \vec v \Rightarrow \vec F\cdot\vec v = 0\); la fuerza magnetica no modifica la rapidez en el caso ideal.</li>
+              <li><strong>Conductor con corriente:</strong> \(\vec F = I\,\vec L \times \vec B\) para un tramo recto de longitud \(\vec L\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: radio de curvatura</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> carga puntual \(q\) y masa \(m\); campo \(\vec B\) uniforme y estacionario; \(\vec v \perp \vec B\); velocidades no relativistas; ausencia de campo electrico y rozamiento.</p>
+              <p><strong>2. Ley de partida:</strong> segunda ley de Newton y fuerza de Lorentz:</p>
+              <p class="formula">\(m\dfrac{d\vec v}{dt} = q\,\vec v \times \vec B\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> como \(\vec v \perp \vec B\), la magnitud de la fuerza es constante:</p>
+              <p class="formula">\(|\vec F| = |q|\,v\,B\)</p>
+              <p>En movimiento circular uniforme, la fuerza magnetica es centripeta:</p>
+              <p class="formula">\(\dfrac{m v^2}{r} = |q|\,v\,B\)</p>
+              <p>Despejando \(r\):</p>
+              <p class="formula">\(r = \dfrac{m v}{|q|\,B}\)</p>
+              <p><strong>4. Integrales y limites (periodo):</strong> la longitud de la trayectoria circular es \(2\pi r\). El periodo es</p>
+              <p class="formula">\(T = \dfrac{2\pi r}{v} = \int_0^T dt = \dfrac{2\pi m}{|q|\,B}\)</p>
+              <p>La frecuencia ciclotronica queda</p>
+              <p class="formula">\(f_c = \dfrac{1}{T} = \dfrac{|q|\,B}{2\pi m}\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(r = \dfrac{m v}{|q|\,B}\), \(\;T = \dfrac{2\pi m}{|q|\,B}\), independiente de \(v\) en el modelo ideal.
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong></p>
+              <p class="formula">\([r] = \dfrac{\mathrm{kg}\cdot\mathrm{m/s}}{\mathrm{C}\cdot\mathrm{T}} = \mathrm{m}\)</p>
+              <p>Usando \(1\,\mathrm{T} = 1\,\mathrm{kg/(A\cdot s^2)}\) y \(1\,\mathrm{C} = 1\,\mathrm{A\cdot s}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> campo uniforme, \(\vec v \perp \vec B\), dinamica clasica (\(v \ll c\)), particula aislada sin colisiones.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: fuerza sobre un conductor</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis:</strong> conductor recto de longitud \(L\); densidad de portadores \(n\); carga elemental \(q\); corriente estacionaria \(I\); campo \(\vec B\) uniforme.</p>
+              <p><strong>2. Ley de partida:</strong> fuerza diferencial sobre un elemento de corriente:</p>
+              <p class="formula">\(d\vec F = I\,d\vec l \times \vec B\)</p>
+              <p><strong>3. Desarrollo:</strong> para un tramo recto con \(\vec L \parallel d\vec l\) y campo uniforme,</p>
+              <p class="formula">\(\vec F = \int_{\text{conductor}} I\,d\vec l \times \vec B = I\,\vec L \times \vec B\)</p>
+              <p><strong>4. Integral con limites:</strong> si el conductor va de \(\vec r_1\) a \(\vec r_2\), entonces \(\vec L = \vec r_2 - \vec r_1\) y</p>
+              <p class="formula">\(\vec F = I\int_{\vec r_1}^{\vec r_2} d\vec l \times \vec B\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong> \(|\vec F| = I\,L\,B\,\sin\theta\) para un alambre recto en campo uniforme.
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong> \([I\,L\,B] = \mathrm{A\cdot m\cdot T} = \mathrm{N}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> corriente estacionaria, alambre rigido, campo uniforme en la region del conductor.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo corto aplicado</h3>
+            <p>Un protón entra con \(v = 2.0\times10^6\,\mathrm{m/s}\) perpendicular a \(B = 0.50\,\mathrm{T}\).</p>
+            <p class="formula">\(r = \dfrac{(1.67\times10^{-27}\,\mathrm{kg})(2.0\times10^6\,\mathrm{m/s})}{(1.60\times10^{-19}\,\mathrm{C})(0.50\,\mathrm{T})} \approx 4.2\times10^{-2}\,\mathrm{m}\)</p>
+            <p>El sentido de \(\vec F = q\,\vec v \times \vec B\) se obtiene con la regla de la mano derecha (invertida para carga negativa).</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Usar \(\vec F = q\vec v B\) sin el producto vectorial ni el factor \(\sin\theta\).</li>
+              <li>Suponer que la fuerza magnetica aumenta la rapidez de la particula.</li>
+              <li>Confundir la direccion de \(\vec B\) con la de la trayectoria.</li>
+              <li>Olvidar convertir centimetros a metros al calcular \(r\) o \(F\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Navegacion del modulo</h3>
+            <div class="page-nav-links">
+              <a class="link" href="../problemas/modulo-7.html">Problemas</a>
+              <a class="link" href="../historia/modulo-7.html">Historia</a>
+              <a class="link" href="../demostraciones/fuerza-lorentz.html">Demostracion</a>
+              <a class="link" href="../mapa-curso.html">Mapa del curso</a>
+            </div>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Formulas utiles</h3>
+            <p class="formula">\(\vec F = q\,\vec v \times \vec B\)</p>
+            <p class="formula">\(\vec F = I\,\vec L \times \vec B\)</p>
+            <p class="formula">\(r = mv/(|q|B)\)</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica</h3>
+            <p>Resuelve problemas de trayectorias circulares y fuerza sobre alambres.</p>
+            <a class="link" href="../problemas/modulo-7.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Sesion VII</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

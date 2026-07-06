@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sesion XIV | Maxwell y OEM</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion XIV</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion XIV</span>
+          <h1>Ecuaciones de Maxwell y ondas electromagneticas</h1>
+          <p class="lead">Formulacion integral y diferencial en el vacio, ecuacion de onda y velocidad de propagacion \(c = 1/\sqrt{\mu_0\epsilon_0}\).</p>
+          <figure class="figure figure--medium">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Maxwell%27s_equations.svg"
+              alt="Las cuatro ecuaciones de Maxwell en forma diferencial e integral — la base del electromagnetismo clásico"
+              style="background:#fff; border-radius:10px; padding:0.75rem;"
+            />
+            <figcaption>Las cuatro ecuaciones de Maxwell unifican la electricidad, el magnetismo y predicen la propagación de ondas EM a velocidad c. Fuente: Wikimedia Commons.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Escribir las cuatro ecuaciones de Maxwell en forma integral y diferencial en el vacio.</li>
+              <li>Derivar la ecuacion de onda para \(\vec E\) y \(\vec B\) a partir de los rotacionales.</li>
+              <li>Interpretar la corriente de desplazamiento como termino esencial en Maxwell-Ampere.</li>
+              <li>Relacionar la velocidad de las ondas EM con las constantes del vacio.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conceptos clave</h3>
+            <ul>
+              <li><strong>Gauss electrica:</strong> las cargas libres son fuentes de \(\vec E\). En el vacio sin cargas, \(\nabla\cdot\vec E = 0\).</li>
+              <li><strong>Gauss magnetica:</strong> no existen monopolos magneticos; \(\nabla\cdot\vec B = 0\) siempre.</li>
+              <li><strong>Faraday:</strong> un \(\vec B\) variable induce un campo electrico rotacional: \(\nabla\times\vec E = -\partial\vec B/\partial t\).</li>
+              <li><strong>Maxwell-Ampere:</strong> corrientes y campos electricos variables generan \(\vec B\) rotacional: \(\nabla\times\vec B = \mu_0\vec J + \mu_0\epsilon_0\,\partial\vec E/\partial t\).</li>
+              <li><strong>Corriente de desplazamiento:</strong> \(\vec J_d = \epsilon_0\,\partial\vec E/\partial t\); cierra la continuidad de la carga y permite ondas sin conductores.</li>
+              <li><strong>Onda EM:</strong> solucion transversal de las ecuaciones de Maxwell en region libre de fuentes, con \(\vec E\), \(\vec B\) y \(\vec k\) mutuamente perpendiculares.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Formulacion integral y diferencial en el vacio</h3>
+            <p>En una region sin cargas libres (\(\rho = 0\)) ni corrientes (\(\vec J = 0\)), las ecuaciones de Maxwell se reducen a:</p>
+            <p><strong>Forma integral:</strong></p>
+            <p class="formula">\(\displaystyle\oint_S \vec E\cdot d\vec A = 0\)</p>
+            <p class="formula">\(\displaystyle\oint_S \vec B\cdot d\vec A = 0\)</p>
+            <p class="formula">\(\displaystyle\oint_C \vec E\cdot d\vec l = -\dfrac{d}{dt}\int_S \vec B\cdot d\vec A\)</p>
+            <p class="formula">\(\displaystyle\oint_C \vec B\cdot d\vec l = \mu_0\epsilon_0\,\dfrac{d}{dt}\int_S \vec E\cdot d\vec A\)</p>
+            <p><strong>Forma diferencial equivalente:</strong></p>
+            <p class="formula">\(\nabla\cdot\vec E = 0\)</p>
+            <p class="formula">\(\nabla\cdot\vec B = 0\)</p>
+            <p class="formula">\(\nabla\times\vec E = -\dfrac{\partial\vec B}{\partial t}\)</p>
+            <p class="formula">\(\nabla\times\vec B = \mu_0\epsilon_0\,\dfrac{\partial\vec E}{\partial t}\)</p>
+            <p>Cada ecuacion integral se obtiene del teorema de la divergencia o de Stokes aplicado a la forma diferencial correspondiente.</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: ecuacion de onda para \(\vec E\)</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> vacio homogeneo e isotropo; \(\rho = 0\) y \(\vec J = 0\); campos suficientemente suaves; descripcion clasica no relativista de la propagacion.</p>
+              <p><strong>2. Ley de partida:</strong> ecuaciones de Maxwell en el vacio:</p>
+              <p class="formula">\(\nabla\times\vec E = -\dfrac{\partial\vec B}{\partial t}\)</p>
+              <p class="formula">\(\nabla\times\vec B = \mu_0\epsilon_0\,\dfrac{\partial\vec E}{\partial t}\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> tomamos el rotacional de la primera ecuacion:</p>
+              <p class="formula">\(\nabla\times(\nabla\times\vec E) = -\dfrac{\partial}{\partial t}(\nabla\times\vec B)\)</p>
+              <p>Sustituimos \(\nabla\times\vec B\) de Maxwell-Ampere:</p>
+              <p class="formula">\(\nabla\times(\nabla\times\vec E) = -\mu_0\epsilon_0\,\dfrac{\partial^2\vec E}{\partial t^2}\)</p>
+              <p><strong>4. Identidad vectorial:</strong> para cualquier campo vectorial,</p>
+              <p class="formula">\(\nabla\times(\nabla\times\vec E) = \nabla(\nabla\cdot\vec E) - \nabla^2\vec E\)</p>
+              <p>En el vacio, \(\nabla\cdot\vec E = 0\), luego</p>
+              <p class="formula">\(-\nabla^2\vec E = -\mu_0\epsilon_0\,\dfrac{\partial^2\vec E}{\partial t^2}\)</p>
+              <p>Reordenando:</p>
+              <p class="formula">\(\nabla^2\vec E - \mu_0\epsilon_0\,\dfrac{\partial^2\vec E}{\partial t^2} = 0\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong> \(\vec E\) obedece una ecuacion de onda con velocidad \(v = 1/\sqrt{\mu_0\epsilon_0}\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong> \(\mu_0\epsilon_0\) tiene unidades \(\mathrm{s^2/m^2}\), por lo que \(1/\sqrt{\mu_0\epsilon_0}\) es \(\mathrm{m/s}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> region libre de fuentes, medio lineal, campos macroscopicos suaves y \(v \ll c\) para particulas materiales acopladas al campo.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: ecuacion de onda para \(\vec B\) y velocidad \(c\)</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis:</strong> mismas condiciones del vacio sin fuentes.</p>
+              <p><strong>2. Ley de partida:</strong> rotacional de \(\vec B\):</p>
+              <p class="formula">\(\nabla\times\vec B = \mu_0\epsilon_0\,\dfrac{\partial\vec E}{\partial t}\)</p>
+              <p><strong>3. Desarrollo:</strong> aplicamos \(\nabla\times\) y usamos Faraday:</p>
+              <p class="formula">\(\nabla\times(\nabla\times\vec B) = \mu_0\epsilon_0\,\dfrac{\partial}{\partial t}(\nabla\times\vec E) = -\mu_0\epsilon_0\,\dfrac{\partial^2\vec B}{\partial t^2}\)</p>
+              <p>Como \(\nabla\cdot\vec B = 0\), la identidad vectorial da \(\nabla\times(\nabla\times\vec B) = -\nabla^2\vec B\). Entonces</p>
+              <p class="formula">\(\nabla^2\vec B - \mu_0\epsilon_0\,\dfrac{\partial^2\vec B}{\partial t^2} = 0\)</p>
+              <p><strong>4. Solucion ondulatoria:</strong> una onda plana \(\vec E = E_0\cos(kx - \omega t)\,\hat y\) y \(\vec B = B_0\cos(kx - \omega t)\,\hat z\) satisface ambas ecuaciones si</p>
+              <p class="formula">\(\omega = k\,c, \qquad c = \dfrac{1}{\sqrt{\mu_0\epsilon_0}}\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong> Maxwell predice ondas transversales que se propagan a la velocidad de la luz en el vacio.
+              </div>
+              <p><strong>6. Verificacion numerica:</strong> con \(\mu_0 = 4\pi\times10^{-7}\,\mathrm{H/m}\) y \(\epsilon_0 = 8.854\times10^{-12}\,\mathrm{F/m}\),</p>
+              <p class="formula">\(c = \dfrac{1}{\sqrt{\mu_0\epsilon_0}} \approx 3.00\times10^8\,\mathrm{m/s}\)</p>
+              <p><strong>7. Condiciones de validez:</strong> vacio; en medios materiales la velocidad de fase es \(v = 1/\sqrt{\mu\epsilon}\).</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo corto aplicado</h3>
+            <p>Una onda plana en el vacio tiene amplitud electrica \(E_0 = 300\,\mathrm{V/m}\). La relacion de Maxwell entre amplitudes es \(B_0 = E_0/c\):</p>
+            <p class="formula">\(B_0 = \dfrac{300\,\mathrm{V/m}}{3.00\times10^8\,\mathrm{m/s}} = 1.0\times10^{-6}\,\mathrm{T}\)</p>
+            <p>Los vectores \(\vec E\), \(\vec B\) y la direccion de propagacion forman un triedro recto; el sentido de \(\vec E\times\vec B\) indica hacia donde avanza la onda.</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Olvidar la corriente de desplazamiento al pasar de Ampere clasico a Maxwell-Ampere.</li>
+              <li>Confundir la ley de Gauss electrica (\(\nabla\cdot\vec E\)) con la magnetica (\(\nabla\cdot\vec B\)).</li>
+              <li>Suponer que \(\vec E\) y \(\vec B\) deben ser paralelos en una onda EM; son perpendiculares entre si y a \(\vec k\).</li>
+              <li>Usar \(\mu_0\) o \(\epsilon_0\) con unidades incorrectas al calcular \(c\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Navegacion del modulo</h3>
+            <div class="page-nav-links">
+              <a class="link" href="../problemas/modulo-14.html">Problemas</a>
+              <a class="link" href="../historia/modulo-14.html">Historia</a>
+              <a class="link" href="../demostraciones/ondas-em.html">Demostracion</a>
+              <a class="link" href="../mapa-curso.html">Mapa del curso</a>
+            </div>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Formulas utiles</h3>
+            <p class="formula">\(\nabla\cdot\vec E = \rho/\epsilon_0\)</p>
+            <p class="formula">\(\nabla\cdot\vec B = 0\)</p>
+            <p class="formula">\(\nabla\times\vec E = -\partial\vec B/\partial t\)</p>
+            <p class="formula">\(\nabla\times\vec B = \mu_0\vec J + \mu_0\epsilon_0\,\partial\vec E/\partial t\)</p>
+            <p class="formula">\(c = 1/\sqrt{\mu_0\epsilon_0}\)</p>
+            <p class="formula">\(\nabla^2\vec E - \mu_0\epsilon_0\,\partial^2\vec E/\partial t^2 = 0\)</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica</h3>
+            <p>Resuelve problemas de ecuaciones de Maxwell, ondas planas y verificacion dimensional.</p>
+            <a class="link" href="../problemas/modulo-14.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Sesion XIV</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

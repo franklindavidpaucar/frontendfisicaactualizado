@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 5</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 5</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 5</h1>
+          <p>Corriente, resistencia, FEM y potencia.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>a) Corriente por flujo de carga (2p)</h3>
+            <p>Fluyen \(3\,\text{C}\) en \(2\,\text{s}\). Calcula \(I\).</p>
+            <p>Base teorica: \(I = \Delta Q/\Delta t\).</p>
+            <ol>
+              <li>\(I = 3/2\).</li>
+              <li>\(I = 1.5\,\text{A}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>b) Velocidad de deriva (3p)</h3>
+            <p>Alambre con \(n=8\times 10^{28}\,\text{m}^{-3}\), \(A=10^{-6}\,\text{m}^2\), \(I=2\,\text{A}\). Calcula \(v_d\).</p>
+            <p>Base teorica: \(I = nqA v_d\).</p>
+            <ol>
+              <li>\(v_d = I/(nqA)\).</li>
+              <li>\(v_d = 2/(8\times 10^{28} \cdot 1.6\times 10^{-19} \cdot 10^{-6})\).</li>
+              <li>\(v_d \approx 1.6\times 10^{-4}\,\text{m/s}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>c) Resistencia por geometria (2p)</h3>
+            <p>\(\rho=1.7\times 10^{-8}\), \(L=2\,\text{m}\), \(A=10^{-6}\,\text{m}^2\). Calcula \(R\).</p>
+            <p>Base teorica: \(R = \rho L/A\).</p>
+            <ol>
+              <li>\(R = 1.7\times 10^{-8} \cdot 2 / 10^{-6}\).</li>
+              <li>\(R = 0.034\,\Omega\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>d) Dependencia con la temperatura (2p)</h3>
+            <p>\(R_0=10\,\Omega\) a \(20\,^{\circ}\text{C}\), \(\alpha=0.004\,^{\circ}\text{C}^{-1}\). Calcula \(R\) a \(60\,^{\circ}\text{C}\).</p>
+            <p>Base teorica: \(R = R_0(1+\alpha\Delta T)\).</p>
+            <ol>
+              <li>\(\Delta T = 40\,^{\circ}\text{C}\).</li>
+              <li>\(R = 10(1+0.004\cdot 40)\).</li>
+              <li>\(R = 11.6\,\Omega\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>e) Potencia disipada (2p)</h3>
+            <p>\(R=5\,\Omega\), \(I=0.4\,\text{A}\). Calcula \(P\).</p>
+            <p>Base teorica: \(P=I^2R\).</p>
+            <ol>
+              <li>\(P = 0.4^2 \cdot 5\).</li>
+              <li>\(P = 0.8\,\text{W}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>f) Fuente real (2p)</h3>
+            <p>\(\mathcal{E}=12\,\text{V}\), \(r=1\,\Omega\), \(R=5\,\Omega\). Calcula \(I\).</p>
+            <p>Base teorica: \(I = \mathcal{E}/(R+r)\).</p>
+            <ol>
+              <li>\(I = 12/(5+1)\).</li>
+              <li>\(I = 2\,\text{A}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>g) Densidad de corriente (2p)</h3>
+            <p>\(I=3\,\text{A}\), \(A=2\times 10^{-6}\,\text{m}^2\). Calcula \(J\).</p>
+            <p>Base teorica: \(J = I/A\).</p>
+            <ol>
+              <li>\(J = 3/(2\times 10^{-6})\).</li>
+              <li>\(J = 1.5\times 10^6\,\text{A/m}^2\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>h) Campo interno (2p)</h3>
+            <p>\(\rho=1.7\times 10^{-8}\), \(J=10^6\,\text{A/m}^2\). Calcula \(E\).</p>
+            <p>Base teorica: \(\vec{E} = \rho \vec{J}\).</p>
+            <ol>
+              <li>\(E = 1.7\times 10^{-8} \cdot 10^6\).</li>
+              <li>\(E = 1.7\times 10^{-2}\,\text{V/m}\).</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 5</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

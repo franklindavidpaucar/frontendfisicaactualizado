@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 1</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 1</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 1</h1>
+          <p>Carga electrica, Coulomb y campo electrico.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>a) Dos cargas puntuales (3p)</h3>
+            <p>\(q_1 = 2\times 10^{-6}\,\text{C}\), \(q_2 = -3\times 10^{-6}\,\text{C}\), \(r = 0.4\,\text{m}\). Calcula la fuerza sobre \(q_2\).</p>
+            <p>Usamos la ley de Coulomb en forma vectorial:</p>
+            <p class="formula">\(\vec{F}_{12} = k \frac{q_1 q_2}{r^2} \hat{r}\)</p>
+            <ol>
+              <li>\(|\vec{F}| = k \frac{|q_1 q_2|}{r^2}\).</li>
+              <li>\(|\vec{F}| = 8.99\times 10^9 \frac{6\times 10^{-12}}{0.16}\).</li>
+              <li>\(|\vec{F}| \approx 0.34\,\text{N}\), direccion atractiva hacia \(q_1\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>b) Campo electrico de carga puntual (2p)</h3>
+            <p>\(Q = 5\times 10^{-6}\,\text{C}\) a \(r = 0.25\,\text{m}\). Calcula \(\vec{E}\).</p>
+            <p>Campo electrico radial:</p>
+            <p class="formula">\(\vec{E} = k \frac{Q}{r^2} \hat{r}\)</p>
+            <ol>
+              <li>\(E = 8.99\times 10^9 \frac{5\times 10^{-6}}{0.0625}\).</li>
+              <li>\(E \approx 7.2\times 10^5\,\text{N/C}\).</li>
+              <li>Direccion radial saliente si \(Q &gt; 0\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>c) Superposicion en linea (3p)</h3>
+            <p>\(q_1=+2\times 10^{-6}\,\text{C}\) en \(x=0\), \(q_2=-2\times 10^{-6}\,\text{C}\) en \(x=0.3\,\text{m}\). Calcula \(\vec{E}\) en \(x=0.6\,\text{m}\).</p>
+            <ol>
+              <li>\(E_1 = k q_1 / 0.6^2\) en \(+\hat{i}\).</li>
+              <li>\(E_2 = k |q_2| / 0.3^2\) en \(-\hat{i}\).</li>
+              <li>\(E \approx -1.5\times 10^5\,\text{N/C}\) (hacia \(-\hat{i}\)).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>d) Fuerza en campo uniforme (2p)</h3>
+            <p>\(q=-2\times 10^{-6}\,\text{C}\) en \(\vec{E}=3\times 10^4\,\hat{j}\,\text{N/C}\). Calcula \(\vec{F}\).</p>
+            <ol>
+              <li>\(\vec{F}=q\vec{E}\).</li>
+              <li>\(\vec{F}=-2\times 10^{-6} \cdot 3\times 10^4\,\hat{j}\).</li>
+              <li>\(\vec{F}=-0.06\,\hat{j}\,\text{N}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>e) Dipolo en campo uniforme (3p)</h3>
+            <p>\(q=3\times 10^{-6}\,\text{C}\), \(d=0.02\,\text{m}\), \(E=2\times 10^4\,\text{N/C}\), \(\theta=30^\circ\). Calcula \(\tau\).</p>
+            <ol>
+              <li>\(p = qd = 6\times 10^{-8}\,\text{C}\cdot\text{m}\).</li>
+              <li>\(\tau = pE\sin\theta\).</li>
+              <li>\(\tau = 6\times 10^{-8} \cdot 2\times 10^4 \cdot 0.5 = 6\times 10^{-4}\,\text{N}\cdot\text{m}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>f) Campo sobre el eje de un anillo (3p)</h3>
+            <p>Anillo de radio \(R\) con carga total \(Q\). Campo en un punto a distancia \(x\) sobre el eje.</p>
+            <ol>
+              <li>Las componentes transversales se anulan por simetria.</li>
+              <li>\(dE_z = k\, dq\, x/(x^2+R^2)^{3/2}\).</li>
+              <li>\(E_z = k Q x/(x^2+R^2)^{3/2}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>g) Cuatro cargas en un cuadrado (2p)</h3>
+            <p>Cuatro cargas iguales \(q\) en los vertices de un cuadrado. Campo en el centro.</p>
+            <ol>
+              <li>Las contribuciones tienen igual magnitud.</li>
+              <li>Los vectores se cancelan por simetria.</li>
+              <li>\(\vec{E}=0\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>h) Campo de dipolo lejano (2p)</h3>
+            <p>Dipolo con momento \(p\) sobre su eje a distancia \(r\) (\(r \gg d\)). Calcula \(E\).</p>
+            <ol>
+              <li>Aproximacion de dipolo lejano.</li>
+              <li>\(E = 2kp/r^3\) sobre el eje.</li>
+              <li>Direccion segun la orientacion de \(\vec{p}\).</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 1</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

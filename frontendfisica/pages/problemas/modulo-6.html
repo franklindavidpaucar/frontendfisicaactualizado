@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 6</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 6</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 6</h1>
+          <p>Circuitos DC, Kirchhoff y RC.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>a) Resistencia equivalente (2p)</h3>
+            <p>\(R_1=4\,\Omega\) en serie con paralelo de \(6\,\Omega\) y \(3\,\Omega\). Calcula \(R_{\text{eq}}\).</p>
+            <p>Base teorica: serie suma; paralelo \(R_{\text{par}}^{-1} = R_2^{-1}+R_3^{-1}\).</p>
+            <ol>
+              <li>\(R_{\text{par}} = (6\cdot 3)/(6+3) = 2\,\Omega\).</li>
+              <li>\(R_{\text{eq}} = 4 + 2 = 6\,\Omega\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>b) Dos mallas (3p)</h3>
+            <p>Malla 1: \(12\,\text{V}\) con \(4\,\Omega\). Malla 2: \(6\,\text{V}\) con \(3\,\Omega\). Resistor compartido \(2\,\Omega\).</p>
+            <p>Base teorica: KVL en cada malla.</p>
+            <ol>
+              <li>\(6 I_1 - 2 I_2 = 12\).</li>
+              <li>\(-2 I_1 + 5 I_2 = 6\).</li>
+              <li>\(I_1 \approx 2.77\,\text{A}\), \(I_2 \approx 2.31\,\text{A}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>c) Divisor de voltaje (2p)</h3>
+            <p>\(V_{\text{in}}=12\,\text{V}\), \(R_1=2\,\Omega\), \(R_2=4\,\Omega\). Calcula \(V_{\text{out}}\) en \(R_2\).</p>
+            <p>Base teorica: \(V_{\text{out}} = V_{\text{in}} R_2/(R_1+R_2)\).</p>
+            <ol>
+              <li>\(V_{\text{out}} = 12\cdot 4/6\).</li>
+              <li>\(V_{\text{out}} = 8\,\text{V}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>d) Divisor de corriente (2p)</h3>
+            <p>\(I_{\text{total}}=3\,\text{A}\) en paralelo con \(R_1=2\,\Omega\) y \(R_2=4\,\Omega\). Calcula \(I_1\).</p>
+            <p>Base teorica: \(I_1 = I_{\text{total}} R_2/(R_1+R_2)\).</p>
+            <ol>
+              <li>\(I_1 = 3\cdot 4/6\).</li>
+              <li>\(I_1 = 2\,\text{A}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>e) Carga RC (3p)</h3>
+            <p>\(R=5\,\text{k}\Omega\), \(C=100\,\mu\text{F}\), \(V=10\,\text{V}\). Calcula \(V_C\) en \(t=\tau\).</p>
+            <p>Base teorica: \(\tau=RC\), \(V_C(t)=V(1-e^{-t/RC})\).</p>
+            <ol>
+              <li>\(\tau = 5\times 10^3 \cdot 100\times 10^{-6} = 0.5\,\text{s}\).</li>
+              <li>\(V_C(\tau) = V(1-e^{-1})\).</li>
+              <li>\(V_C \approx 0.63\,V = 6.3\,\text{V}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>f) Descarga RC (2p)</h3>
+            <p>\(V_0=12\,\text{V}\), \(\tau=0.5\,\text{s}\). Calcula \(V\) en \(t=0.5\,\text{s}\).</p>
+            <p>Base teorica: \(V(t) = V_0 e^{-t/\tau}\).</p>
+            <ol>
+              <li>\(V = 12 e^{-1}\).</li>
+              <li>\(V \approx 4.4\,\text{V}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>g) Potencia con resistencia interna (3p)</h3>
+            <p>\(\mathcal{E}=12\,\text{V}\), \(r=1\,\Omega\), \(R=5\,\Omega\). Calcula potencia en la carga.</p>
+            <p>Base teorica: \(I=\mathcal{E}/(R+r)\), \(P=I^2R\).</p>
+            <ol>
+              <li>\(I = 12/6 = 2\,\text{A}\).</li>
+              <li>\(P_{\text{carga}} = 2^2 \cdot 5 = 20\,\text{W}\).</li>
+              <li>Perdidas en \(r\): \(P_r = I^2 r = 4\,\text{W}\).</li>
+            </ol>
+          </article>
+
+          <article class="problem-card">
+            <h3>h) Efecto de voltimetro (2p)</h3>
+            <p>Resistor de \(1\,\text{k}\Omega\) con voltimetro de \(10\,\text{k}\Omega\) en paralelo.</p>
+            <p>Base teorica: \(R_{\text{eq}} = (R_1 R_2)/(R_1+R_2)\).</p>
+            <ol>
+              <li>\(R_{\text{eq}} = (1\cdot 10)/(11)\,\text{k}\Omega\).</li>
+              <li>\(R_{\text{eq}} \approx 0.909\,\text{k}\Omega\).</li>
+              <li>El voltimetro reduce la resistencia efectiva.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 6</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

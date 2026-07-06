@@ -1,0 +1,133 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostracion | Circuito RLC</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion XIII · Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-13-rlc.html">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Demostracion: impedancia y resonancia en serie RLC</h1>
+          <p>Derivacion de \(Z\), frecuencia de resonancia y factor de calidad \(Q\).</p>
+        </div>
+
+        <figure class="figure figure--medium">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/RLC_series_circuit_v1.svg" alt="Circuito RLC en serie: resistor, inductor y capacitor" style="background:#fff;border-radius:10px;padding:0.75rem;" />
+          <figcaption>Circuito RLC serie con fuente de corriente alterna.</figcaption>
+        </figure>
+
+        <div class="demo-layout">
+          <div class="demo-list">
+            <article class="demo-step">
+              <h3>1. Hipotesis / supuestos</h3>
+              <div class="proof-block">
+                <p>Circuito RLC serie; elementos lineales; senales sinusoidales en regimen permanente; fasores complejos; \(R\), \(L\), \(C\) constantes.</p>
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>2. Ley de partida</h3>
+              <p>Ley de Kirchhoff de voltajes en serie y definiciones fasoriales:</p>
+              <p class="formula">\(\underline V_R = R\,\underline I,\quad \underline V_L = j\omega L\,\underline I,\quad \underline V_C = \dfrac{\underline I}{j\omega C}\)</p>
+              <p class="formula">\(\underline V = \underline V_R + \underline V_L + \underline V_C\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>3. Desarrollo algebraico</h3>
+              <p>Factorizando \(\underline I\):</p>
+              <p class="formula">\(\underline V = \underline I\left(R + j\omega L + \dfrac{1}{j\omega C}\right)\)</p>
+              <p>La impedancia compleja es:</p>
+              <p class="formula">\(Z = R + j\left(\omega L - \dfrac{1}{\omega C}\right)\)</p>
+              <p>Su magnitud:</p>
+              <p class="formula">\(Z = \sqrt{R^2 + \left(\omega L - \dfrac{1}{\omega C}\right)^2}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>4. Resonancia y factor Q</h3>
+              <p>La resonancia ocurre cuando la reactancia neta es cero:</p>
+              <p class="formula">\(\omega_0 L - \dfrac{1}{\omega_0 C} = 0 \quad \Rightarrow \quad \omega_0 = \dfrac{1}{\sqrt{LC}}\)</p>
+              <p>En resonancia, \(Z_{\min} = R\) y la corriente es maxima. El factor de calidad:</p>
+              <p class="formula">\(Q = \dfrac{\omega_0 L}{R} = \dfrac{1}{\omega_0 R C}\)</p>
+              <p>Ancho de banda a nivel de potencia media:</p>
+              <p class="formula">\(\Delta\omega = \dfrac{\omega_0}{Q}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>5. Resultado final</h3>
+              <div class="proof-result">
+                <strong>Impedancia:</strong> \(Z = \sqrt{R^2 + (X_L - X_C)^2}\) con \(X_L = \omega L\), \(X_C = 1/(\omega C)\)<br />
+                <strong>Resonancia:</strong> \(\omega_0 = 1/\sqrt{LC}\), \(\;Q = \omega_0 L/R\)
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>6. Verificacion dimensional</h3>
+              <p class="formula">\([Z] = \Omega,\quad [\omega_0] = \mathrm{s^{-1}},\quad [Q] = 1\)</p>
+              <p>Con \([LC] = \mathrm{s^2}\), se cumple \([\omega_0] = 1/\sqrt{[LC]}\).</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>7. Condiciones de validez</h3>
+              <p>Regimen permanente sinusoidal, elementos ideales lineales, corriente continua despreciable en el analisis AC.</p>
+            </article>
+          </div>
+
+          <aside class="demo-aside">
+            <div class="side-card">
+              <h3>Que observar</h3>
+              <ul>
+                <li>Corriente maxima en \(\omega = \omega_0\).</li>
+                <li>Fase cambia de inductiva a capacitiva al cruzar resonancia.</li>
+                <li>Mayor \(Q\) implica respuesta mas selectiva.</li>
+              </ul>
+            </div>
+            <div class="side-card">
+              <h3>Enlaces</h3>
+              <p><a class="link" href="../teoria/modulo-13-rlc.html">Teoria Sesion XIII</a></p>
+              <p><a class="link" href="../problemas/modulo-13.html">Problemas</a></p>
+            </div>
+          </aside>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Circuito RLC</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

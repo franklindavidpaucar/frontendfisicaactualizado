@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Sesion XIV</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Sesion XIV</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Sesion XIV</h1>
+          <p>Ecuaciones de Maxwell, ecuacion de onda y velocidad de la luz en el vacio.</p>
+        </div>
+
+        <div class="problem-grid">
+          <section class="problem-section">
+            <h2>Básico e Intermedio</h2>
+            <article class="problem-card">
+              <h3>1. Corriente de Desplazamiento en un Condensador de Placas Circulares</h3>
+              <p>Un condensador de placas circulares paralelas de radio \(R\) y separación \(d\) se está cargando mediante una corriente de conducción instantánea \(I(t) = I_0 \sin(\omega t)\). Calcule la densidad de corriente de desplazamiento \(\vec{J}_d\) y la magnitud del campo magnético inducido \(B(r)\) en la región intermedia en función de la distancia radial \(r\) al eje central, analizando los casos \(r \le R\) y \(r > R\).</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Calcular la corriente de desplazamiento</strong>. La carga del condensador se relaciona con la corriente por \(I(t) = dq/dt\). El campo eléctrico entre las placas es uniforme e idealmente:</p>
+                <p class="formula">\(E(t) = \dfrac{q(t)}{\epsilon_0 A} = \dfrac{q(t)}{\epsilon_0 \pi R^2}\)</p>
+                <p>El flujo eléctrico total a través de un área circular de radio \(R\) es \(\Phi_E = E \cdot (\pi R^2) = q/\epsilon_0\). Por definición, la corriente de desplazamiento total es:</p>
+                <p class="formula">\(I_d = \epsilon_0 \dfrac{d\Phi_E}{dt} = \epsilon_0 \dfrac{d}{dt}\left( \dfrac{q}{\epsilon_0} \right) = \dfrac{dq}{dt} = I(t)\)</p>
+                <p>La densidad de corriente de desplazamiento es uniforme y vale:</p>
+                <p class="formula">\(J_d = \dfrac{I_d}{\pi R^2} = \dfrac{I_0 \sin(\omega t)}{\pi R^2}\)</p>
+                <p><strong>Paso 2: Calcular el campo magnético inducido mediante la ley de Ampère-Maxwell</strong>. Tomamos una trayectoria circular de radio \(r\) coaxial:</p>
+                <p class="formula">\(\oint \vec{B} \cdot d\vec{\ell} = \mu_0 I_{d,\text{enc}}\)</p>
+                <ul>
+                  <li><strong>Caso \(r \le R\)</strong>. La corriente de desplazamiento encerrada es proporcional al área:</p>
+                  <p class="formula">\(I_{d,\text{enc}} = J_d (\pi r^2) = I_0 \sin(\omega t) \dfrac{r^2}{R^2}\)</p>
+                  <p class="formula">\(B(2\pi r) = \mu_0 I_0 \sin(\omega t) \dfrac{r^2}{R^2} \Rightarrow B(r) = \dfrac{\mu_0 I_0 r \sin(\omega t)}{2\pi R^2}\)</p>
+                  </li>
+                  <li><strong>Caso \(r > R\)</strong>. Toda la corriente de desplazamiento está encerrada, por lo que \(I_{d,\text{enc}} = I_0 \sin(\omega t)\):</p>
+                  <p class="formula">\(B(2\pi r) = \mu_0 I_0 \sin(\omega t) \Rightarrow B(r) = \dfrac{\mu_0 I_0 \sin(\omega t)}{2\pi r}\)</p>
+                  </li>
+                </ul>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Reto de Física</h2>
+            <article class="problem-card">
+              <h3>2. Derivación Formal de la Ecuación de Onda Tridimensional</h3>
+              <p>Partiendo de las ecuaciones de Maxwell en el vacío en su representación diferencial (donde la densidad de carga libre \(\rho = 0\) y la densidad de corriente \(\vec{J} = 0\)), demuestre analíticamente mediante identidades de análisis vectorial que tanto el campo eléctrico \(\vec{E}\) como el campo magnético \(\vec{B}\) satisfacen la ecuación de onda electromagnética en 3D.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p>Las ecuaciones de Maxwell en el vacío sin fuentes son:</p>
+                <p class="formula">\(1)\; \nabla \cdot \vec{E} = 0 \quad\quad\quad 2)\; \nabla \cdot \vec{B} = 0\)</p>
+                <p class="formula">\(3)\; \nabla \times \vec{E} = -\dfrac{\partial \vec{B}}{\partial t} \quad 4)\; \nabla \times \vec{B} = \mu_0 \epsilon_0 \dfrac{\partial \vec{E}}{\partial t}\)</p>
+                <p><strong>Paso 1: Aplicar el rotacional a la Ley de Faraday (ecuación 3)</strong>:</p>
+                <p class="formula">\(\nabla \times (\nabla \times \vec{E}) = \nabla \times \left( -\dfrac{\partial \vec{B}}{\partial t} \right) = -\dfrac{\partial}{\partial t}(\nabla \times \vec{B})\)</p>
+                <p>Sustituyendo el rotacional de \(\vec{B}\) desde la ecuación 4 en el miembro derecho:</p>
+                <p class="formula">\(\nabla \times (\nabla \times \vec{E}) = -\dfrac{\partial}{\partial t}\left( \mu_0 \epsilon_0 \dfrac{\partial \vec{E}}{\partial t} \right) = -\mu_0 \epsilon_0 \dfrac{\partial^2 \vec{E}}{\partial t^2}\)</p>
+                <p><strong>Paso 2: Utilizar la identidad vectorial</strong> \(\nabla \times (\nabla \times \vec{A}) = \nabla(\nabla \cdot \vec{A}) - \nabla^2 \vec{A}\) para el miembro izquierdo:</p>
+                <p class="formula">\(\nabla(\nabla \cdot \vec{E}) - \nabla^2 \vec{E} = -\mu_0 \epsilon_0 \dfrac{\partial^2 \vec{E}}{\partial t^2}\)</p>
+                <p>Dado que \(\nabla \cdot \vec{E} = 0\) por la ley de Gauss (ecuación 1) en ausencia de cargas:</p>
+                <p class="formula">\(-\nabla^2 \vec{E} = -\mu_0 \epsilon_0 \dfrac{\partial^2 \vec{E}}{\partial t^2} \Rightarrow \nabla^2 \vec{E} = \mu_0 \epsilon_0 \dfrac{\partial^2 \vec{E}}{\partial t^2}\)</p>
+                <p>Esta es la ecuación tridimensional de onda para el campo eléctrico. Siguiendo el mismo procedimiento (tomando el rotacional de la ecuación 4 y aplicando la ley de Gauss para el magnetismo \(\nabla \cdot \vec{B} = 0\)), se obtiene la ecuación análoga para el campo magnético:</p>
+                <p class="formula">\(\nabla^2 \vec{B} = \mu_0 \epsilon_0 \dfrac{\partial^2 \vec{B}}{\partial t^2}\)</p>
+                <p>Donde la velocidad de fase de las ondas electromagnéticas en el vacío se identifica como \(c = \dfrac{1}{\sqrt{\mu_0 \epsilon_0}}\).</p>
+              </details>
+            </article>
+          </section>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Sesion XIV</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

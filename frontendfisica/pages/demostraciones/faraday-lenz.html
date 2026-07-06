@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostración | Faraday y Lenz</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="index.html">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Inducción</p>
+            <h1>Faraday y Lenz</h1>
+            <p class="lead">Conectamos flujo magnético, fem inducida y sentido de la corriente: el signo negativo expresa oposición al cambio (Lenz).</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="index.html">Volver al hub</a>
+              <a class="btn ghost" href="ondas-em.html">Siguiente: Ondas EM</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="signal"><span></span><span></span><span></span></div>
+            <div class="demo-figure">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Faraday_emf_experiment.svg" alt="Experimento de inducción electromagnética de Faraday" />
+            </div>
+            <h2>Resultado</h2>
+            <p class="formula">\(\displaystyle \mathcal{E}=-\frac{d\Phi_B}{dt}\)</p>
+            <p>El signo “\(-\)” garantiza conservación de energía: la corriente inducida se opone al cambio de flujo.</p>
+            <p class="note">Base teórica: Serway & Jewett y Sears & Zemansky. Figura pública de Wikimedia Commons.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="demo-layout">
+            <div class="demo-list">
+          <article class="demo-step">
+            <h3>1. Definicion de flujo magnetico</h3>
+            <p>El flujo magnetico mide cuánta “cantidad de campo” atraviesa una superficie.</p>
+            <p>Si el campo es uniforme y la superficie es plana, el flujo se reduce a un producto escalar.</p>
+            <p class="formula">\(\Phi_B = \int \vec{B} \cdot d\vec{A}\)</p>
+            <p class="formula">\(\Phi_B = BA\cos\theta\)</p>
+          </article>
+          <article class="demo-step">
+            <h3>2. Ley de Faraday</h3>
+            <p>La fem inducida aparece cuando el flujo cambia con el tiempo. El signo negativo no es decorativo: indica oposición al cambio.</p>
+            <p class="formula">\(\mathcal{E} = -\frac{d\Phi_B}{dt}\)</p>
+            <p>Si el flujo aumenta, la fem inducida produce una corriente cuyo campo intenta reducir ese aumento.</p>
+          </article>
+          <article class="demo-step">
+            <h3>3. Regla de Lenz</h3>
+            <p>La corriente inducida siempre genera un campo que se opone al cambio que la produjo.</p>
+            <p class="formula">\(\text{si } \Delta\Phi_B > 0,\; \vec{B}_{\text{ind}} \text{ tiende a oponerse} \)</p>
+            <p class="formula">\(\text{si } \Delta\Phi_B < 0,\; \vec{B}_{\text{ind}} \text{ tiende a compensar la disminución} \)</p>
+          </article>
+          <article class="demo-step">
+            <h3>4. Caso de \(B\) uniforme</h3>
+            <p>Supongamos una espira de area \(A\) con un campo \(\vec{B}\) perpendicular y uniforme.</p>
+            <p>Primero escribimos el flujo:</p>
+            <p class="formula">\(\Phi_B = BA\)</p>
+            <p>Ahora diferenciamos con respecto al tiempo:</p>
+            <p class="formula">\(\mathcal{E} = -\frac{d\Phi_B}{dt} = -\frac{d(BA)}{dt}\)</p>
+            <p>Si \(B\) cambia y \(A\) es constante:</p>
+            <p class="formula">\(\mathcal{E} = -A\frac{dB}{dt}\)</p>
+          </article>
+          <article class="demo-step">
+            <h3>5. Espira con area variable</h3>
+            <p>Si \(B\) es constante y el area cambia, la variación del flujo proviene del cambio geométrico.</p>
+            <p class="formula">\(\mathcal{E} = -B\,\frac{dA}{dt}\)</p>
+            <p>Este caso aparece, por ejemplo, cuando una barra conductora se desplaza sobre rieles en un campo magnético constante.</p>
+          </article>
+          <article class="demo-step">
+            <h3>6. Sentido de la corriente (pasos)</h3>
+            <ol>
+              <li>Identifica si el flujo \(\Phi_B\) aumenta o disminuye.</li>
+              <li>Decide qué dirección debe tener el campo inducido para oponerse al cambio.</li>
+              <li>Aplica la regla de la mano derecha para traducir ese campo en sentido de corriente.</li>
+              <li>Verifica que el resultado sea consistente con Lenz.</li>
+            </ol>
+            <p class="note">Ejemplo breve: si un campo saliente aumenta, la espira induce un campo entrante para oponerse a ese incremento.</p>
+          </article>
+          <article class="demo-step">
+            <h3>7. Ejemplo completo</h3>
+            <p>Una espira circular de radio \(R\) está en un campo \(B(t)\) perpendicular que crece linealmente: \(B(t)=B_0+\alpha t\).</p>
+            <ol>
+              <li>El área de la espira es \(A=\pi R^2\).</li>
+              <li>El flujo es \(\Phi_B = B(t)A = (B_0+\alpha t)\pi R^2\).</li>
+              <li>Derivando: \(\mathcal{E} = -\frac{d\Phi_B}{dt} = -\alpha \pi R^2\).</li>
+              <li>Si \(\alpha&gt;0\), la corriente inducida se orienta para producir un campo opuesto al aumento de \(B\).</li>
+            </ol>
+            <p>Si la espira tuviera N vueltas, la fem total sería \(\mathcal{E}_N = -N\, d\Phi_B/dt\). En aplicaciones reales, esa multiplicación por vueltas es la razón por la que bobinas y transformadores amplifican señales inducidas.</p>
+          </article>
+            </div>
+            <aside class="demo-aside">
+              <div class="side-card">
+                <h3>Ruta rápida para el sentido</h3>
+                <ul>
+                  <li>Decide si \(\Phi_B\) sube o baja.</li>
+                  <li>Elige \(\vec{B}_{\mathrm{ind}}\) que se opone al cambio.</li>
+                  <li>Mano derecha: campo \(\rightarrow\) sentido de corriente.</li>
+                </ul>
+              </div>
+              <div class="side-card">
+                <h3>Casos útiles</h3>
+                <p class="formula">\(\displaystyle \mathcal{E}=-A\,\frac{dB}{dt}\) (\(A\) constante)</p>
+                <p class="formula">\(\displaystyle \mathcal{E}=-B\,\frac{dA}{dt}\) (\(B\) constante)</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Faraday y Lenz</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

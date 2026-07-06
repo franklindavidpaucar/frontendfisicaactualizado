@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 9</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 9</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 9</h1>
+          <p>Ley de Ampere, solenoides y toroides.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <h3>1. Cable Coaxial con Densidad de Corriente No Uniforme</h3>
+            <p>Un conductor cilíndrico macizo e infinito de radio \(a\) transporta una corriente total \(I\) cuya densidad de corriente es variable y dada por \(J(r) = C r^2\), donde \(r\) es la distancia al eje central y \(C\) es una constante. Un blindaje exterior coaxial muy delgado de radio \(b\) transporta la corriente de retorno \(-I\) distribuida de manera uniforme. Halle el campo magnético \(\vec{B}\) en todas las regiones del espacio: \(r < a\), \(a < r < b\) y \(r > b\).</p>
+            <details>
+              <summary>Resolución paso a paso</summary>
+              <p><strong>Paso 1: Determinar la constante \(C\)</strong>. La corriente total \(I\) en el conductor interno se relaciona con \(J(r)\):</p>
+              <p class="formula">\(I = \int J(r) dA = \int_0^a C r^2 (2\pi r dr) = 2\pi C \int_0^a r^3 dr = \dfrac{\pi C a^4}{2}\)</p>
+              <p>Despejando \(C\):</p>
+              <p class="formula">\(C = \dfrac{2I}{\pi a^4}\)</p>
+              <p><strong>Paso 2: Región \(r < a\)</strong>. Aplicamos la ley de Ampère usando una circunferencia amperiana de radio \(r\):</p>
+              <p class="formula">\(\oint \vec{B} \cdot d\vec{\ell} = \mu_0 I_{\text{enc}} \Rightarrow B(2\pi r) = \mu_0 \int_0^r J(r') (2\pi r' dr')\)</p>
+              <p class="formula">\(B(2\pi r) = \mu_0 \left( 2\pi C \dfrac{r^4}{4} \right) = \dfrac{\pi \mu_0 C r^4}{2}\)</p>
+              <p>Sustituyendo \(C\):</p>
+              <p class="formula">\(B(2\pi r) = \dfrac{\pi \mu_0 r^4}{2} \left( \dfrac{2I}{\pi a^4} \right) = \dfrac{\mu_0 I r^4}{a^4}\)</p>
+              <p class="formula">\(B = \dfrac{\mu_0 I r^3}{2\pi a^4}\)</p>
+              <p><strong>Paso 3: Región \(a < r < b\)</strong>. Toda la corriente del conductor central está encerrada por la curva amperiana, por lo que \(I_{\text{enc}} = I\):</p>
+              <p class="formula">\(B(2\pi r) = \mu_0 I \Rightarrow B = \dfrac{\mu_0 I}{2\pi r}\)</p>
+              <p><strong>Paso 4: Región \(r > b\)</strong>. La curva amperiana encierra tanto la corriente interna \(I\) como la corriente de retorno \(-I\). La corriente neta encerrada es cero:</p>
+              <p class="formula">\(I_{\text{enc}} = I - I = 0 \Rightarrow B = 0\)</p>
+            </details>
+          </article>
+
+          <article class="problem-card">
+            <h3>2. Cilindro con Cavidad Excéntrica (Superposición)</h3>
+            <p>Un conductor cilíndrico infinitamente largo de radio \(R\) tiene una cavidad longitudinal de radio \(a\), cuyo eje es paralelo al del cilindro y se encuentra desplazado una distancia \(d\) (donde \(d + a < R\)). El conductor transporta una densidad de corriente uniforme \(\vec{J} = J\hat{k}\). Demuestre que el campo magnético en el interior de la cavidad es uniforme y calcule su vector.</p>
+            <details>
+              <summary>Resolución paso a paso</summary>
+              <p>Por superposición, podemos considerar el cilindro con la cavidad como la suma de un cilindro macizo infinito de radio \(R\) con densidad de corriente \(\vec{J}\) y un segundo cilindro de radio \(a\) en la posición de la cavidad con densidad de corriente opuesta \(-\vec{J}\).</p>
+              <p>El campo magnético en el interior de un cilindro macizo con densidad de corriente uniforme \(\vec{J}\) a una distancia vectorial \(\vec{r}\) de su eje está dado por la ley de Ampère en forma vectorial:</p>
+              <p class="formula">\(\vec{B}(\vec{r}) = \dfrac{\mu_0}{2} \vec{J} \times \vec{r}\)</p>
+              <p>Sea \(\vec{r}_1\) el vector de posición desde el centro del cilindro principal y \(\vec{r}_2\) el vector de posición desde el centro de la cavidad. El desplazamiento entre el centro de la cavidad y el del cilindro principal es \(\vec{d}\), por lo que:</p>
+              <p class="formula">\(\vec{r}_1 = \vec{d} + \vec{r}_2\)</p>
+              <p>El campo total en el interior de la cavidad es la suma de los campos de ambos cilindros:</p>
+              <p class="formula">\(\vec{B}_{\text{cavidad}} = \vec{B}_1(\vec{r}_1) + \vec{B}_2(\vec{r}_2) = \dfrac{\mu_0}{2} \vec{J} \times \vec{r}_1 + \dfrac{\mu_0}{2} (-\vec{J}) \times \vec{r}_2\)</p>
+              <p>Sustituyendo \(\vec{r}_1 = \vec{d} + \vec{r}_2\):</p>
+              <p class="formula">\(\vec{B}_{\text{cavidad}} = \dfrac{\mu_0}{2} \vec{J} \times (\vec{d} + \vec{r}_2) - \dfrac{\mu_0}{2} \vec{J} \times \vec{r}_2\)</p>
+              <p class="formula">\(\vec{B}_{\text{cavidad}} = \dfrac{\mu_0}{2} \vec{J} \times \vec{d} + \dfrac{\mu_0}{2} \vec{J} \times \vec{r}_2 - \dfrac{\mu_0}{2} \vec{J} \times \vec{r}_2\)</p>
+              <p class="formula">\(\vec{B}_{\text{cavidad}} = \dfrac{\mu_0}{2} \vec{J} \times \vec{d}\)</p>
+              <p>Dado que \(\vec{J}\) y \(\vec{d}\) son vectores constantes, el campo magnético en el interior de la cavidad es uniforme e independiente de la posición.</p>
+            </details>
+          </article>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 9</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostración | Potencial desde campo</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="index.html">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Energía</p>
+            <h1>Potencial desde campo eléctrico</h1>
+            <p class="lead">Definimos \(\Delta V\) a partir del trabajo del campo y obtenemos \(V(r)\) para una carga puntual integrando el campo radial desde el infinito.</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="index.html">Volver al hub</a>
+              <a class="btn ghost" href="energia-capacitor.html">Siguiente: Energía en capacitor</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="signal"><span></span><span></span><span></span></div>
+            <h2>Resultado clave</h2>
+            <p class="formula">\(\displaystyle V(B)-V(A)=-\int_A^B \vec{E}\cdot d\vec{\ell}\)</p>
+            <p class="formula">\(\displaystyle V(r)=\frac{1}{4\pi\varepsilon_0}\,\frac{Q}{r}\;\;\text{si}\; V(\infty)=0\)</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="demo-layout">
+            <div class="demo-list">
+              <article class="demo-step">
+                <h3>1. Trabajo del campo eléctrico</h3>
+                <p>La fuerza sobre una carga de prueba \(q\) es \(\vec{F}=q\vec{E}\). El trabajo diferencial al moverla un desplazamiento \(d\vec{\ell}\) es:</p>
+                <p class="formula">\(\displaystyle dW = \vec{F}\cdot d\vec{\ell} = q\,\vec{E}\cdot d\vec{\ell}\)</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>2. Definición de diferencia de potencial</h3>
+                <p>Se define la diferencia de potencial como el trabajo por unidad de carga con signo negativo:</p>
+                <p class="formula">\(\displaystyle \Delta V \equiv V(B)-V(A) = -\frac{1}{q}\int_A^B dW\)</p>
+                <p>Sustituyendo \(dW=q\vec{E}\cdot d\vec{\ell}\):</p>
+                <p class="formula">\(\displaystyle V(B)-V(A) = -\int_A^B \vec{E}\cdot d\vec{\ell}\)</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>3. Electroestática: camino independiente</h3>
+                <p>En electroestática \(\nabla\times\vec{E}=\vec{0}\), por lo que la integral de línea no depende del camino, solo de los puntos \(A\) y \(B\).</p>
+                <p class="note">Esa propiedad permite definir un potencial escalar \(V\) consistente.</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>4. Referencia en el infinito</h3>
+                <p>Para cargas localizadas se elige comúnmente \(V(\infty)=0\). Entonces:</p>
+                <p class="formula">\(\displaystyle V(r) = -\int_{\infty}^{r} \vec{E}\cdot d\vec{\ell}\)</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>5. Carga puntual \(Q\)</h3>
+                <p>Para una carga puntual, el campo es radial:</p>
+                <p class="formula">\(\displaystyle \vec{E}(r)=\frac{1}{4\pi\varepsilon_0}\,\frac{Q}{r^2}\,\hat{r}\)</p>
+                <p>Tomamos un camino radial, donde \(d\vec{\ell}=dr\,\hat{r}\) y \(\vec{E}\cdot d\vec{\ell}=E\,dr\):</p>
+                <p class="formula">\(\displaystyle V(r)=-\int_{\infty}^{r}\frac{1}{4\pi\varepsilon_0}\,\frac{Q}{r'^2}\,dr'\)</p>
+                <p>Integrando \(\int r'^{-2}\,dr'=-1/r'\):</p>
+                <p class="formula">\(\displaystyle V(r)=\frac{1}{4\pi\varepsilon_0}\,\frac{Q}{r}\)</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>6. Interpretación</h3>
+                <p>Las superficies equipotenciales son perpendiculares a \(\vec{E}\). Mover una carga sobre una equipotencial no requiere trabajo neto del campo.</p>
+              </article>
+            </div>
+
+            <aside class="demo-aside">
+              <div class="side-card">
+                <h3>Forma local</h3>
+                <p>En regiones donde el campo es conservativo:</p>
+                <p class="formula">\(\displaystyle \vec{E}=-\nabla V\)</p>
+              </div>
+              <div class="side-card">
+                <h3>Signos (regla rápida)</h3>
+                <ul>
+                  <li>Si vas “a favor” de \(\vec{E}\), \(V\) disminuye.</li>
+                  <li>Si vas “en contra” de \(\vec{E}\), \(V\) aumenta.</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Potencial</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

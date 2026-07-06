@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sesion XIII | Circuitos RLC</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion XIII</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion XIII</span>
+          <h1>Circuitos RLC</h1>
+          <p class="lead">Impedancia en serie, resonancia, factor de calidad y ancho de banda en regimen sinusoidal permanente.</p>
+          <figure class="figure figure--medium">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/RLC_series_circuit_v1.svg"
+              alt="Diagrama de circuito RLC en serie: resistor, inductor y capacitor conectados a una fuente de voltaje AC"
+              style="background:#fff; border-radius:10px; padding:0.75rem;"
+            />
+            <figcaption>Circuito RLC en serie: la resistencia R, inductancia L y capacitancia C determinan la resonancia del sistema. Fuente: Wikimedia Commons.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Construir la impedancia de un circuito RLC en serie.</li>
+              <li>Determinar la frecuencia angular de resonancia \(\omega_0=1/\sqrt{LC}\).</li>
+              <li>Calcular el factor de calidad \(Q\) y relacionarlo con el ancho de banda.</li>
+              <li>Interpretar la respuesta en frecuencia cerca de la resonancia.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conceptos clave</h3>
+            <ul>
+              <li><strong>RLC serie:</strong> \(R\), \(L\) y \(C\) conectados en serie a una fuente sinusoidal; la misma corriente circula por los tres elementos.</li>
+              <li><strong>Impedancia total:</strong> \(Z=\sqrt{R^2+(X_L-X_C)^2}\), con \(X_L=\omega L\) y \(X_C=1/(\omega C)\).</li>
+              <li><strong>Resonancia:</strong> cuando \(X_L=X_C\), la reactancia neta se anula y \(Z=R\); la corriente es maxima para un voltaje dado.</li>
+              <li><strong>Frecuencia de resonancia:</strong> \(\omega_0=1/\sqrt{LC}\) (equivalentemente \(f_0=1/(2\pi\sqrt{LC})\)).</li>
+              <li><strong>Factor de calidad:</strong> \(Q=\omega_0 L/R\) en serie; mide la selectividad: a mayor \(Q\), la resonancia es mas aguda.</li>
+              <li><strong>Ancho de banda:</strong> \(\Delta\omega=\omega_0/Q\) (o \(\Delta f=f_0/Q\)); frecuencias a las cuales la potencia cae a la mitad del maximo.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: impedancia de un RLC serie</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> circuito RLC serie lineal; fuente sinusoidal en regimen permanente; elementos ideales lumped.</p>
+              <p><strong>2. Ley de partida:</strong> ley de Kirchhoff de voltajes para el lazo cerrado:</p>
+              <p class="formula">\(v(t)=v_R+v_L+v_C=Ri+L\dfrac{di}{dt}+\dfrac{q}{C}\)</p>
+              <p>Con \(i(t)=I_0\sin(\omega t)\), las caidas en cada elemento tienen amplitudes \(RI_0\), \(X_L I_0\) y \(X_C I_0\).</p>
+              <p><strong>3. Desarrollo algebraico:</strong> las caidas reactivas estan desfasadas \(\pm\pi/2\) respecto a la resistiva. La amplitud total del voltaje satisface</p>
+              <p class="formula">\(V_0^2=(RI_0)^2+\bigl[(X_L-X_C)I_0\bigr]^2\)</p>
+              <p>Dividiendo por \(I_0^2\):</p>
+              <p class="formula">\(Z^2=R^2+(X_L-X_C)^2\)</p>
+              <p><strong>4. Integrales y limites:</strong> no se requiere integracion temporal adicional; el resultado proviene del promediado fasorial sobre un ciclo, equivalente a la proyeccion ortogonal de las componentes en fase y cuadratura.</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(Z=\sqrt{R^2+(X_L-X_C)^2}\), con \(X_L=\omega L\) y \(X_C=1/(\omega C)\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong> \([Z]=\Omega\), coherente con \([R]=[X_L]=[X_C]=\Omega\).</p>
+              <p><strong>7. Condiciones de validez:</strong> linealidad, regimen sinusoidal estacionario, conexion serie estricta y parametros constantes.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: resonancia, factor Q y ancho de banda</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> circuito RLC serie con \(R>0\); analisis en regimen permanente; resonancia definida por minimo de \(|Z|\).</p>
+              <p><strong>2. Ley de partida:</strong> condicion de minima impedancia (maxima corriente):</p>
+              <p class="formula">\(X_L(\omega)=X_C(\omega)\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> sustituyendo las reactancias,</p>
+              <p class="formula">\(\omega L=\dfrac{1}{\omega C}\;\Rightarrow\;\omega^2=\dfrac{1}{LC}\)</p>
+              <p class="formula">\(\omega_0=\dfrac{1}{\sqrt{LC}}\)</p>
+              <p>En resonancia, \(Z=R\) y la energia oscila entre \(L\) y \(C\) mientras \(R\) disipa potencia.</p>
+              <p>El factor de calidad para el circuito serie se define como</p>
+              <p class="formula">\(Q=\dfrac{\omega_0 L}{R}=\dfrac{1}{\omega_0 R C}=\dfrac{1}{R}\sqrt{\dfrac{L}{C}}\)</p>
+              <p><strong>4. Integrales y limites:</strong> el ancho de banda a media potencia cumple, en el modelo serie de bajo amortiguamiento,</p>
+              <p class="formula">\(\Delta\omega=\dfrac{\omega_0}{Q}=\dfrac{R}{L}\)</p>
+              <p>equivalentemente \(\Delta f=f_0/Q\).</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(\omega_0=1/\sqrt{LC}\), \(Q=\omega_0 L/R\), \(\Delta\omega=\omega_0/Q\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong> \([\omega_0]=\mathrm{s^{-1}}\); \([Q]=1\) (adimensional); \([\Delta\omega]=\mathrm{s^{-1}}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> \(Q\gg 1\) mejora la aproximacion del ancho de banda estrecho; elementos lineales; resonancia no degenerada (\(L,C>0\)).</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo corto aplicado</h3>
+            <p>Un circuito RLC serie tiene \(R=50\,\Omega\), \(L=0.20\,\mathrm{H}\) y \(C=50\,\mu\mathrm{F}\).</p>
+            <p class="formula">\(\omega_0=\dfrac{1}{\sqrt{0.20\cdot 50\times10^{-6}}}=\dfrac{1}{\sqrt{10^{-5}}}=316\,\mathrm{rad/s}\)</p>
+            <p class="formula">\(f_0=\dfrac{\omega_0}{2\pi}\approx 50.3\,\mathrm{Hz}\)</p>
+            <p class="formula">\(Q=\dfrac{\omega_0 L}{R}=\dfrac{316\cdot 0.20}{50}\approx 1.26\)</p>
+            <p class="formula">\(\Delta f=\dfrac{f_0}{Q}\approx 40\,\mathrm{Hz}\)</p>
+            <p>La resonancia es amplia porque \(Q\) es bajo; la resistencia disipa una fraccion apreciable de la energia almacenada.</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Usar \(\omega_0=1/(LC)\) en lugar de \(\omega_0=1/\sqrt{LC}\).</li>
+              <li>Sumar \(R\), \(X_L\) y \(X_C\) aritmeticamente para obtener \(Z\).</li>
+              <li>Suponer que en resonancia no hay disipacion: \(R\) sigue disipando potencia aunque \(Z=R\).</li>
+              <li>Confundir el factor \(Q\) de un circuito serie con el de un circuito paralelo (definiciones distintas).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Navegacion del modulo</h3>
+            <div class="page-nav-links">
+              <a class="link" href="../problemas/modulo-13.html">Problemas</a>
+              <a class="link" href="../historia/modulo-13.html">Historia</a>
+              <a class="link" href="../demostraciones/circuito-rlc.html">Demostracion</a>
+              <a class="link" href="../mapa-curso.html">Mapa del curso</a>
+            </div>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Formulas utiles</h3>
+            <p class="formula">\(Z=\sqrt{R^2+(X_L-X_C)^2}\)</p>
+            <p class="formula">\(\omega_0=1/\sqrt{LC}\)</p>
+            <p class="formula">\(Q=\omega_0 L/R\)</p>
+            <p class="formula">\(\Delta\omega=\omega_0/Q\)</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica</h3>
+            <p>Resuelve problemas de resonancia, factor Q y ancho de banda.</p>
+            <a class="link" href="../problemas/modulo-13.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Sesion XIII</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

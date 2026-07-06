@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostración | Ley de Gauss</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="index.html">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">Campo y flujo</p>
+            <h1>Ley de Gauss</h1>
+            <p class="lead">Partiendo del campo de una carga puntual, calculamos el flujo sobre una esfera y obtenemos la forma integral \(\oint \vec{E}\cdot d\vec{A}=Q_{\mathrm{enc}}/\varepsilon_0\).</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="index.html">Volver al hub</a>
+              <a class="btn ghost" href="potencial.html">Siguiente: Potencial</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="signal"><span></span><span></span><span></span></div>
+            <h2>Resultado</h2>
+            <p class="formula">\(\displaystyle \oint_{\partial V} \vec{E}\cdot d\vec{A}=\frac{Q_{\mathrm{enc}}}{\varepsilon_0}\)</p>
+            <p>Clave: escoger una superficie gaussiana con simetría para que \(\vec{E}\cdot d\vec{A}\) sea fácil de integrar.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="demo-layout">
+            <div class="demo-list">
+              <article class="demo-step">
+                <h3>1. Definición de flujo eléctrico</h3>
+                <p>El flujo de \(\vec{E}\) a través de una superficie cerrada \(S\) se define como:</p>
+                <p class="formula">\(\displaystyle \Phi_E = \oint_{S} \vec{E}\cdot d\vec{A}\)</p>
+                <p>donde \(d\vec{A}\) apunta en la normal saliente.</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>2. Campo de una carga puntual</h3>
+                <p>Para una carga puntual \(q\) en el vacío, el campo es radial:</p>
+                <p class="formula">\(\displaystyle \vec{E}(r)=\frac{1}{4\pi\varepsilon_0}\,\frac{q}{r^2}\,\hat{r}\)</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>3. Elegir una esfera (simetría)</h3>
+                <p>Si tomamos como superficie una esfera de radio \(r\) centrada en la carga, entonces:</p>
+                <ul>
+                  <li>\(\vec{E}\) es paralelo a \(d\vec{A}\) en toda la esfera.</li>
+                  <li>\(|\vec{E}|\) es constante sobre la superficie.</li>
+                </ul>
+                <p>Por tanto, la integral se simplifica a:</p>
+                <p class="formula">\(\displaystyle \Phi_E = E\,\oint_S dA = E\,(4\pi r^2)\)</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>4. Sustitución y cancelación</h3>
+                <p>Sustituimos \(E=\frac{1}{4\pi\varepsilon_0}\frac{q}{r^2}\):</p>
+                <p class="formula">\(\displaystyle \Phi_E = \left(\frac{1}{4\pi\varepsilon_0}\,\frac{q}{r^2}\right)(4\pi r^2)=\frac{q}{\varepsilon_0}\)</p>
+                <p class="note">Observa que el resultado no depende del radio: el flujo depende solo de la carga encerrada.</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>5. Generalización a \(Q_{\mathrm{enc}}\)</h3>
+                <p>Si dentro de la superficie hay varias cargas puntuales o una distribución continua, el resultado se expresa como:</p>
+                <p class="formula">\(\displaystyle \oint_S \vec{E}\cdot d\vec{A}=\frac{Q_{\mathrm{enc}}}{\varepsilon_0}\)</p>
+              </article>
+
+              <article class="demo-step">
+                <h3>6. Forma diferencial (idea)</h3>
+                <p>Aplicando el teorema de la divergencia, la ley integral equivale a:</p>
+                <p class="formula">\(\displaystyle \nabla\cdot \vec{E}=\frac{\rho}{\varepsilon_0}\)</p>
+                <p>Esta forma conecta el campo con la densidad de carga \(\rho\) localmente.</p>
+              </article>
+            </div>
+
+            <aside class="demo-aside">
+              <div class="side-card">
+                <h3>Checklist de simetría</h3>
+                <ul>
+                  <li>Esférica: \(E\) depende solo de \(r\).</li>
+                  <li>Cilíndrica: \(E\) depende solo de la distancia al eje.</li>
+                  <li>Plano infinito: \(E\) constante por lado.</li>
+                </ul>
+              </div>
+              <div class="side-card">
+                <h3>Errores comunes</h3>
+                <ul>
+                  <li>Confundir \(Q_{\mathrm{enc}}\) con la carga total del sistema.</li>
+                  <li>Elegir una superficie gaussiana sin simetría útil.</li>
+                  <li>Olvidar que \(d\vec{A}\) es normal saliente.</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Gauss</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

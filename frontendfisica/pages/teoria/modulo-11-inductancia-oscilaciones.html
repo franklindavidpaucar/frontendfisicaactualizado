@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sesion XI | Inductancia y oscilaciones</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion XI</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion XI</span>
+          <h1>Inductancia y oscilaciones</h1>
+          <p class="lead">Autoinductancia, fem autoinducida, energia magnetica almacenada y oscilaciones libres en circuitos LC.</p>
+          <figure class="figure figure--medium">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inductance-current-and-voltage-diagram.svg" alt="Diagrama de inductancia: relacion entre corriente y voltaje en un inductor" />
+            <figcaption>Relacion entre corriente y voltaje en un inductor ideal. Figura publica de Wikimedia Commons.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Definir la inductancia propia \(L\) y calcular la fem autoinducida \(\mathcal{E}_L = -L\,dI/dt\).</li>
+              <li>Determinar la energia magnetica almacenada \(U = \tfrac{1}{2}LI^2\).</li>
+              <li>Derivar la ecuacion diferencial del circuito LC ideal.</li>
+              <li>Obtener la frecuencia angular de oscilacion \(\omega_0 = 1/\sqrt{LC}\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conceptos clave</h3>
+            <ul>
+              <li><strong>Inductancia propia:</strong> \(L\) cuantifica la oposicion de un circuito a cambios de corriente. Unidad SI: henry (H), con \(1\,\mathrm{H} = 1\,\mathrm{V\cdot s/A}\).</li>
+              <li><strong>Fem autoinducida:</strong> \(\mathcal{E}_L = -L\,dI/dt\). El signo negativo indica que la fem se opone al cambio de corriente (ley de Lenz).</li>
+              <li><strong>Energia magnetica:</strong> al establecer una corriente \(I\) en un inductor ideal se almacena \(U = \tfrac{1}{2}LI^2\).</li>
+              <li><strong>Circuito LC ideal:</strong> intercambia energia entre el campo electrico del capacitor (\(U_E = q^2/2C\)) y el campo magnetico del inductor (\(U_B = LI^2/2\)).</li>
+              <li><strong>Frecuencia natural:</strong> \(\omega_0 = 1/\sqrt{LC}\); periodo \(T = 2\pi\sqrt{LC}\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: energia magnetica</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> inductor ideal de inductancia constante \(L\); corriente variable \(I(t)\); ausencia de resistencia o perdidas en el inductor.</p>
+              <p><strong>2. Ley de partida:</strong> fem autoinducida y potencia suministrada al inductor:</p>
+              <p class="formula">\(\mathcal{E}_L = -L\,\dfrac{dI}{dt}, \qquad P = \mathcal{E}_{\mathrm{aplicada}}\,I = L\,\dfrac{dI}{dt}\,I\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> la energia diferencial almacenada es \(dU = P\,dt\). Usando \(\mathcal{E}_{\mathrm{aplicada}} = - \mathcal{E}_L = L\,dI/dt\),</p>
+              <p class="formula">\(dU = L\,I\,dI\)</p>
+              <p><strong>4. Integrales y limites:</strong> integrando desde corriente nula hasta \(I\),</p>
+              <p class="formula">\(U = \int_0^I L\,I'\,dI' = \tfrac{1}{2}LI^2\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(U = \tfrac{1}{2}LI^2\) es la energia magnetica almacenada en un inductor ideal con corriente \(I\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong></p>
+              <p class="formula">\([LI^2] = \mathrm{H\cdot A^2} = \mathrm{(V\cdot s/A)\cdot A^2} = \mathrm{V\cdot A\cdot s} = \mathrm{J}\)</p>
+              <p><strong>7. Condiciones de validez:</strong> inductor lineal, \(L\) constante, sin perdidas o efectos no lineales apreciables.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: oscilaciones LC</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> circuito LC ideal sin resistencia; capacitor \(C\) e inductor \(L\) lineales y constantes; conexiones ideales.</p>
+              <p><strong>2. Ley de partida:</strong> ley de Kirchhoff de voltajes en el lazo cerrado y definicion de fem en el inductor:</p>
+              <p class="formula">\(v_C + v_L = 0, \qquad v_L = L\,\dfrac{dI}{dt}\)</p>
+              <p>Con \(I = dq/dt\) y \(v_C = q/C\),</p>
+              <p class="formula">\(\dfrac{q}{C} + L\,\dfrac{d^2 q}{dt^2} = 0\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> reordenando,</p>
+              <p class="formula">\(\dfrac{d^2 q}{dt^2} + \dfrac{q}{LC} = 0\)</p>
+              <p>Esta es la ecuacion de un oscilador armonico con solucion \(q(t) = q_0\cos(\omega_0 t + \phi)\) si</p>
+              <p class="formula">\(\omega_0^2 = \dfrac{1}{LC} \quad\Rightarrow\quad \omega_0 = \dfrac{1}{\sqrt{LC}}\)</p>
+              <p><strong>4. Integrales y limites:</strong> la energia total del circuito ideal se conserva:</p>
+              <p class="formula">\(U = \dfrac{q^2}{2C} + \dfrac{LI^2}{2} = \mathrm{const}\)</p>
+              <p>Derivando respecto al tiempo y usando \(I = dq/dt\), se recupera la misma ecuacion diferencial, confirmando la consistencia del modelo.</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(\dfrac{d^2 q}{dt^2} + \dfrac{q}{LC} = 0\), con \(\omega_0 = 1/\sqrt{LC}\) y \(T = 2\pi\sqrt{LC}\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong></p>
+              <p class="formula">\([LC] = \mathrm{H\cdot F} = \mathrm{(V\cdot s/A)(C/V)} = \mathrm{s^2} \quad\Rightarrow\quad [\omega_0] = \mathrm{s^{-1}}\)</p>
+              <p><strong>7. Condiciones de validez:</strong> circuito sin resistencia apreciable, elementos lineales, descarga libre sin fuente externa.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo corto aplicado</h3>
+            <p>Un circuito LC tiene \(L = 10\,\mathrm{mH}\) y \(C = 100\,\mu\mathrm{F}\). La frecuencia angular de oscilacion es</p>
+            <p class="formula">\(\omega_0 = \dfrac{1}{\sqrt{LC}} = \dfrac{1}{\sqrt{(10^{-2})(10^{-4})}} = 1000\,\mathrm{rad/s}\)</p>
+            <p>El periodo es \(T = 2\pi/\omega_0 \approx 6.28\times10^{-3}\,\mathrm{s}\). Si el capacitor se carga inicialmente a \(12\,\mathrm{V}\), la energia maxima almacenada es \(\tfrac{1}{2}CV^2\) e intercambia periodicamente con \(\tfrac{1}{2}LI_{\max}^2\).</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Olvidar el signo negativo en \(\mathcal{E}_L = -L\,dI/dt\).</li>
+              <li>Confundir energia almacenada (\(U = \tfrac{1}{2}LI^2\)) con potencia disipada.</li>
+              <li>Usar \(\omega_0\) como frecuencia ordinaria \(f_0\) sin convertir: \(f_0 = \omega_0/(2\pi)\).</li>
+              <li>Aplicar la solucion LC ideal cuando la resistencia del circuito no es despreciable.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Navegacion del modulo</h3>
+            <div class="page-nav-links">
+              <a class="link" href="../problemas/modulo-11.html">Problemas</a>
+              <a class="link" href="../historia/modulo-11.html">Historia</a>
+              <a class="link" href="../mapa-curso.html">Mapa del curso</a>
+            </div>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Formulas utiles</h3>
+            <p class="formula">\(\mathcal{E}_L = -L\,dI/dt\)</p>
+            <p class="formula">\(U = \tfrac{1}{2}LI^2\)</p>
+            <p class="formula">\(\omega_0 = 1/\sqrt{LC}\)</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica</h3>
+            <p>Resuelve problemas de autoinduccion, energia magnetica y oscilaciones LC.</p>
+            <a class="link" href="../problemas/modulo-11.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Sesion XI</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

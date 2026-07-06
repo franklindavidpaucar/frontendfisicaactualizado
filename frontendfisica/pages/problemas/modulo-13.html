@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Modulo 13</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Modulo 13</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-13-rlc.html">Teoria</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Modulo 13</h1>
+          <p>Circuitos RLC serie, resonancia, factor de calidad y ancho de banda.</p>
+        </div>
+
+        <p class="problem-back-link"><a class="link" href="../teoria/modulo-13-rlc.html">Ir a teoria del modulo</a></p>
+
+        <div class="problem-grid">
+          <section class="problem-section">
+            <h2>Básico e Intermedio</h2>
+            <article class="problem-card">
+              <h3>1. Demostración del Factor de Calidad \(Q\) y Frecuencias de Media Potencia</h3>
+              <p>Demuestre analíticamente que para un circuito RLC serie alimentado por un voltaje alterno, el factor de calidad se puede expresar como \(Q = \dfrac{1}{R}\sqrt{\dfrac{L}{C}}\). A partir de la potencia disipada por la resistencia, demuestre que para valores grandes de \(Q\) (\(Q \gg 1\)), el ancho de banda está dado por \(\Delta \omega = \dfrac{R}{L}\).</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Definición de factor de calidad \(Q\)</strong>. Se define en resonancia como la razón entre la energía almacenada y la energía disipada por ciclo:</p>
+                <p class="formula">\(Q = \omega_0 \dfrac{\text{Energía Almacenada Máxima}}{\text{Potencia Promedio Disipada}} = \omega_0 \dfrac{\frac{1}{2} L I_{\max}^2}{\frac{1}{2} R I_{\max}^2} = \dfrac{\omega_0 L}{R}\)</p>
+                <p>Sustituyendo la frecuencia angular de resonancia \(\omega_0 = \dfrac{1}{\sqrt{LC}}\):</p>
+                <p class="formula">\(Q = \dfrac{1}{\sqrt{LC}} \dfrac{L}{R} = \dfrac{1}{R} \sqrt{\dfrac{L}{C}}\)</p>
+                <p><strong>Paso 2: Obtener frecuencias de media potencia</strong>. La potencia disipada por la resistencia es \(P(\omega) = \frac{1}{2} R I(\omega)^2\). Esta potencia cae a la mitad de su valor máximo cuando la corriente cae a \(I_{\max}/\sqrt{2}\). Esto ocurre cuando la reactancia neta es igual a la resistencia: \(|X_L - X_C| = R\):</p>
+                <p class="formula">\(\omega L - \dfrac{1}{\omega C} = \pm R \Rightarrow \omega^2 - \left( \pm \dfrac{R}{L} \right) \omega - \dfrac{1}{LC} = 0\)</p>
+                <p>Resolviendo la ecuación cuadrática para las frecuencias de corte positivas \(\omega_1\) y \(\omega_2\):</p>
+                <p class="formula">\(\omega_{1, 2} = \sqrt{\omega_0^2 + \left(\dfrac{R}{2L}\right)^2} \pm \dfrac{R}{2L}\)</p>
+                <p>Si \(Q \gg 1 \Rightarrow \omega_0 \gg R/(2L)\), aproximamos la raíz cuadrada por expansión binomial:</p>
+                <p class="formula">\(\omega_{1, 2} \approx \omega_0 \pm \dfrac{R}{2L}\)</p>
+                <p>El ancho de banda es la diferencia de las dos frecuencias de media potencia:</p>
+                <p class="formula">\(\Delta \omega = \omega_2 - \omega_1 = \left( \omega_0 + \dfrac{R}{2L} \right) - \left( \omega_0 - \dfrac{R}{2L} \right) = \dfrac{R}{L}\)</p>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Intermedio y Reto</h2>
+            <article class="problem-card">
+              <h3>2. Resonancia en un Circuito RLC Paralelo</h3>
+              <p>Un circuito RLC en paralelo consta de un resistor \(R\), un inductor \(L\) y un condensador \(C\) conectados en paralelo a una fuente de corriente alterna. Obtenga la impedancia equivalente \(\mathbf{Z}_p\), demuestre que el factor de calidad es \(Q_p = R\sqrt{\dfrac{C}{L}}\) y explique físicamente por qué a diferencia de la configuración serie, un decremento en la resistencia reduce la calidad de la resonancia.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Calcular la admitancia y la impedancia</strong>. Para componentes en paralelo se suman las admitancias complejas:</p>
+                <p class="formula">\(\mathbf{Y}_p = \dfrac{1}{R} + j\omega C + \dfrac{1}{j\omega L} = \dfrac{1}{R} + j\left( \omega C - \dfrac{1}{\omega L} \right)\)</p>
+                <p>La impedancia es \(\mathbf{Z}_p = 1/\mathbf{Y}_p\):</p>
+                <p class="formula">\(Z_p = \dfrac{1}{\sqrt{\left(\dfrac{1}{R}\right)^2 + \left( \omega C - \dfrac{1}{\omega L} \right)^2}}\)</p>
+                <p>En resonancia, el término imaginario de la admitancia se anula (\(\omega_0 = 1/\sqrt{LC}\)), por lo que la impedancia alcanza su valor máximo \(Z_p = R\).</p>
+                <p><strong>Paso 2: Calcular el factor de calidad \(Q_p\)</strong>. Por definición:</p>
+                <p class="formula">\(Q_p = \omega_0 R C = \dfrac{1}{\sqrt{LC}} R C = R \sqrt{\dfrac{C}{L}}\)</p>
+                <p><strong>Paso 3: Explicación física</strong>. En un circuito paralelo, la corriente de la fuente se divide entre las tres ramas. Si la resistencia \(R\) disminuye, más corriente es desviada a través de la resistencia (donde se disipa calor) en lugar de circular entre el inductor y el condensador (energía almacenada). Esto amortigua el circuito oscilante, disminuyendo el factor de calidad \(Q_p\).</p>
+              </details>
+            </article>
+          </section>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Modulo 13</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

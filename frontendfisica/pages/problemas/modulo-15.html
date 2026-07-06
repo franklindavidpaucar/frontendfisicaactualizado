@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problemas | Sesion XV</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/problemas.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Problemas Sesion XV</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Banco de problemas - Sesion XV</h1>
+          <p>Densidad de energia, vector de Poynting e intensidad de ondas electromagneticas.</p>
+        </div>
+
+        <div class="problem-grid">
+          <section class="problem-section">
+            <h2>Básico e Intermedio</h2>
+            <article class="problem-card">
+              <h3>1. Flujo de Energía en un Cable Coaxial (Vector de Poynting en DC)</h3>
+              <p>Un cable coaxial muy largo de longitud \(L\) transporta una corriente continua \(I\) y mantiene una diferencia de potencial constante \(V\) entre su conductor interno macizo de radio \(a\) y su conductor externo cilíndrico de radio \(b\). Halle los vectores campo eléctrico \(\vec{E}\) y campo magnético \(\vec{B}\) en el espacio dieléctrico intermedio (\(a < r < b\)). Determine el vector de Poynting \(\vec{S}\) e integre este vector sobre la sección transversal del cable para demostrar que la potencia transportada por el campo electromagnético en el dieléctrico es exactamente la potencia eléctrica \(P = VI\).</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Calcular los campos en la región \(a < r < b\)</strong>. Usando coordenadas cilíndricas donde el eje central es Z y la corriente fluye en la dirección \(+\hat{k}\) en el conductor interno:</p>
+                <ul>
+                  <li><strong>Campo eléctrico \(\vec{E}\)</strong> (de la ley de Gauss para un cable coaxial cargado con carga por unidad de longitud \(\lambda\)):
+                  <p class="formula">\(\vec{E} = \dfrac{V}{\ln(b/a)} \dfrac{1}{r} \hat{u}_r\)</p>
+                  </li>
+                  <li><strong>Campo magnético \(\vec{B}\)</strong> (de la ley de Ampère):
+                  <p class="formula">\(\vec{B} = \dfrac{\mu_0 I}{2\pi r} \hat{u}_{\theta}\)</p>
+                  </li>
+                </ul>
+                <p><strong>Paso 2: Calcular el vector de Poynting \(\vec{S}\)</strong>:</p>
+                <p class="formula">\(\vec{S} = \dfrac{1}{\mu_0} (\vec{E} \times \vec{B}) = \dfrac{1}{\mu_0} \left[ \dfrac{V}{\ln(b/a) r} \hat{u}_r \times \dfrac{\mu_0 I}{2\pi r} \hat{u}_{\theta} \right]\)</p>
+                <p>Dado que \(\hat{u}_r \times \hat{u}_{\theta} = \hat{k}\):</p>
+                <p class="formula">\(\vec{S} = \dfrac{VI}{2\pi \ln(b/a) r^2} \hat{k}\)</p>
+                <p>El flujo de energía es paralelo a los conductores, del generador a la carga.</p>
+                <p><strong>Paso 3: Integrar \(\vec{S}\) en la sección transversal</strong>. La potencia electromagnética total \(P_{\text{em}}\) que cruza el área transversal es:</p>
+                <p class="formula">\(P_{\text{em}} = \int \vec{S} \cdot d\vec{A} = \int_{a}^{b} \left( \dfrac{VI}{2\pi \ln(b/a) r^2} \right) (2\pi r dr) = \dfrac{VI}{\ln(b/a)} \int_{a}^{b} \dfrac{dr}{r}\)</p>
+                <p class="formula">\(P_{\text{em}} = \dfrac{VI}{\ln(b/a)} \ln\left(\dfrac{b}{a}\right) = VI\)</p>
+                <p><strong>Resultado final:</strong> Se demuestra que la potencia transportada a través del campo electromagnético en el espacio vacío entre conductores es exactamente igual a la potencia eléctrica absorbida por la carga: \(P_{\text{em}} = VI\).</p>
+              </details>
+            </article>
+          </section>
+
+          <section class="problem-section">
+            <h2>Reto de Física</h2>
+            <article class="problem-card">
+              <h3>2. Presión de Radiación Solar sobre una Vela Espacial</h3>
+              <p>Una vela solar espacial reflectora perfecta (\(R = 1.0\), reflexión total) tiene un área superficial de \(A = 5.0\times 10^4\,\mathrm{m^2}\). La sonda acoplada a la vela tiene una masa total de \(m = 400\,\mathrm{kg}\). Si la vela recibe radiación solar con incidencia normal cuya intensidad media es \(I_s = 1370\,\mathrm{W/m^2}\), calcule la fuerza total ejercida por la presión de radiación y la aceleración instantánea resultante de la sonda.</p>
+              <details>
+                <summary>Resolución paso a paso</summary>
+                <p><strong>Paso 1: Relacionar la intensidad con la presión de radiación</strong>. Para un reflector perfecto, la luz rebota, por lo que el cambio de momento lineal de los fotones es el doble. La presión de radiación es:</p>
+                <p class="formula">\(p_{\text{rad}} = \dfrac{2 I_s}{c}\)</p>
+                <p>Sustituyendo los valores en el vacío (\(c = 3.0\times 10^8\,\mathrm{m/s}\)):</p>
+                <p class="formula">\(p_{\text{rad}} = \dfrac{2(1370\,\mathrm{W/m^2})}{3.0\times 10^8\,\mathrm{m/s}} \approx 9.13\times 10^{-6}\,\mathrm{N/m^2}\)</p>
+                <p><strong>Paso 2: Calcular la fuerza total de empuje</strong>. La fuerza es la presión de radiación por el área de la vela:</p>
+                <p class="formula">\(F_{\text{empuje}} = p_{\text{rad}} \cdot A = (9.13\times 10^{-6}\,\mathrm{N/m^2}) \cdot (5.0\times 10^4\,\mathrm{m^2}) \approx 0.457\,\mathrm{N}\)</p>
+                <p><strong>Paso 3: Calcular la aceleración de la sonda</strong>. Aplicando la segunda ley de Newton:</p>
+                <p class="formula">\(a = \dfrac{F_{\text{empuje}}}{m} = \dfrac{0.457\,\mathrm{N}}{400\,\mathrm{kg}} \approx 1.14\times 10^{-3}\,\mathrm{m/s^2}\)</p>
+                <p>Esta aceleración constante e ininterrumpida permite alcanzar velocidades inmensas en viajes interplanetarios de larga duración.</p>
+              </details>
+            </article>
+          </section>
+        </div>>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Problemas Sesion XV</p>
+        <div class="footer-links">
+          <a href="../../index.html#problemas">Problemas</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

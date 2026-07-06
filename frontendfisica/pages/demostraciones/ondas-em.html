@@ -1,0 +1,131 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostracion | Ondas EM desde Maxwell</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/demostraciones.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion XIV · Demostracion</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../teoria/modulo-14-maxwell-oem.html">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Demostracion: ecuacion de onda desde Maxwell</h1>
+          <p>Del rotacional de Faraday y Ampere-Maxwell a \(\nabla^2\vec E = \mu_0\varepsilon_0\,\partial^2\vec E/\partial t^2\) y \(c = 1/\sqrt{\mu_0\varepsilon_0}\).</p>
+        </div>
+
+        <figure class="figure figure--medium">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Electromagnetic_wave_EN.svg" alt="Onda electromagnética plana — campo eléctrico E y magnético B propagándose en el espacio" style="background:#fff;border-radius:10px;padding:0.75rem;" />
+          <figcaption>Acoplamiento entre \(\vec E\) y \(\vec B\) en el vacio segun Maxwell.</figcaption>
+        </figure>
+
+        <div class="demo-layout">
+          <div class="demo-list">
+            <article class="demo-step">
+              <h3>1. Hipotesis / supuestos</h3>
+              <div class="proof-block">
+                <p>Vacio libre de cargas (\(\rho = 0\)) y corrientes libres (\(\vec J = 0\)); campos suaves; medios homogeneos con \(\mu_0\) y \(\varepsilon_0\) constantes.</p>
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>2. Leyes de partida</h3>
+              <p>Forma diferencial de Maxwell en el vacio:</p>
+              <p class="formula">\(\nabla \times \vec E = -\dfrac{\partial \vec B}{\partial t}\)</p>
+              <p class="formula">\(\nabla \times \vec B = \mu_0\varepsilon_0\,\dfrac{\partial \vec E}{\partial t}\)</p>
+              <p class="formula">\(\nabla \cdot \vec E = 0,\quad \nabla \cdot \vec B = 0\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>3. Desarrollo algebraico</h3>
+              <p>Aplicamos \(\nabla\times\) a la ley de Faraday:</p>
+              <p class="formula">\(\nabla \times (\nabla \times \vec E) = -\dfrac{\partial}{\partial t}(\nabla \times \vec B)\)</p>
+              <p>Sustituimos Ampere-Maxwell:</p>
+              <p class="formula">\(\nabla \times (\nabla \times \vec E) = -\mu_0\varepsilon_0\,\dfrac{\partial^2 \vec E}{\partial t^2}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>4. Identidad vectorial e integrales</h3>
+              <p>Identidad:</p>
+              <p class="formula">\(\nabla \times (\nabla \times \vec E) = \nabla(\nabla \cdot \vec E) - \nabla^2 \vec E\)</p>
+              <p>En vacio, \(\nabla\cdot\vec E = 0\), entonces:</p>
+              <p class="formula">\(-\nabla^2 \vec E = -\mu_0\varepsilon_0\,\dfrac{\partial^2 \vec E}{\partial t^2}\)</p>
+              <p>Multiplicando por \(-1\):</p>
+              <p class="formula">\(\nabla^2 \vec E = \mu_0\varepsilon_0\,\dfrac{\partial^2 \vec E}{\partial t^2}\)</p>
+              <p>Analogamente para \(\vec B\):</p>
+              <p class="formula">\(\nabla^2 \vec B = \mu_0\varepsilon_0\,\dfrac{\partial^2 \vec B}{\partial t^2}\)</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>5. Resultado final</h3>
+              <div class="proof-result">
+                <strong>Ecuacion de onda:</strong> \(\nabla^2 \vec E = \mu_0\varepsilon_0\,\dfrac{\partial^2 \vec E}{\partial t^2}\)<br />
+                <strong>Velocidad de propagacion:</strong> \(c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \approx 3.00\times10^8\,\mathrm{m/s}\)
+              </div>
+            </article>
+
+            <article class="demo-step">
+              <h3>6. Verificacion dimensional</h3>
+              <p>Comparando con \(\nabla^2\psi = \dfrac{1}{v^2}\dfrac{\partial^2\psi}{\partial t^2}\):</p>
+              <p class="formula">\(\dfrac{1}{v^2} = \mu_0\varepsilon_0 \Rightarrow v = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}}\)</p>
+              <p>\([\mu_0\varepsilon_0] = \mathrm{(H/m)(F/m)} = \mathrm{s^2/m^2}\), luego \([c] = \mathrm{m/s}\).</p>
+            </article>
+
+            <article class="demo-step">
+              <h3>7. Condiciones de validez</h3>
+              <p>Vacio o medio homogeneo lineal, campos diferenciables, aproximacion clasica (sin efectos cuanticos ni relativistas fuertes en la derivacion de la ecuacion de onda).</p>
+            </article>
+          </div>
+
+          <aside class="demo-aside">
+            <div class="side-card">
+              <h3>Identidad clave</h3>
+              <p class="formula">\(\nabla\times(\nabla\times\vec A)=\nabla(\nabla\cdot\vec A)-\nabla^2\vec A\)</p>
+            </div>
+            <div class="side-card">
+              <h3>Enlaces</h3>
+              <p><a class="link" href="../teoria/modulo-14-maxwell-oem.html">Teoria Sesion XIV</a></p>
+              <p><a class="link" href="../problemas/modulo-14.html">Problemas</a></p>
+            </div>
+          </aside>
+        </div>
+
+        <section class="content-block" data-course-nav></section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Demostracion Ondas EM</p>
+        <div class="footer-links">
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sesion X | Induccion electromagnetica (Faraday)</title>
+    <link rel="stylesheet" href="../../styles/main.css" />
+    <link rel="stylesheet" href="../../styles/teoria.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="../../scripts/main.js"></script>
+    <script defer src="../../scripts/navegacion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">FII</span>
+          <div>
+            <p class="brand-title">Fisica II</p>
+            <p class="brand-subtitle">Sesion X</p>
+          </div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav">
+          <a href="../../index.html">Inicio</a>
+          <a href="../mapa-curso.html">Mapa del curso</a>
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../../index.html#demostraciones">Demostraciones</a>
+          <a href="../../index.html#problemas">Problemas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Parte 2 · Sesion X</span>
+          <h1>Induccion electromagnetica (Faraday)</h1>
+          <p class="lead">Flujo magnetico variable, fem inducida, ley de Lenz y fem motriz en conductores en movimiento.</p>
+          <figure class="figure figure--medium">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Faraday_emf_experiment.svg"
+              alt="Experimento de Faraday: imán moviéndose a través de una bobina induce una corriente (FEM inducida)"
+              style="background:#fff; border-radius:10px; padding:0.5rem;"
+            />
+            <figcaption>Experimento de inducción de Faraday: variación de flujo magnético induce fuerza electromotriz. Fuente: Wikimedia Commons.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container page-layout">
+        <div>
+          <article class="content-block">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Calcular el flujo magnetico \(\Phi_B = \int \vec B\cdot d\vec A\) en geometrias sencillas.</li>
+              <li>Aplicar la ley de Faraday \(\mathcal{E} = -d\Phi_B/dt\) para obtener la fem inducida.</li>
+              <li>Interpretar el signo negativo mediante la ley de Lenz.</li>
+              <li>Determinar la fem motriz \(\mathcal{E} = B\ell v\) en un conductor que se mueve en un campo uniforme.</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Conceptos clave</h3>
+            <ul>
+              <li><strong>Flujo magnetico:</strong> \(\Phi_B = \int_S \vec B\cdot d\vec A\). Unidad SI: weber (Wb), con \(1\,\mathrm{Wb} = 1\,\mathrm{T\cdot m^2}\).</li>
+              <li><strong>Caso uniforme:</strong> si \(\vec B\) es constante sobre una superficie plana de area \(A\) y forma un angulo \(\theta\) con la normal, \(\Phi_B = BA\cos\theta\).</li>
+              <li><strong>Ley de Faraday:</strong> la fem inducida en un circuito es \(\mathcal{E} = -d\Phi_B/dt\). Para \(N\) espiras enlazadas: \(\mathcal{E} = -N\,d\Phi_B/dt\).</li>
+              <li><strong>Ley de Lenz:</strong> el signo negativo indica que la corriente inducida genera un campo que se opone al cambio de flujo que la produce.</li>
+              <li><strong>Fem motriz:</strong> en un segmento conductor de longitud \(\ell\) que se mueve con velocidad \(\vec v\) perpendicular a \(\vec B\), \(\mathcal{E} = B\ell v\).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: ley de Faraday</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> circuito conductor cerrado con superficie orientable \(S\) limitada por la curva \(C\); campos macroscopicos; regimen cuasiestatico; una espira o \(N\) espiras enlazadas con el mismo flujo.</p>
+              <p><strong>2. Ley de partida:</strong> la ley de Faraday en forma integral relaciona la circulacion del campo electrico con la variacion del flujo magnetico:</p>
+              <p class="formula">\(\oint_C \vec E\cdot d\vec l = -\dfrac{d}{dt}\int_S \vec B\cdot d\vec A\)</p>
+              <p><strong>3. Desarrollo algebraico:</strong> se define el flujo magnetico enlazado como</p>
+              <p class="formula">\(\Phi_B = \int_S \vec B\cdot d\vec A\)</p>
+              <p>La fem inducida en el circuito es el trabajo por unidad de carga a lo largo del lazo:</p>
+              <p class="formula">\(\mathcal{E} = \oint_C \vec E\cdot d\vec l\)</p>
+              <p>Por tanto, sustituyendo la ley de partida,</p>
+              <p class="formula">\(\mathcal{E} = -\dfrac{d\Phi_B}{dt}\)</p>
+              <p>Si el circuito tiene \(N\) vueltas y cada una enlaza el mismo flujo \(\Phi_B\), el flujo total es \(N\Phi_B\) y</p>
+              <p class="formula">\(\mathcal{E} = -N\,\dfrac{d\Phi_B}{dt}\)</p>
+              <p><strong>4. Integrales y limites:</strong> para \(\vec B\) uniforme y perpendicular a una espira plana de area variable \(A(t)\),</p>
+              <p class="formula">\(\Phi_B(t) = \int_S B\,dA = B\,A(t) \quad\Rightarrow\quad \mathcal{E} = -B\,\dfrac{dA}{dt}\)</p>
+              <p>Si ademas cambia la orientacion con \(\theta(t)\), con \(\Phi_B = BA\cos\theta\),</p>
+              <p class="formula">\(\mathcal{E} = -B\cos\theta\,\dfrac{dA}{dt} - BA\sin\theta\,\dfrac{d\theta}{dt}\)</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(\mathcal{E} = -d\Phi_B/dt\); el signo negativo expresa la ley de Lenz: la corriente inducida se opone al cambio de flujo.
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong></p>
+              <p class="formula">\([\mathcal{E}] = \dfrac{[\Phi_B]}{[t]} = \dfrac{\mathrm{Wb}}{\mathrm{s}} = \mathrm{V}\)</p>
+              <p>Pues \(1\,\mathrm{Wb} = 1\,\mathrm{T\cdot m^2} = 1\,\mathrm{V\cdot s}\).</p>
+              <p><strong>7. Condiciones de validez:</strong> campos suaves en escala macroscopica, circuito bien definido, efectos relativistas despreciables, descripcion cuasiestatica del cambio de flujo.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Derivacion formal: fem motriz</h3>
+            <div class="proof-block">
+              <p><strong>1. Hipotesis / supuestos:</strong> conductor recto de longitud \(\ell\) se mueve con velocidad constante \(\vec v\) perpendicular a un campo magnetico uniforme \(\vec B\); el circuito se cierra mediante rieles fijos y una barra movil; resistencia del circuito despreciable para el calculo de la fem.</p>
+              <p><strong>2. Ley de partida:</strong> fuerza de Lorentz sobre portadores en el segmento móvil: \(\vec F = q\,\vec v \times \vec B\).</p>
+              <p><strong>3. Desarrollo algebraico:</strong> la fuerza magnetica actua como fuerza motriz sobre los portadores. El campo electrico equivalente en el conductor es</p>
+              <p class="formula">\(\vec E = \vec v \times \vec B\)</p>
+              <p>Con \(\vec v \perp \vec B\), la magnitud es \(E = vB\). La fem entre los extremos del segmento es</p>
+              <p class="formula">\(\mathcal{E} = \int_0^\ell \vec E\cdot d\vec l = vB\ell\)</p>
+              <p><strong>4. Integrales y limites:</strong> integrando a lo largo del conductor de \(0\) a \(\ell\) con \(\vec E\) uniforme y paralelo a \(d\vec l\),</p>
+              <p class="formula">\(\mathcal{E} = \int_0^\ell vB\,dl = B\ell v\)</p>
+              <p>Equivalentemente, el cambio de flujo por unidad de tiempo al barrer area \(\Delta A = \ell v\,\Delta t\) da \(\mathcal{E} = B\Delta A/\Delta t = B\ell v\), coherente con Faraday.</p>
+              <div class="proof-result">
+                <strong>Resultado final:</strong>
+                \(\mathcal{E} = B\ell v\) para un conductor de longitud \(\ell\) que se mueve con rapidez \(v\) perpendicular a \(\vec B\).
+              </div>
+              <p><strong>6. Verificacion dimensional:</strong></p>
+              <p class="formula">\([B\ell v] = \mathrm{T\cdot m\cdot m/s} = \mathrm{T\cdot m^2/s} = \mathrm{Wb/s} = \mathrm{V}\)</p>
+              <p><strong>7. Condiciones de validez:</strong> campo uniforme, movimiento con velocidad constante, \(\vec v \perp \vec B\) y \(\vec v \perp \vec L\); dinamica clasica.</p>
+            </div>
+          </article>
+
+          <article class="content-block">
+            <h3>Ejemplo corto aplicado</h3>
+            <p>Una espira cuadrada de lado \(a = 0.20\,\mathrm{m}\) está en un campo uniforme \(B = 0.50\,\mathrm{T}\) perpendicular al plano. Si el lado aumenta a razón constante \(da/dt = 0.10\,\mathrm{m/s}\), el area es \(A = a^2\) y</p>
+            <p class="formula">\(\Phi_B = BA = Ba^2 \quad\Rightarrow\quad \mathcal{E} = -B\,\dfrac{dA}{dt} = -2Ba\,\dfrac{da}{dt}\)</p>
+            <p class="formula">\(\mathcal{E} = -2(0.50)(0.20)(0.10) = -0.020\,\mathrm{V}\)</p>
+            <p>El signo negativo indica que la corriente inducida genera un campo que se opone al aumento del flujo entrante.</p>
+          </article>
+
+          <article class="content-block">
+            <h3>Errores comunes</h3>
+            <ul>
+              <li>Calcular fem con flujo constante: si \(d\Phi_B/dt = 0\), entonces \(\mathcal{E} = 0\).</li>
+              <li>Olvidar el factor \(N\) en una bobina de varias espiras.</li>
+              <li>Ignorar el signo de Lenz al determinar el sentido de la corriente inducida.</li>
+              <li>Usar \(\mathcal{E} = B\ell v\) cuando \(\vec v\) no es perpendicular a \(\vec B\) (falta el factor \(\sin\theta\)).</li>
+            </ul>
+          </article>
+
+          <article class="content-block">
+            <h3>Navegacion del modulo</h3>
+            <div class="page-nav-links">
+              <a class="link" href="../problemas/modulo-10.html">Problemas</a>
+              <a class="link" href="../historia/modulo-10.html">Historia</a>
+              <a class="link" href="../demostraciones/induccion-faraday.html">Demostracion</a>
+              <a class="link" href="../mapa-curso.html">Mapa del curso</a>
+            </div>
+          </article>
+
+          <section class="content-block" data-course-nav></section>
+        </div>
+
+        <aside>
+          <div class="side-card">
+            <h3>Formulas utiles</h3>
+            <p class="formula">\(\Phi_B = \int \vec B\cdot d\vec A\)</p>
+            <p class="formula">\(\mathcal{E} = -d\Phi_B/dt\)</p>
+            <p class="formula">\(\mathcal{E} = B\ell v\)</p>
+          </div>
+          <div class="side-card">
+            <h3>Practica</h3>
+            <p>Resuelve problemas de flujo variable, bobinas y barras en movimiento.</p>
+            <a class="link" href="../problemas/modulo-10.html">Ir a problemas</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Fisica II | Sesion X</p>
+        <div class="footer-links">
+          <a href="../../index.html#teoria">Teoria</a>
+          <a href="../mapa-curso.html">Mapa</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
